@@ -43,12 +43,11 @@ def main(lookback)
     group['home'] = index + group_div.css(".group-title a")[0]['href']
     group['id'] = group_div.css(".group-title a")[0]['id'].sub(/^#/, '')
     group['messages'] = fetch_list_messages(group['id'], lookback)
-#    group['github_link'] = fetch_github_link(group['home'])
-#    group['github_stats'] = fetch_github_stats(group['github_link']) if group['github_link']
 
     group['cluster'] = cluster_for(group['name'])
     results[group['id']] = group
   end
+  add_github(results)
 
   data = {
     'date_gathered' => Date.today,
@@ -138,81 +137,119 @@ def fetch_list_messages(id, start)
   return messages
 end
 
+# The repository a group declares on its home page (the "GitHub repositories"
+# link), or nil. Links in the page text aren't used; many are references to
+# other projects' issues.
 def fetch_github_link(cg_home)
-  begin
-    cg_doc = get_html(cg_home)
-  rescue
-    warn "Problem checking home page <#{id}>"
-  end
-  issuetrack_icon = cg_doc.css('.issuetracking_icon')[0]
-  github_link = nil
-  if issuetrack_icon
-    github_link = issuetrack_icon.css('a')[0]['href']
-  end
-  return github_link
+  doc = get_html(cg_home)
+  href = doc.css('a.repo').map { |a| a['href'] }.find { |h| h =~ %r{\Ahttps?://github\.com/[^/]+}i }
+  href&.sub(%r{/+\z}, '')
+rescue StandardError
+  warn "Problem checking home page <#{cg_home}>"
+  nil
 end
 
-def fetch_github_stats(github_link)
-  begin
-    github_uri = URI.parse(github_link)
-  rescue
-    warn "#{github_uri} is not a URI."
-    return nil
-  end
-  if github_uri.hostname != "github.com"
-    warn "#{github_link} is not a Github URI."
-    return nil
-  end
-  segments = github_uri.path.split("/")
-  while segments[0] == ""
-    segments.shift
-  end
-  org = segments.shift
-  is_org = true
-  repo = nil
-  if segments.length > 0
-    is_org = false
-    repo = segments.shift
-  end
-  if is_org
-    api_path = "orgs/#{org}/repos"
+# GitHub's API allows 60 requests an hour without a token and 5,000 with one,
+# so stats are only gathered when GITHUB_TOKEN is set.
+GITHUB_ORG_PAGES = 3 # of 100 repos each
+
+def github_api(path, redirects = 3)
+  return nil if $github_limited
+  uri = URI("https://api.github.com/#{path}")
+  req = Net::HTTP::Get.new(uri)
+  req['User-Agent'] = 'cg-stats'
+  req['Accept'] = 'application/vnd.github+json'
+  req['Authorization'] = "Bearer #{ENV['GITHUB_TOKEN']}"
+  res = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { |http| http.request(req) }
+  case res.code
+  when '200'
+    JSON.parse(res.body)
+  when '301', '302', '307'
+    # renamed or moved repository
+    return nil if redirects <= 0
+    github_api(URI(res['location']).request_uri.sub(%r{\A/}, ''), redirects - 1)
+  when '403', '429'
+    warn "GitHub API refused #{path} (#{res.code}); skipping the rest of the GitHub stats"
+    $github_limited = true
+    nil
   else
-    api_path = "repos/#{org}/#{repo}"
+    warn "GitHub API #{res.code} for #{path}"
+    nil
   end
-  begin
-    api_uri = URI("https://api.github.com/#{api_path}")
-    api_response = Net::HTTP.get(api_uri)
-    api_json = JSON.parse(api_response)
-  rescue
-    warn "Problem with github API request for #{api_path}"
-    return nil
-  end
-  if is_org
-    api_json.sort_by! do |item|
-        item['watchers_count'].to_i
-    end 
-    repo = api_json.last
-  else
-    repo = api_json
-  end
-  
-  github_stats = {
-    'repo_name' => repo['name'],
+rescue StandardError => e
+  warn "Problem with GitHub API request for #{path}: #{e.class}"
+  nil
+end
+
+def repo_stats(repo)
+  {
     'stargazers' => repo['stargazers_count'].to_i,
-    'watchers' => repo['watchers_count'].to_i,
-    'subscribers' => repo['subscribers_count'].to_i,
-    'forks' => repo['forks_count'].to_i
+    'forks' => repo['forks_count'].to_i,
+    'open_issues' => repo['open_issues_count'].to_i,
+    'pushed_at' => repo['pushed_at']
   }
-  return github_stats
 end
 
-#puts fetch_github_stats(fetch_github_link("https://www.w3.org/community/webassembly/"))
-if ARGV[0] == '--recluster'
-  # Reassign clusters in an existing data file, without touching w3.org
-  data = JSON.parse(File.read(ARGV[1] || 'data.json'))
-  data['results'].each_value { |g| g['cluster'] = cluster_for(g['name']) }
-  puts JSON.pretty_generate(data)
-else
-  start = Date.today - 105
-  puts main(start)
+# Stats for a repository link, or summed over an organisation's (non-fork)
+# repositories; 'repo_name' is the most recently pushed one.
+def fetch_github_stats(github_link)
+  owner, name = URI.parse(github_link).path.split('/').reject(&:empty?)
+  return nil unless owner
+
+  if name
+    repo = github_api("repos/#{owner}/#{name}")
+    return nil unless repo.is_a?(Hash)
+    return repo_stats(repo).merge('repo_name' => repo['full_name'],
+                                  'subscribers' => repo['subscribers_count'].to_i)
+  end
+
+  repos = []
+  GITHUB_ORG_PAGES.times do |i|
+    page = github_api("orgs/#{owner}/repos?per_page=100&page=#{i + 1}") ||
+           github_api("users/#{owner}/repos?per_page=100&page=#{i + 1}")
+    break unless page.is_a?(Array)
+    repos.concat(page)
+    break if page.size < 100
+  end
+  repos.reject! { |r| r['fork'] }
+  return nil if repos.empty?
+
+  latest = repos.max_by { |r| r['pushed_at'].to_s }
+  {
+    'repo_name' => latest['full_name'],
+    'repos' => repos.size,
+    'stargazers' => repos.sum { |r| r['stargazers_count'].to_i },
+    'forks' => repos.sum { |r| r['forks_count'].to_i },
+    'open_issues' => repos.sum { |r| r['open_issues_count'].to_i },
+    'pushed_at' => latest['pushed_at']
+  }
+end
+
+# Adds github_link (and github_stats, given a token) to each group
+def add_github(results)
+  warn 'GITHUB_TOKEN is not set; gathering repository links but no stats' unless ENV['GITHUB_TOKEN']
+  results.each_value do |group|
+    group['github_link'] = fetch_github_link(group['home'])
+    group.delete('github_stats')
+    next unless group['github_link'] && ENV['GITHUB_TOKEN']
+    stats = fetch_github_stats(group['github_link'])
+    group['github_stats'] = stats if stats
+  end
+end
+
+if $PROGRAM_NAME == __FILE__
+  case ARGV[0]
+  when '--recluster'
+    # Reassign clusters in an existing data file, without touching w3.org's lists
+    data = JSON.parse(File.read(ARGV[1] || 'data.json'))
+    data['results'].each_value { |g| g['cluster'] = cluster_for(g['name']) }
+    puts JSON.pretty_generate(data)
+  when '--github'
+    # Refresh only the GitHub fields of an existing data file
+    data = JSON.parse(File.read(ARGV[1] || 'data.json'))
+    add_github(data['results'])
+    puts JSON.pretty_generate(data)
+  else
+    puts main(Date.today - 105)
+  end
 end
