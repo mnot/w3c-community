@@ -15,6 +15,9 @@ body {
   margin-top: 40px;
 }
 
+.node a { color: inherit; text-decoration: none; }
+.node a:hover { text-decoration: underline; }
+
 .node {
   border: solid 1px white;
   font: 10px sans-serif;
@@ -37,8 +40,10 @@ div.tooltip {
 </head>
 <body>
   <h1>W3C <a href="http://www.w3.org/community/">Community Groups</a></h1>
-  <p><em>This map shows the number of messages sent in the three months to <span id="date_gathered"></span>,
-    as well as the number of participants, in each CG.</em></p>
+  <p><em>This map shows the number of messages sent in the 105 days to <span id="date_gathered"></span>,
+    as well as the number of participants, in each CG. Messages are mailing list messages plus
+    GitHub issues and pull requests opened and comments on them (by people, not bots); hover for the breakdown.
+    Names link to each group's page. See also <a href="index.html" style="text-decoration: underline">a bar chart</a>.</em></p>
 <form>
   <label><input type="radio" name="mode" value="messages" checked> Messages</label>
   <label><input type="radio" name="mode" value="participants"> Participants</label>
@@ -52,10 +57,17 @@ var margin = {top: 40, right: 10, bottom: 10, left: 10},
 
 var color = d3.scale.category20c();
 
+function github(d, key) { return d.github_activity ? d.github_activity[key] : 0; }
+function total(d) { return (d.messages || 0) + github(d, 'opened') + github(d, 'comments'); }
+function people(n) {
+  if (n === null || n === undefined) { return ""; }
+  return " (" + n + (n === 1 ? " person)" : " people)");
+}
+
 var treemap = d3.layout.treemap()
     .size([width, height])
     .sticky(true)
-    .value(function(d) { return d.messages || 0; });
+    .value(total);
 
 var div = d3.select("body").append("div")
     .attr("class", "chart")
@@ -95,18 +107,25 @@ d3.json("data.json", function(error, root) {
       .attr("class", "node")
       .call(position)
       .style("background", function(d) { return d.children ? color(d.name) : null; })
-      .text(function(d) { return d.children ? null : d.name; })
+      .each(function(d) {
+        if (!d.children) {
+          d3.select(this).append("a").attr("href", d.home).text(d.name);
+        }
+      })
       .on("mouseover", function(d) {
+                  if (d.children) { return; }
                   tt.transition()
                       .duration(200)
                       .style("opacity", .9);
-                  tt.html(
-                    d.name 
-                    + "<br/>" 
-                    + d.participants 
-                    + " participants<br/>"  
-                    + d.messages 
-                    + " messages")
+                  tt.text("")
+                    .append("div").text(d.name);
+                  [ d.participants + " participants",
+                    total(d) + " messages:",
+                    (d.messages || 0) + " on the mailing list" + people(d.list_authors),
+                    github(d, 'opened') + " GitHub issues and PRs opened" + people(github(d, 'openers')),
+                    github(d, 'comments') + " GitHub comments" + people(github(d, 'commenters'))
+                  ].forEach(function(line) { tt.append("div").text(line); });
+                  tt
                       .style("left", (d3.event.pageX) + "px")
                       .style("top", (d3.event.pageY - 28) + "px");
                   })
@@ -119,7 +138,7 @@ d3.json("data.json", function(error, root) {
   d3.selectAll("input").on("change", function change() {
     var value = this.value === "participants"
         ? function(d) { return d.participants || 0; }
-        : function(d) { return d.messages || 0; };
+        : total;
 
     node
         .data(treemap.value(value).nodes)

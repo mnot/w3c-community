@@ -1,15 +1,25 @@
+<!DOCTYPE html>
 <html>
   <head>
-     <title>W3C Community Groups</title>
-     <style>
+    <meta charset="utf-8">
+    <title>W3C Community Groups</title>
+    <style>
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.legend span { display: inline-block; margin-right: 1.5em; }
+.legend i { display: inline-block; width: 12px; height: 12px; margin-right: 4px; vertical-align: -1px; }
     </style>
   </head>
   <body>
     <h1>W3C <a href="http://www.w3.org/community/">Community Groups</a></h1>
-    <p><em>Number of messages in W3C Community Groups over three months to <span id="date_gathered"></span>. See also <a href="treemap.html">a treemap</a>.</em></p>
+    <p><em>Messages in W3C Community Groups over the 105 days to <span id="date_gathered"></span>.
+      Mailing list messages are counted in whole months, so the window is approximate; GitHub
+      counts people's posts only (not bots), by the day. Names link to each group's page.
+      See also <a href="treemap.html" style="text-decoration: underline">a treemap</a>.</em></p>
+    <p class="legend" id="legend"></p>
     <div id="chart"></div>
     <script src="//d3js.org/d3.v2.min.js"></script>
     <script>
@@ -20,17 +30,53 @@ var barLabelPadding = 15; // padding between bar and bar labels (left)
 var gridLabelHeight = 18; // space reserved for gridline labels
 var gridChartOffset = 3; // space between start of grid and first bar
 var maxBarWidth = 620; // width of the bar with the max value
- 
-// accessor functions 
-var barLabel = function(d) { return d.name; };
-var barValue = function(d) { return d.messages || 0; };
 
-d3.json("data.json", function(root, error) {
+// the kinds of message, in stacking order
+// (people is how many different individuals posted that kind)
+var kinds = [
+  { key: 'list',     label: 'Mailing list messages',        colour: '#0072B2',
+    value: function(d) { return d.messages || 0; },
+    people: function(d) { return d.list_authors; } },
+  { key: 'opened',   label: 'GitHub issues and PRs opened', colour: '#E69F00',
+    value: function(d) { return d.github_activity ? d.github_activity.opened : 0; },
+    people: function(d) { return d.github_activity ? d.github_activity.openers : 0; } },
+  { key: 'comments', label: 'GitHub comments',              colour: '#009E73',
+    value: function(d) { return d.github_activity ? d.github_activity.comments : 0; },
+    people: function(d) { return d.github_activity ? d.github_activity.commenters : 0; } }
+];
+
+// accessor functions
+var barLabel = function(d) { return d.name; };
+var barValue = function(d) {
+  return kinds.reduce(function(sum, k) { return sum + k.value(d); }, 0);
+};
+var breakdown = function(d) {
+  return d.name + '\n' + kinds.map(function(k) {
+    var n = k.people(d);
+    var who = (n === null || n === undefined) ? '' : ' (' + n + (n === 1 ? ' person)' : ' people)');
+    return k.label + ': ' + k.value(d) + who;
+  }).join('\n');
+};
+
+d3.json("data.json", function(root) {
   d3.select('#date_gathered').html(root.date_gathered);
+  d3.select('#legend').selectAll('span').data(kinds).enter().append('span')
+    .html(function(k) { return '<i style="background:' + k.colour + '"></i>' + k.label; });
+
   var data = d3.map(root.results).values();
   // sort
   var sortedData = data.sort(function(a, b) {
    return d3.descending(barValue(a), barValue(b));
+  });
+  // one rectangle per kind of message in each bar, laid end to end
+  var segments = [];
+  sortedData.forEach(function(d, i) {
+    var start = 0;
+    kinds.forEach(function(k) {
+      var v = k.value(d);
+      segments.push({ d: d, i: i, kind: k, start: start, value: v });
+      start += v;
+    });
   });
   // scales
   var yScale = d3.scale.ordinal().domain(d3.range(0, sortedData.length)).rangeBands([0, sortedData.length * barHeight]);
@@ -43,7 +89,7 @@ d3.json("data.json", function(root, error) {
     .attr('height', gridLabelHeight + gridChartOffset + sortedData.length * barHeight);
   // grid line labels
   var gridContainer = chart.append('g')
-    .attr('transform', 'translate(' + barLabelWidth + ',' + gridLabelHeight + ')'); 
+    .attr('transform', 'translate(' + barLabelWidth + ',' + gridLabelHeight + ')');
   gridContainer.selectAll("text").data(x.ticks(10)).enter().append("text")
     .attr("x", x)
     .attr("dy", -3)
@@ -56,10 +102,12 @@ d3.json("data.json", function(root, error) {
     .attr("y1", 0)
     .attr("y2", yScale.rangeExtent()[1] + gridChartOffset)
     .style("stroke", "#ccc");
-  // bar labels
+  // bar labels, linking to each group's page
   var labelsContainer = chart.append('g')
-    .attr('transform', 'translate(' + (barLabelWidth - barLabelPadding) + ',' + (gridLabelHeight + gridChartOffset) + ')'); 
-  labelsContainer.selectAll('text').data(sortedData).enter().append('text')
+    .attr('transform', 'translate(' + (barLabelWidth - barLabelPadding) + ',' + (gridLabelHeight + gridChartOffset) + ')');
+  labelsContainer.selectAll('a').data(sortedData).enter().append('a')
+    .attr('xlink:href', function(d) { return d.home; })
+    .append('text')
     .attr('y', yText)
     .attr('stroke', 'none')
     .attr('fill', 'black')
@@ -68,14 +116,16 @@ d3.json("data.json", function(root, error) {
     .text(barLabel);
   // bars
   var barsContainer = chart.append('g')
-    .attr('transform', 'translate(' + barLabelWidth + ',' + (gridLabelHeight + gridChartOffset) + ')'); 
-  barsContainer.selectAll("rect").data(sortedData).enter().append("rect")
-    .attr('y', y)
+    .attr('transform', 'translate(' + barLabelWidth + ',' + (gridLabelHeight + gridChartOffset) + ')');
+  barsContainer.selectAll("rect").data(segments).enter().append("rect")
+    .attr('x', function(s) { return x(s.start); })
+    .attr('y', function(s) { return y(s.d, s.i); })
     .attr('height', yScale.rangeBand())
-    .attr('width', function(d) { return x(barValue(d)); })
+    .attr('width', function(s) { return x(s.value); })
     .attr('stroke', 'white')
-    .attr('fill', 'steelblue');
-  // bar value labels
+    .attr('fill', function(s) { return s.kind.colour; })
+    .append('title').text(function(s) { return breakdown(s.d); });
+  // bar value labels (the total)
   barsContainer.selectAll("text").data(sortedData).enter().append("text")
     .attr("x", function(d) { return x(barValue(d)); })
     .attr("y", yText)
@@ -84,7 +134,8 @@ d3.json("data.json", function(root, error) {
     .attr("text-anchor", "start") // text-align: right
     .attr("fill", "black")
     .attr("stroke", "none")
-    .text(function(d) { return d3.round(barValue(d), 2); });
+    .text(function(d) { return d3.round(barValue(d), 2); })
+    .append('title').text(breakdown);
   // start line
   barsContainer.append("line")
     .attr("y1", -gridChartOffset)

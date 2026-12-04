@@ -7,7 +7,25 @@
       "home": "https://www.w3.org/community/webassembly/",
       "id": "webassembly",
       "messages": 16,
-      "cluster": "web platform"
+      "list_authors": 7,
+      "cluster": "web platform",
+      "github_link": "https://github.com/webassembly",
+      "github_stats": {
+        "repo_name": "WebAssembly/binaryen",
+        "repos": 125,
+        "stargazers": 54952,
+        "forks": 6008,
+        "open_issues": 2629,
+        "pushed_at": "2026-12-04T02:35:41Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1021,
+        "comments": 3407,
+        "truncated": true,
+        "openers": 180,
+        "commenters": 178
+      }
     },
     "webgamingcreators": {
       "name": "Open Web Gaming and Creator Communities",
@@ -15,7 +33,9 @@
       "home": "https://www.w3.org/community/webgamingcreators/",
       "id": "webgamingcreators",
       "messages": 4,
-      "cluster": "XR & games"
+      "list_authors": 2,
+      "cluster": "XR & games",
+      "github_link": null
     },
     "wicg": {
       "name": "Web Platform Incubator",
@@ -23,7 +43,25 @@
       "home": "https://www.w3.org/community/wicg/",
       "id": "wicg",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/wicg",
+      "github_stats": {
+        "repo_name": "WICG/html-in-canvas",
+        "repos": 209,
+        "stargazers": 42101,
+        "forks": 5279,
+        "open_issues": 4027,
+        "pushed_at": "2026-12-04T01:16:01Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 503,
+        "comments": 1501,
+        "truncated": false,
+        "openers": 154,
+        "commenters": 214
+      }
     },
     "perma-id": {
       "name": "Permanent Identifier",
@@ -31,7 +69,25 @@
       "home": "https://www.w3.org/community/perma-id/",
       "id": "perma-id",
       "messages": 1,
-      "cluster": null
+      "list_authors": 1,
+      "cluster": null,
+      "github_link": "https://github.com/perma-id",
+      "github_stats": {
+        "repo_name": "perma-id/w3id.org",
+        "repos": 1,
+        "stargazers": 390,
+        "forks": 2241,
+        "open_issues": 70,
+        "pushed_at": "2026-12-03T14:12:37Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 820,
+        "comments": 830,
+        "truncated": false,
+        "openers": 487,
+        "commenters": 198
+      }
     },
     "webmachinelearning": {
       "name": "Web Machine Learning",
@@ -39,7 +95,25 @@
       "home": "https://www.w3.org/community/webmachinelearning/",
       "id": "webmachinelearning",
       "messages": 30,
-      "cluster": "AI"
+      "list_authors": 8,
+      "cluster": "AI",
+      "github_link": "https://github.com/webmachinelearning",
+      "github_stats": {
+        "repo_name": "webmachinelearning/webmcp",
+        "repos": 26,
+        "stargazers": 7668,
+        "forks": 879,
+        "open_issues": 544,
+        "pushed_at": "2026-12-03T20:48:08Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 330,
+        "comments": 1529,
+        "truncated": false,
+        "openers": 155,
+        "commenters": 168
+      }
     },
     "webdx": {
       "name": "WebDX",
@@ -47,7 +121,25 @@
       "home": "https://www.w3.org/community/webdx/",
       "id": "webdx",
       "messages": 6,
-      "cluster": "web platform"
+      "list_authors": 3,
+      "cluster": "web platform",
+      "github_link": "https://github.com/web-platform-dx",
+      "github_stats": {
+        "repo_name": "web-platform-dx/web-features",
+        "repos": 13,
+        "stargazers": 1615,
+        "forks": 484,
+        "open_issues": 738,
+        "pushed_at": "2026-12-03T17:59:20Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 335,
+        "comments": 699,
+        "truncated": false,
+        "openers": 62,
+        "commenters": 141
+      }
     },
     "xslt-40": {
       "name": "XQuery and XSLT Extensions",
@@ -55,7 +147,25 @@
       "home": "https://www.w3.org/community/xslt-40/",
       "id": "xslt-40",
       "messages": 45,
-      "cluster": "XML"
+      "list_authors": 6,
+      "cluster": "XML",
+      "github_link": "https://github.com/qt4cg",
+      "github_stats": {
+        "repo_name": "qt4cg/qtspecs",
+        "repos": 3,
+        "stargazers": 51,
+        "forks": 41,
+        "open_issues": 45,
+        "pushed_at": "2026-12-03T20:33:58Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 399,
+        "comments": 1076,
+        "truncated": false,
+        "openers": 15,
+        "commenters": 23
+      }
     },
     "gpu": {
       "name": "GPU for the Web",
@@ -63,7 +173,25 @@
       "home": "https://www.w3.org/community/gpu/",
       "id": "gpu",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/gpuweb",
+      "github_stats": {
+        "repo_name": "gpuweb/gpuweb",
+        "repos": 11,
+        "stargazers": 6318,
+        "forks": 618,
+        "open_issues": 896,
+        "pushed_at": "2026-12-04T03:27:55Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 139,
+        "comments": 222,
+        "truncated": true,
+        "openers": 34,
+        "commenters": 25
+      }
     },
     "agent-conformance": {
       "name": "Agent Conformance and Benchmarking",
@@ -71,7 +199,9 @@
       "home": "https://www.w3.org/community/agent-conformance/",
       "id": "agent-conformance",
       "messages": 459,
-      "cluster": "AI"
+      "list_authors": 22,
+      "cluster": "AI",
+      "github_link": null
     },
     "rdfjs": {
       "name": "RDF JavaScript Libraries",
@@ -79,7 +209,25 @@
       "home": "https://www.w3.org/community/rdfjs/",
       "id": "rdfjs",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/rdfjs",
+      "github_stats": {
+        "repo_name": "rdfjs/comunica-browser",
+        "repos": 16,
+        "stargazers": 1046,
+        "forks": 223,
+        "open_issues": 153,
+        "pushed_at": "2026-12-03T19:33:16Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 194,
+        "comments": 341,
+        "truncated": false,
+        "openers": 12,
+        "commenters": 13
+      }
     },
     "speced-cg": {
       "name": "Spec Editors",
@@ -87,7 +235,25 @@
       "home": "https://www.w3.org/community/speced-cg/",
       "id": "speced-cg",
       "messages": 0,
-      "cluster": "process"
+      "list_authors": 0,
+      "cluster": "process",
+      "github_link": "https://github.com/speced",
+      "github_stats": {
+        "repo_name": "speced/bikeshed-data",
+        "repos": 9,
+        "stargazers": 2251,
+        "forks": 766,
+        "open_issues": 693,
+        "pushed_at": "2026-12-03T13:36:17Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 126,
+        "comments": 425,
+        "truncated": false,
+        "openers": 30,
+        "commenters": 22
+      }
     },
     "socialcg": {
       "name": "Social Web Incubator",
@@ -95,7 +261,25 @@
       "home": "https://www.w3.org/community/socialcg/",
       "id": "socialcg",
       "messages": 51,
-      "cluster": "decentralised web"
+      "list_authors": 16,
+      "cluster": "decentralised web",
+      "github_link": "https://github.com/swicg",
+      "github_stats": {
+        "repo_name": "swicg/activitypub-trust-and-safety",
+        "repos": 28,
+        "stargazers": 394,
+        "forks": 78,
+        "open_issues": 494,
+        "pushed_at": "2026-12-04T00:14:26Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 161,
+        "comments": 466,
+        "truncated": false,
+        "openers": 26,
+        "commenters": 33
+      }
     },
     "credentials": {
       "name": "Credentials",
@@ -103,7 +287,25 @@
       "home": "https://www.w3.org/community/credentials/",
       "id": "credentials",
       "messages": 159,
-      "cluster": "identity"
+      "list_authors": 54,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c-ccg",
+      "github_stats": {
+        "repo_name": "w3c-ccg/vc-api-verifier-test-suite",
+        "repos": 126,
+        "stargazers": 1042,
+        "forks": 691,
+        "open_issues": 779,
+        "pushed_at": "2026-11-29T14:01:05Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 100,
+        "comments": 167,
+        "truncated": false,
+        "openers": 11,
+        "commenters": 22
+      }
     },
     "immersive-web": {
       "name": "Immersive Web",
@@ -111,7 +313,25 @@
       "home": "https://www.w3.org/community/immersive-web/",
       "id": "immersive-web",
       "messages": 20,
-      "cluster": "XR & games"
+      "list_authors": 7,
+      "cluster": "XR & games",
+      "github_link": "https://github.com/immersive-web",
+      "github_stats": {
+        "repo_name": "immersive-web/layers",
+        "repos": 52,
+        "stargazers": 8297,
+        "forks": 1958,
+        "open_issues": 963,
+        "pushed_at": "2026-12-04T03:41:08Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 118,
+        "comments": 357,
+        "truncated": false,
+        "openers": 21,
+        "commenters": 33
+      }
     },
     "agentprotocol": {
       "name": "AI Agent Protocol",
@@ -119,7 +339,25 @@
       "home": "https://www.w3.org/community/agentprotocol/",
       "id": "agentprotocol",
       "messages": 270,
-      "cluster": "AI"
+      "list_authors": 35,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/ai-agent-protocol",
+      "github_stats": {
+        "stargazers": 79,
+        "forks": 18,
+        "open_issues": 31,
+        "pushed_at": "2026-12-02T14:13:59Z",
+        "repo_name": "w3c-cg/ai-agent-protocol",
+        "subscribers": 20
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 6,
+        "comments": 35,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 15
+      }
     },
     "aikr": {
       "name": "AI KR (Artificial Intelligence Knowledge Representation)",
@@ -127,7 +365,25 @@
       "home": "https://www.w3.org/community/aikr/",
       "id": "aikr",
       "messages": 169,
-      "cluster": "semantic Web"
+      "list_authors": 28,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/aikr",
+      "github_stats": {
+        "stargazers": 7,
+        "forks": 19,
+        "open_issues": 41,
+        "pushed_at": "2026-12-02T05:37:36Z",
+        "repo_name": "w3c-cg/aikr",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 47,
+        "comments": 99,
+        "truncated": false,
+        "openers": 20,
+        "commenters": 17
+      }
     },
     "agent-identity": {
       "name": "Agent Identity Registry Protocol",
@@ -135,7 +391,25 @@
       "home": "https://www.w3.org/community/agent-identity/",
       "id": "agent-identity",
       "messages": 179,
-      "cluster": "AI"
+      "list_authors": 28,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/agent-identity",
+      "github_stats": {
+        "stargazers": 7,
+        "forks": 2,
+        "open_issues": 7,
+        "pushed_at": "2026-11-27T22:23:11Z",
+        "repo_name": "w3c-cg/agent-identity",
+        "subscribers": 3
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 7,
+        "comments": 0,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 0
+      }
     },
     "act-r": {
       "name": "ACT Rules",
@@ -143,7 +417,25 @@
       "home": "https://www.w3.org/community/act-r/",
       "id": "act-r",
       "messages": 20,
-      "cluster": "a11y"
+      "list_authors": 9,
+      "cluster": "a11y",
+      "github_link": "https://github.com/act-rules",
+      "github_stats": {
+        "repo_name": "act-rules/act-rules.github.io",
+        "repos": 18,
+        "stargazers": 196,
+        "forks": 100,
+        "open_issues": 397,
+        "pushed_at": "2026-12-03T10:45:03Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 60,
+        "comments": 265,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 19
+      }
     },
     "webextensions": {
       "name": "WebExtensions",
@@ -151,7 +443,25 @@
       "home": "https://www.w3.org/community/webextensions/",
       "id": "webextensions",
       "messages": 2,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c/webextensions",
+      "github_stats": {
+        "stargazers": 729,
+        "forks": 104,
+        "open_issues": 564,
+        "pushed_at": "2026-12-04T02:30:36Z",
+        "repo_name": "w3c/webextensions",
+        "subscribers": 86
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 153,
+        "comments": 1029,
+        "truncated": false,
+        "openers": 34,
+        "commenters": 61
+      }
     },
     "schemaorg": {
       "name": "Schema.org",
@@ -159,7 +469,25 @@
       "home": "https://www.w3.org/community/schemaorg/",
       "id": "schemaorg",
       "messages": 3,
-      "cluster": "semantic Web"
+      "list_authors": 3,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/schemaorg",
+      "github_stats": {
+        "repo_name": "schemaorg/schemaorg",
+        "repos": 5,
+        "stargazers": 6378,
+        "forks": 1012,
+        "open_issues": 580,
+        "pushed_at": "2026-12-03T23:41:34Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 124,
+        "comments": 244,
+        "truncated": false,
+        "openers": 45,
+        "commenters": 61
+      }
     },
     "music-notation": {
       "name": "Music Notation",
@@ -167,7 +495,25 @@
       "home": "https://www.w3.org/community/music-notation/",
       "id": "music-notation",
       "messages": 13,
-      "cluster": "media"
+      "list_authors": 1,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c/smufl",
+      "github_stats": {
+        "stargazers": 267,
+        "forks": 40,
+        "open_issues": 138,
+        "pushed_at": "2026-11-05T09:58:47Z",
+        "repo_name": "w3c-cg/smufl",
+        "subscribers": 58
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 9,
+        "comments": 20,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 7
+      }
     },
     "cogai": {
       "name": "Cognitive AI",
@@ -175,7 +521,25 @@
       "home": "https://www.w3.org/community/cogai/",
       "id": "cogai",
       "messages": 41,
-      "cluster": "AI"
+      "list_authors": 14,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/cogai",
+      "github_stats": {
+        "stargazers": 81,
+        "forks": 30,
+        "open_issues": 90,
+        "pushed_at": "2026-09-02T15:47:47Z",
+        "repo_name": "w3c-cg/cogai",
+        "subscribers": 19
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 58,
+        "comments": 1,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "ai-agent-memory-interop": {
       "name": "AI Agent Memory Interoperability",
@@ -183,7 +547,9 @@
       "home": "https://www.w3.org/community/ai-agent-memory-interop/",
       "id": "ai-agent-memory-interop",
       "messages": 111,
-      "cluster": "AI"
+      "list_authors": 20,
+      "cluster": "AI",
+      "github_link": null
     },
     "ucm": {
       "name": "Unified Care Model",
@@ -191,7 +557,25 @@
       "home": "https://www.w3.org/community/ucm/",
       "id": "ucm",
       "messages": 40,
-      "cluster": "society"
+      "list_authors": 5,
+      "cluster": "society",
+      "github_link": "https://github.com/w3c-cg/ucm",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 2,
+        "open_issues": 22,
+        "pushed_at": "2026-12-03T15:29:43Z",
+        "repo_name": "w3c-cg/ucm",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 64,
+        "comments": 60,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 5
+      }
     },
     "nordic-accessibility": {
       "name": "Nordic Accessibility",
@@ -199,7 +583,25 @@
       "home": "https://www.w3.org/community/nordic-accessibility/",
       "id": "nordic-accessibility",
       "messages": 28,
-      "cluster": "a11y"
+      "list_authors": 3,
+      "cluster": "a11y",
+      "github_link": "https://github.com/Nordic-Accessibility-Community-Group",
+      "github_stats": {
+        "repo_name": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "repos": 4,
+        "stargazers": 23,
+        "forks": 16,
+        "open_issues": 3,
+        "pushed_at": "2026-12-01T14:50:20Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 64,
+        "comments": 4,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 2
+      }
     },
     "ontolex": {
       "name": "Ontology-Lexica",
@@ -207,7 +609,25 @@
       "home": "https://www.w3.org/community/ontolex/",
       "id": "ontolex",
       "messages": 40,
-      "cluster": "semantic Web"
+      "list_authors": 7,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/cimiano/ontolex",
+      "github_stats": {
+        "stargazers": 35,
+        "forks": 16,
+        "open_issues": 10,
+        "pushed_at": "2026-12-01T08:43:06Z",
+        "repo_name": "ontolex/ontolex",
+        "subscribers": 14
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 43,
+        "comments": 24,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 6
+      }
     },
     "solid": {
       "name": "Solid",
@@ -215,7 +635,25 @@
       "home": "https://www.w3.org/community/solid/",
       "id": "solid",
       "messages": 69,
-      "cluster": "decentralised web"
+      "list_authors": 19,
+      "cluster": "decentralised web",
+      "github_link": "https://github.com/solid/specification",
+      "github_stats": {
+        "stargazers": 569,
+        "forks": 124,
+        "open_issues": 212,
+        "pushed_at": "2026-12-02T20:59:34Z",
+        "repo_name": "solid/specification",
+        "subscribers": 48
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 20,
+        "comments": 172,
+        "truncated": false,
+        "openers": 6,
+        "commenters": 14
+      }
     },
     "ixml": {
       "name": "Invisible Markup",
@@ -223,7 +661,25 @@
       "home": "https://www.w3.org/community/ixml/",
       "id": "ixml",
       "messages": 107,
-      "cluster": "XML"
+      "list_authors": 17,
+      "cluster": "XML",
+      "github_link": "https://github.com/invisibleXML",
+      "github_stats": {
+        "repo_name": "invisibleXML/ixml",
+        "repos": 2,
+        "stargazers": 77,
+        "forks": 15,
+        "open_issues": 0,
+        "pushed_at": "2026-05-12T12:17:21Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "rdf-tests": {
       "name": "RDF Test Suite Curation",
@@ -231,7 +687,25 @@
       "home": "https://www.w3.org/community/rdf-tests/",
       "id": "rdf-tests",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c/rdf-tests",
+      "github_stats": {
+        "stargazers": 74,
+        "forks": 39,
+        "open_issues": 56,
+        "pushed_at": "2026-12-01T14:37:08Z",
+        "repo_name": "w3c/rdf-tests",
+        "subscribers": 28
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 64,
+        "comments": 218,
+        "truncated": false,
+        "openers": 17,
+        "commenters": 19
+      }
     },
     "accessible-syncmedia-pub": {
       "name": "Accessible Synchronized Multimedia for Publishing",
@@ -239,7 +713,25 @@
       "home": "https://www.w3.org/community/accessible-syncmedia-pub/",
       "id": "accessible-syncmedia-pub",
       "messages": 30,
-      "cluster": "a11y"
+      "list_authors": 8,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/accessible-syncmedia-pub",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 3,
+        "open_issues": 68,
+        "pushed_at": "2026-11-30T22:15:29Z",
+        "repo_name": "w3c-cg/accessible-syncmedia-pub",
+        "subscribers": 6
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 70,
+        "comments": 7,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 3
+      }
     },
     "publishingcg": {
       "name": "Publishing",
@@ -247,7 +739,25 @@
       "home": "https://www.w3.org/community/publishingcg/",
       "id": "publishingcg",
       "messages": 73,
-      "cluster": "publishing"
+      "list_authors": 18,
+      "cluster": "publishing",
+      "github_link": "https://github.com/w3c-cg/publishingcg",
+      "github_stats": {
+        "stargazers": 35,
+        "forks": 4,
+        "open_issues": 61,
+        "pushed_at": "2026-11-12T14:36:57Z",
+        "repo_name": "w3c-cg/publishingcg",
+        "subscribers": 42
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 13,
+        "comments": 40,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 13
+      }
     },
     "shex": {
       "name": "Shape Expressions",
@@ -255,7 +765,25 @@
       "home": "https://www.w3.org/community/shex/",
       "id": "shex",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/shexSpec",
+      "github_stats": {
+        "repo_name": "shexSpec/shexTest",
+        "repos": 24,
+        "stargazers": 74,
+        "forks": 54,
+        "open_issues": 153,
+        "pushed_at": "2026-11-19T04:20:50Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 31,
+        "comments": 13,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 3
+      }
     },
     "openactive": {
       "name": "OpenActive",
@@ -263,7 +791,25 @@
       "home": "https://www.w3.org/community/openactive/",
       "id": "openactive",
       "messages": 0,
-      "cluster": "open data"
+      "list_authors": 0,
+      "cluster": "open data",
+      "github_link": "https://github.com/openactive",
+      "github_stats": {
+        "repo_name": "openactive/openactive-monitor-api",
+        "repos": 77,
+        "stargazers": 61,
+        "forks": 82,
+        "open_issues": 820,
+        "pushed_at": "2026-12-03T16:09:20Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 50,
+        "comments": 72,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 6
+      }
     },
     "typed-context-protocol": {
       "name": "Typed Context Protocol",
@@ -271,7 +817,25 @@
       "home": "https://www.w3.org/community/typed-context-protocol/",
       "id": "typed-context-protocol",
       "messages": 2,
-      "cluster": "AI"
+      "list_authors": 2,
+      "cluster": "AI",
+      "github_link": "https://github.com/typed-context-protocol",
+      "github_stats": {
+        "repo_name": "typed-context-protocol/specification",
+        "repos": 5,
+        "stargazers": 1,
+        "forks": 0,
+        "open_issues": 8,
+        "pushed_at": "2026-10-24T21:44:09Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 31,
+        "comments": 2,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 1
+      }
     },
     "kg-construct": {
       "name": "Knowledge Graph Construction",
@@ -279,7 +843,25 @@
       "home": "https://www.w3.org/community/kg-construct/",
       "id": "kg-construct",
       "messages": 1,
-      "cluster": "semantic Web"
+      "list_authors": 1,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/kg-construct",
+      "github_stats": {
+        "repo_name": "kg-construct/BURP",
+        "repos": 36,
+        "stargazers": 238,
+        "forks": 181,
+        "open_issues": 172,
+        "pushed_at": "2026-12-03T09:45:39Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 58,
+        "comments": 64,
+        "truncated": false,
+        "openers": 14,
+        "commenters": 10
+      }
     },
     "atag": {
       "name": "Authoring Tool Accessibility Guidelines",
@@ -287,7 +869,25 @@
       "home": "https://www.w3.org/community/atag/",
       "id": "atag",
       "messages": 43,
-      "cluster": "a11y"
+      "list_authors": 9,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/atag",
+      "github_stats": {
+        "stargazers": 12,
+        "forks": 8,
+        "open_issues": 8,
+        "pushed_at": "2026-12-01T01:46:11Z",
+        "repo_name": "w3c-cg/atag",
+        "subscribers": 7
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 13,
+        "comments": 6,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 4
+      }
     },
     "pm-kr": {
       "name": "Procedural Memory Knowledge Representation",
@@ -295,7 +895,25 @@
       "home": "https://www.w3.org/community/pm-kr/",
       "id": "pm-kr",
       "messages": 64,
-      "cluster": "semantic Web"
+      "list_authors": 15,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/pm-kr",
+      "github_stats": {
+        "stargazers": 5,
+        "forks": 1,
+        "open_issues": 4,
+        "pushed_at": "2026-11-27T21:21:42Z",
+        "repo_name": "w3c-cg/pm-kr",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 3,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "open-ui": {
       "name": "Open UI",
@@ -303,7 +921,25 @@
       "home": "https://www.w3.org/community/open-ui/",
       "id": "open-ui",
       "messages": 3,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/openui",
+      "github_stats": {
+        "repo_name": "openui/open-ui",
+        "repos": 2,
+        "stargazers": 4588,
+        "forks": 231,
+        "open_issues": 300,
+        "pushed_at": "2026-12-01T18:02:37Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 46,
+        "comments": 225,
+        "truncated": false,
+        "openers": 19,
+        "commenters": 27
+      }
     },
     "boost-01": {
       "name": "Biomass Open Origin Specification for Tracking (BOOST)",
@@ -311,7 +947,25 @@
       "home": "https://www.w3.org/community/boost-01/",
       "id": "boost-01",
       "messages": 8,
-      "cluster": "society"
+      "list_authors": 3,
+      "cluster": "society",
+      "github_link": "https://github.com/BOOST-Working-Group/BOOST",
+      "github_stats": {
+        "stargazers": 7,
+        "forks": 0,
+        "open_issues": 46,
+        "pushed_at": "2026-11-18T23:44:56Z",
+        "repo_name": "Biogenics-Traceability/BOOST",
+        "subscribers": 3
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 35,
+        "comments": 24,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "aria-at": {
       "name": "ARIA and Assistive Technologies",
@@ -319,7 +973,25 @@
       "home": "https://www.w3.org/community/aria-at/",
       "id": "aria-at",
       "messages": 17,
-      "cluster": "a11y"
+      "list_authors": 7,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/aria-at",
+      "github_stats": {
+        "stargazers": 189,
+        "forks": 38,
+        "open_issues": 307,
+        "pushed_at": "2026-12-02T02:25:12Z",
+        "repo_name": "w3c-cg/aria-at",
+        "subscribers": 38
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 16,
+        "comments": 43,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 8
+      }
     },
     "global-inclusion": {
       "name": "Accessibility Internationalization",
@@ -327,7 +999,25 @@
       "home": "https://www.w3.org/community/global-inclusion/",
       "id": "global-inclusion",
       "messages": 34,
-      "cluster": "a11y"
+      "list_authors": 5,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/a11y-req-ja",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 10,
+        "pushed_at": "2026-12-03T02:51:42Z",
+        "repo_name": "w3c-cg/a11y-req-ja",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 10,
+        "comments": 7,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 2
+      }
     },
     "dpvcg": {
       "name": "Data Privacy Vocabularies and Controls",
@@ -335,7 +1025,25 @@
       "home": "https://www.w3.org/community/dpvcg/",
       "id": "dpvcg",
       "messages": 25,
-      "cluster": "semantic Web"
+      "list_authors": 9,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/dpv",
+      "github_stats": {
+        "stargazers": 84,
+        "forks": 38,
+        "open_issues": 129,
+        "pushed_at": "2026-11-18T15:37:20Z",
+        "repo_name": "w3c-cg/dpv",
+        "subscribers": 17
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 18,
+        "comments": 43,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 8
+      }
     },
     "ai-content-disclosure": {
       "name": "AI Content Disclosure",
@@ -343,7 +1051,25 @@
       "home": "https://www.w3.org/community/ai-content-disclosure/",
       "id": "ai-content-disclosure",
       "messages": 21,
-      "cluster": "AI"
+      "list_authors": 14,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/ai-content-disclosure",
+      "github_stats": {
+        "stargazers": 24,
+        "forks": 0,
+        "open_issues": 6,
+        "pushed_at": "2026-10-09T17:17:13Z",
+        "repo_name": "w3c-cg/ai-content-disclosure",
+        "subscribers": 6
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 15,
+        "comments": 17,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 6
+      }
     },
     "odrl": {
       "name": "ODRL",
@@ -351,7 +1077,25 @@
       "home": "https://www.w3.org/community/odrl/",
       "id": "odrl",
       "messages": 25,
-      "cluster": "semantic Web"
+      "list_authors": 7,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c/odrl",
+      "github_stats": {
+        "stargazers": 44,
+        "forks": 18,
+        "open_issues": 58,
+        "pushed_at": "2026-12-03T11:01:33Z",
+        "repo_name": "w3c/odrl",
+        "subscribers": 32
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 17,
+        "comments": 54,
+        "truncated": false,
+        "openers": 8,
+        "commenters": 11
+      }
     },
     "reconciliation": {
       "name": "Entity Reconciliation",
@@ -359,7 +1103,25 @@
       "home": "https://www.w3.org/community/reconciliation/",
       "id": "reconciliation",
       "messages": 14,
-      "cluster": "semantic Web"
+      "list_authors": 4,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/reconciliation-api",
+      "github_stats": {
+        "repo_name": "reconciliation-api/testbench",
+        "repos": 5,
+        "stargazers": 61,
+        "forks": 23,
+        "open_issues": 63,
+        "pushed_at": "2026-11-18T20:46:53Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 10,
+        "comments": 20,
+        "truncated": false,
+        "openers": 6,
+        "commenters": 6
+      }
     },
     "holon": {
       "name": "Holon Graph",
@@ -367,7 +1129,25 @@
       "home": "https://www.w3.org/community/holon/",
       "id": "holon",
       "messages": 17,
-      "cluster": "semantic Web"
+      "list_authors": 4,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/holon",
+      "github_stats": {
+        "stargazers": 44,
+        "forks": 5,
+        "open_issues": 0,
+        "pushed_at": "2026-11-20T15:49:56Z",
+        "repo_name": "w3c-cg/holon",
+        "subscribers": 8
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "ujg": {
       "name": "User Journey Graph (UJG)",
@@ -375,7 +1155,25 @@
       "home": "https://www.w3.org/community/ujg/",
       "id": "ujg",
       "messages": 3,
-      "cluster": null
+      "list_authors": 1,
+      "cluster": null,
+      "github_link": "https://github.com/openuji/spec-ujg",
+      "github_stats": {
+        "stargazers": 14,
+        "forks": 4,
+        "open_issues": 3,
+        "pushed_at": "2026-12-03T16:01:08Z",
+        "repo_name": "openuji/spec-ujg",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 32,
+        "comments": 1,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "bioschemas": {
       "name": "Bioschemas for lifesciences",
@@ -383,7 +1181,25 @@
       "home": "https://www.w3.org/community/bioschemas/",
       "id": "bioschemas",
       "messages": 3,
-      "cluster": "semantic Web"
+      "list_authors": 1,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/bioschemas",
+      "github_stats": {
+        "repo_name": "BioSchemas/bioschemas.github.io",
+        "repos": 24,
+        "stargazers": 118,
+        "forks": 178,
+        "open_issues": 218,
+        "pushed_at": "2026-11-24T09:51:37Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 15,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 4
+      }
     },
     "atp": {
       "name": "Agent Trust Protocol (ATP)",
@@ -391,7 +1207,25 @@
       "home": "https://www.w3.org/community/atp/",
       "id": "atp",
       "messages": 21,
-      "cluster": "AI"
+      "list_authors": 8,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/atp",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 0,
+        "open_issues": 11,
+        "pushed_at": "2026-12-01T14:23:37Z",
+        "repo_name": "w3c-cg/atp",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 11,
+        "comments": 38,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 4
+      }
     },
     "rdf-dev": {
       "name": "RDF-DEV",
@@ -399,7 +1233,25 @@
       "home": "https://www.w3.org/community/rdf-dev/",
       "id": "rdf-dev",
       "messages": 5,
-      "cluster": "semantic Web"
+      "list_authors": 5,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/rdf-star",
+      "github_stats": {
+        "stargazers": 129,
+        "forks": 22,
+        "open_issues": 34,
+        "pushed_at": "2026-05-11T11:27:43Z",
+        "repo_name": "w3c-cg/rdf-star",
+        "subscribers": 35
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "webagents": {
       "name": "Autonomous Agents on the Web",
@@ -407,7 +1259,25 @@
       "home": "https://www.w3.org/community/webagents/",
       "id": "webagents",
       "messages": 22,
-      "cluster": "AI"
+      "list_authors": 11,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/webagents",
+      "github_stats": {
+        "stargazers": 50,
+        "forks": 22,
+        "open_issues": 27,
+        "pushed_at": "2026-11-27T15:29:48Z",
+        "repo_name": "w3c-cg/webagents",
+        "subscribers": 11
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 3,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 1
+      }
     },
     "s-agent-comm": {
       "name": "Semantic Agent Communication",
@@ -415,7 +1285,25 @@
       "home": "https://www.w3.org/community/s-agent-comm/",
       "id": "s-agent-comm",
       "messages": 32,
-      "cluster": "semantic Web"
+      "list_authors": 9,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/s-agent-comm",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 2,
+        "open_issues": 2,
+        "pushed_at": "2025-12-15T08:25:42Z",
+        "repo_name": "w3c-cg/s-agent-comm",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 2,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "w3process": {
       "name": "W3C Process",
@@ -423,7 +1311,25 @@
       "home": "https://www.w3.org/community/w3process/",
       "id": "w3process",
       "messages": 15,
-      "cluster": "W3C"
+      "list_authors": 6,
+      "cluster": "W3C",
+      "github_link": "https://github.com/w3c/process",
+      "github_stats": {
+        "stargazers": 263,
+        "forks": 198,
+        "open_issues": 42,
+        "pushed_at": "2026-12-03T22:13:01Z",
+        "repo_name": "w3c/process",
+        "subscribers": 66
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 16,
+        "comments": 181,
+        "truncated": false,
+        "openers": 8,
+        "commenters": 27
+      }
     },
     "rsp": {
       "name": "RDF Stream Processing",
@@ -431,7 +1337,25 @@
       "home": "https://www.w3.org/community/rsp/",
       "id": "rsp",
       "messages": 23,
-      "cluster": "semantic Web"
+      "list_authors": 5,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/rsp",
+      "github_stats": {
+        "stargazers": 10,
+        "forks": 2,
+        "open_issues": 14,
+        "pushed_at": "2026-10-22T22:02:41Z",
+        "repo_name": "w3c-cg/rsp",
+        "subscribers": 7
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 13,
+        "comments": 33,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 5
+      }
     },
     "vc-haip": {
       "name": "High Assurance Profile for W3C VCDM 2.0",
@@ -439,7 +1363,25 @@
       "home": "https://www.w3.org/community/vc-haip/",
       "id": "vc-haip",
       "messages": 3,
-      "cluster": "W3C"
+      "list_authors": 3,
+      "cluster": "W3C",
+      "github_link": "https://github.com/w3c-cg/vc-haip",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 2,
+        "open_issues": 8,
+        "pushed_at": "2026-12-03T16:32:26Z",
+        "repo_name": "w3c-cg/vc-haip",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 9,
+        "comments": 25,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 3
+      }
     },
     "xformsusers": {
       "name": "XForms Users",
@@ -447,7 +1389,9 @@
       "home": "https://www.w3.org/community/xformsusers/",
       "id": "xformsusers",
       "messages": 48,
-      "cluster": "XML"
+      "list_authors": 4,
+      "cluster": "XML",
+      "github_link": null
     },
     "hclscg": {
       "name": "Semantic Web in Health Care and Life Sciences",
@@ -455,7 +1399,25 @@
       "home": "https://www.w3.org/community/hclscg/",
       "id": "hclscg",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/W3C-HCLS",
+      "github_stats": {
+        "repo_name": "W3C-HCLS/w3c-ddi",
+        "repos": 1,
+        "stargazers": 2,
+        "forks": 6,
+        "open_issues": 1,
+        "pushed_at": "2018-06-21T13:38:06Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "audio-comgp": {
       "name": "Audio",
@@ -463,7 +1425,25 @@
       "home": "https://www.w3.org/community/audio-comgp/",
       "id": "audio-comgp",
       "messages": 1,
-      "cluster": "media"
+      "list_authors": 1,
+      "cluster": "media",
+      "github_link": "https://github.com/WebAudio/web-audio-cg",
+      "github_stats": {
+        "stargazers": 76,
+        "forks": 5,
+        "open_issues": 6,
+        "pushed_at": "2020-06-12T08:12:40Z",
+        "repo_name": "WebAudio/web-audio-cg",
+        "subscribers": 28
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "design-tokens": {
       "name": "Design Tokens",
@@ -471,7 +1451,25 @@
       "home": "https://www.w3.org/community/design-tokens/",
       "id": "design-tokens",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/design-tokens/community-group",
+      "github_stats": {
+        "stargazers": 2198,
+        "forks": 101,
+        "open_issues": 98,
+        "pushed_at": "2026-11-01T16:13:47Z",
+        "repo_name": "design-tokens/community-group",
+        "subscribers": 234
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 8,
+        "comments": 16,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 11
+      }
     },
     "privacycg": {
       "name": "Privacy",
@@ -479,7 +1477,25 @@
       "home": "https://www.w3.org/community/privacycg/",
       "id": "privacycg",
       "messages": 6,
-      "cluster": "security & privacy"
+      "list_authors": 2,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/privacycg",
+      "github_stats": {
+        "repo_name": "privacycg/storage-access",
+        "repos": 17,
+        "stargazers": 1306,
+        "forks": 338,
+        "open_issues": 296,
+        "pushed_at": "2026-10-26T11:38:54Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 10,
+        "comments": 5,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 4
+      }
     },
     "w3c-open-source-program": {
       "name": "W3C Open Source Program",
@@ -487,7 +1503,25 @@
       "home": "https://www.w3.org/community/w3c-open-source-program/",
       "id": "w3c-open-source-program",
       "messages": 3,
-      "cluster": "W3C"
+      "list_authors": 2,
+      "cluster": "W3C",
+      "github_link": "https://github.com/w3c-oss/open-source-program",
+      "github_stats": {
+        "stargazers": 9,
+        "forks": 4,
+        "open_issues": 1,
+        "pushed_at": "2026-12-03T21:43:27Z",
+        "repo_name": "w3c-oss/open-source-program",
+        "subscribers": 5
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 8,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 2
+      }
     },
     "dds": {
       "name": "DDS: Decentralized Deliberation Stack",
@@ -495,7 +1529,25 @@
       "home": "https://www.w3.org/community/dds/",
       "id": "dds",
       "messages": 15,
-      "cluster": "decentralised web"
+      "list_authors": 7,
+      "cluster": "decentralised web",
+      "github_link": "https://github.com/dds-wg",
+      "github_stats": {
+        "repo_name": "dds-wg/open-calls",
+        "repos": 3,
+        "stargazers": 20,
+        "forks": 7,
+        "open_issues": 23,
+        "pushed_at": "2026-11-11T12:36:30Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 14,
+        "comments": 1,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 1
+      }
     },
     "aiwss": {
       "name": "AI-Driven Web Standards Specification",
@@ -503,7 +1555,9 @@
       "home": "https://www.w3.org/community/aiwss/",
       "id": "aiwss",
       "messages": 28,
-      "cluster": "AI"
+      "list_authors": 8,
+      "cluster": "AI",
+      "github_link": null
     },
     "ai-computed-provenance": {
       "name": "AI Computed Provenance",
@@ -511,7 +1565,25 @@
       "home": "https://www.w3.org/community/ai-computed-provenance/",
       "id": "ai-computed-provenance",
       "messages": 23,
-      "cluster": "AI"
+      "list_authors": 4,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/ai-computed-provenance",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 1,
+        "open_issues": 1,
+        "pushed_at": "2026-09-24T05:51:30Z",
+        "repo_name": "w3c-cg/ai-computed-provenance",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 1,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "unhosted": {
       "name": "Unhosted Web",
@@ -519,7 +1591,25 @@
       "home": "https://www.w3.org/community/unhosted/",
       "id": "unhosted",
       "messages": 1,
-      "cluster": "decentralised web"
+      "list_authors": 1,
+      "cluster": "decentralised web",
+      "github_link": "https://github.com/remotestorage/spec",
+      "github_stats": {
+        "stargazers": 93,
+        "forks": 6,
+        "open_issues": 25,
+        "pushed_at": "2026-06-13T14:43:55Z",
+        "repo_name": "remotestorage/spec",
+        "subscribers": 14
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 7,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 3
+      }
     },
     "pwe": {
       "name": "Positive Work Environment",
@@ -527,7 +1617,25 @@
       "home": "https://www.w3.org/community/pwe/",
       "id": "pwe",
       "messages": 7,
-      "cluster": "society"
+      "list_authors": 5,
+      "cluster": "society",
+      "github_link": "https://github.com/w3c/PWETF",
+      "github_stats": {
+        "stargazers": 215,
+        "forks": 186,
+        "open_issues": 102,
+        "pushed_at": "2026-09-08T14:22:20Z",
+        "repo_name": "w3c-cg/PWETF",
+        "subscribers": 55
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 19,
+        "comments": 16,
+        "truncated": false,
+        "openers": 15,
+        "commenters": 9
+      }
     },
     "patcg": {
       "name": "Private Advertising Technology",
@@ -535,7 +1643,25 @@
       "home": "https://www.w3.org/community/patcg/",
       "id": "patcg",
       "messages": 19,
-      "cluster": "advertising"
+      "list_authors": 3,
+      "cluster": "advertising",
+      "github_link": "https://github.com/patcg",
+      "github_stats": {
+        "repo_name": "patcg/meetings",
+        "repos": 8,
+        "stargazers": 121,
+        "forks": 71,
+        "open_issues": 81,
+        "pushed_at": "2026-11-18T18:38:29Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 3,
+        "comments": 2,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 2
+      }
     },
     "online-safety": {
       "name": "Online Safety",
@@ -543,7 +1669,25 @@
       "home": "https://www.w3.org/community/online-safety/",
       "id": "online-safety",
       "messages": 4,
-      "cluster": "security & privacy"
+      "list_authors": 3,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/w3c-cg/online-safety",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 1,
+        "open_issues": 7,
+        "pushed_at": "2026-11-12T18:50:47Z",
+        "repo_name": "w3c-cg/online-safety",
+        "subscribers": 3
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 7,
+        "comments": 15,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 3
+      }
     },
     "a11yedge": {
       "name": "Accessibility at the Edge",
@@ -551,7 +1695,25 @@
       "home": "https://www.w3.org/community/a11yedge/",
       "id": "a11yedge",
       "messages": 7,
-      "cluster": "a11y"
+      "list_authors": 2,
+      "cluster": "a11y",
+      "github_link": "https://github.com/a11yedge",
+      "github_stats": {
+        "repo_name": "a11yedge/capabilities",
+        "repos": 3,
+        "stargazers": 4,
+        "forks": 10,
+        "open_issues": 34,
+        "pushed_at": "2026-11-10T21:32:57Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 13,
+        "comments": 1,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 1
+      }
     },
     "jim-graphics": {
       "name": "JIM Structured Graphics",
@@ -559,7 +1721,25 @@
       "home": "https://www.w3.org/community/jim-graphics/",
       "id": "jim-graphics",
       "messages": 1,
-      "cluster": null
+      "list_authors": 1,
+      "cluster": null,
+      "github_link": "https://github.com/w3c-cg/jim-graphics",
+      "github_stats": {
+        "stargazers": 4,
+        "forks": 3,
+        "open_issues": 47,
+        "pushed_at": "2026-10-27T18:17:12Z",
+        "repo_name": "w3c-cg/jim-graphics",
+        "subscribers": 4
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 7,
+        "comments": 22,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 1
+      }
     },
     "coa-cg": {
       "name": "Content and Originator Authenticity",
@@ -567,7 +1747,9 @@
       "home": "https://www.w3.org/community/coa-cg/",
       "id": "coa-cg",
       "messages": 4,
-      "cluster": "identity"
+      "list_authors": 2,
+      "cluster": "identity",
+      "github_link": null
     },
     "wot": {
       "name": "Web of Things",
@@ -575,7 +1757,25 @@
       "home": "https://www.w3.org/community/wot/",
       "id": "wot",
       "messages": 0,
-      "cluster": "IoT & devices"
+      "list_authors": 0,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/w3c-cg/wot-cg",
+      "github_stats": {
+        "stargazers": 24,
+        "forks": 15,
+        "open_issues": 18,
+        "pushed_at": "2026-10-30T15:59:46Z",
+        "repo_name": "w3c-cg/wot-cg",
+        "subscribers": 11
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 4,
+        "comments": 23,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 2
+      }
     },
     "equity": {
       "name": "Equity",
@@ -583,7 +1783,25 @@
       "home": "https://www.w3.org/community/equity/",
       "id": "equity",
       "messages": 17,
-      "cluster": "society"
+      "list_authors": 4,
+      "cluster": "society",
+      "github_link": "https://github.com/w3c-cg/equity-cg",
+      "github_stats": {
+        "stargazers": 5,
+        "forks": 4,
+        "open_issues": 0,
+        "pushed_at": "2026-11-09T14:05:36Z",
+        "repo_name": "w3c-cg/equity-cg",
+        "subscribers": 7
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "designsystemdocs": {
       "name": "Design System Documentation",
@@ -591,7 +1809,9 @@
       "home": "https://www.w3.org/community/designsystemdocs/",
       "id": "designsystemdocs",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": null
     },
     "coga-community": {
       "name": "Cognitive Accessibility",
@@ -599,7 +1819,9 @@
       "home": "https://www.w3.org/community/coga-community/",
       "id": "coga-community",
       "messages": 7,
-      "cluster": "a11y"
+      "list_authors": 2,
+      "cluster": "a11y",
+      "github_link": null
     },
     "maps4html": {
       "name": "Maps For HTML",
@@ -607,7 +1829,25 @@
       "home": "https://www.w3.org/community/maps4html/",
       "id": "maps4html",
       "messages": 1,
-      "cluster": "HTML"
+      "list_authors": 1,
+      "cluster": "HTML",
+      "github_link": "https://github.com/maps4html",
+      "github_stats": {
+        "repo_name": "Maps4HTML/MapML-Specification",
+        "repos": 16,
+        "stargazers": 208,
+        "forks": 107,
+        "open_issues": 505,
+        "pushed_at": "2026-11-15T01:18:18Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 13,
+        "comments": 3,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "fed-id": {
       "name": "Federated Identity",
@@ -615,7 +1855,25 @@
       "home": "https://www.w3.org/community/fed-id/",
       "id": "fed-id",
       "messages": 12,
-      "cluster": "identity"
+      "list_authors": 3,
+      "cluster": "identity",
+      "github_link": "https://github.com/fedidcg",
+      "github_stats": {
+        "repo_name": "fedidcg/native-app-idps",
+        "repos": 12,
+        "stargazers": 106,
+        "forks": 40,
+        "open_issues": 67,
+        "pushed_at": "2026-09-24T20:17:27Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 2,
+        "comments": 0,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 0
+      }
     },
     "threats-and-harms": {
       "name": "Threats and Harms",
@@ -623,7 +1881,25 @@
       "home": "https://www.w3.org/community/threats-and-harms/",
       "id": "threats-and-harms",
       "messages": 8,
-      "cluster": "security & privacy"
+      "list_authors": 3,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/w3c-cg/threats-and-harms",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-12-02T14:29:27Z",
+        "repo_name": "w3c-cg/threats-and-harms",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 9,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 3
+      }
     },
     "fdp": {
       "name": "FAIR Data Point",
@@ -631,7 +1907,25 @@
       "home": "https://www.w3.org/community/fdp/",
       "id": "fdp",
       "messages": 1,
-      "cluster": "open data"
+      "list_authors": 1,
+      "cluster": "open data",
+      "github_link": "https://github.com/fdp-specs/fdp-specs.github.io",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 2,
+        "open_issues": 22,
+        "pushed_at": "2026-11-26T08:00:33Z",
+        "repo_name": "fdp-specs/fdp-specs.github.io",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 45,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 4
+      }
     },
     "web-nfc": {
       "name": "Web NFC",
@@ -639,7 +1933,25 @@
       "home": "https://www.w3.org/community/web-nfc/",
       "id": "web-nfc",
       "messages": 1,
-      "cluster": "IoT & devices"
+      "list_authors": 1,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/w3c-cg/web-nfc",
+      "github_stats": {
+        "stargazers": 336,
+        "forks": 72,
+        "open_issues": 56,
+        "pushed_at": "2026-04-16T17:01:00Z",
+        "repo_name": "w3c-cg/web-nfc",
+        "subscribers": 55
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 9,
+        "comments": 1,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 1
+      }
     },
     "mqmcg": {
       "name": "Multidimensional Quality Metrics (MQM)",
@@ -647,7 +1959,9 @@
       "home": "https://www.w3.org/community/mqmcg/",
       "id": "mqmcg",
       "messages": 16,
-      "cluster": null
+      "list_authors": 5,
+      "cluster": null,
+      "github_link": null
     },
     "r2c2": {
       "name": "RDF Rust Common Crates",
@@ -655,7 +1969,25 @@
       "home": "https://www.w3.org/community/r2c2/",
       "id": "r2c2",
       "messages": 15,
-      "cluster": "semantic Web"
+      "list_authors": 6,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/r2c2",
+      "github_stats": {
+        "stargazers": 12,
+        "forks": 1,
+        "open_issues": 3,
+        "pushed_at": "2026-11-17T20:16:01Z",
+        "repo_name": "w3c-cg/r2c2",
+        "subscribers": 5
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 2,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "texttracks": {
       "name": "Web Media Text Tracks",
@@ -663,7 +1995,25 @@
       "home": "https://www.w3.org/community/texttracks/",
       "id": "texttracks",
       "messages": 8,
-      "cluster": "media"
+      "list_authors": 7,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c/webvtt",
+      "github_stats": {
+        "stargazers": 118,
+        "forks": 35,
+        "open_issues": 114,
+        "pushed_at": "2026-05-20T14:48:26Z",
+        "repo_name": "w3c/webvtt",
+        "subscribers": 38
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 6,
+        "comments": 54,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 10
+      }
     },
     "chem-web-pub": {
       "name": "Chemistry for the Web and Publishing",
@@ -671,7 +2021,25 @@
       "home": "https://www.w3.org/community/chem-web-pub/",
       "id": "chem-web-pub",
       "messages": 16,
-      "cluster": "publishing"
+      "list_authors": 7,
+      "cluster": "publishing",
+      "github_link": "https://github.com/benetech/AccessibleChemistry",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 3,
+        "open_issues": 0,
+        "pushed_at": "2019-05-08T15:35:25Z",
+        "repo_name": "benetech/AccessibleChemistry",
+        "subscribers": 5
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "ai-web-visibility": {
       "name": "AI Visibility Lifecycle Framework",
@@ -679,7 +2047,25 @@
       "home": "https://www.w3.org/community/ai-web-visibility/",
       "id": "ai-web-visibility",
       "messages": 14,
-      "cluster": "AI"
+      "list_authors": 7,
+      "cluster": "AI",
+      "github_link": "https://github.com/ai-visibility-architects/ai-visibility-lifecycle-cg/tree/main",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-07T01:21:20Z",
+        "repo_name": "ai-visibility-architects/ai-visibility-lifecycle-cg",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "council": {
       "name": "Community Group Program",
@@ -687,7 +2073,9 @@
       "home": "https://www.w3.org/community/council/",
       "id": "council",
       "messages": 12,
-      "cluster": "process"
+      "list_authors": 3,
+      "cluster": "process",
+      "github_link": null
     },
     "tdmrep": {
       "name": "Text and Data Mining Reservation Protocol",
@@ -695,7 +2083,25 @@
       "home": "https://www.w3.org/community/tdmrep/",
       "id": "tdmrep",
       "messages": 6,
-      "cluster": "open data"
+      "list_authors": 4,
+      "cluster": "open data",
+      "github_link": "https://github.com/w3c-cg/tdm-reservation-protocol",
+      "github_stats": {
+        "stargazers": 17,
+        "forks": 15,
+        "open_issues": 17,
+        "pushed_at": "2026-09-03T14:00:40Z",
+        "repo_name": "w3c-cg/tdm-reservation-protocol",
+        "subscribers": 16
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 3,
+        "comments": 6,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 3
+      }
     },
     "rumcg": {
       "name": "RUM",
@@ -703,7 +2109,25 @@
       "home": "https://www.w3.org/community/rumcg/",
       "id": "rumcg",
       "messages": 8,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/rum",
+      "github_stats": {
+        "stargazers": 12,
+        "forks": 2,
+        "open_issues": 15,
+        "pushed_at": "2026-10-20T13:53:05Z",
+        "repo_name": "w3c-cg/rum",
+        "subscribers": 10
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "recordweb": {
       "name": "RecordWeb",
@@ -711,7 +2135,9 @@
       "home": "https://www.w3.org/community/recordweb/",
       "id": "recordweb",
       "messages": 12,
-      "cluster": null
+      "list_authors": 2,
+      "cluster": null,
+      "github_link": null
     },
     "json-ld": {
       "name": "JSON for Linked Data",
@@ -719,7 +2145,25 @@
       "home": "https://www.w3.org/community/json-ld/",
       "id": "json-ld",
       "messages": 4,
-      "cluster": "semantic Web"
+      "list_authors": 3,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/json-ld",
+      "github_stats": {
+        "repo_name": "json-ld/cborld-registry",
+        "repos": 15,
+        "stargazers": 1001,
+        "forks": 193,
+        "open_issues": 132,
+        "pushed_at": "2026-07-30T17:23:45Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 5,
+        "comments": 6,
+        "truncated": false,
+        "openers": 5,
+        "commenters": 4
+      }
     },
     "webview": {
       "name": "WebView",
@@ -727,7 +2171,25 @@
       "home": "https://www.w3.org/community/webview/",
       "id": "webview",
       "messages": 9,
-      "cluster": "web platform"
+      "list_authors": 4,
+      "cluster": "web platform",
+      "github_link": "https://github.com/WebView-CG",
+      "github_stats": {
+        "repo_name": "WebView-CG/Compatibility-Data-Project",
+        "repos": 19,
+        "stargazers": 90,
+        "forks": 30,
+        "open_issues": 53,
+        "pushed_at": "2026-12-03T04:54:12Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 3,
+        "comments": 0,
+        "truncated": false,
+        "openers": 2,
+        "commenters": 0
+      }
     },
     "threat-modeling": {
       "name": "Threat Modeling",
@@ -735,7 +2197,25 @@
       "home": "https://www.w3.org/community/threat-modeling/",
       "id": "threat-modeling",
       "messages": 8,
-      "cluster": "security & privacy"
+      "list_authors": 3,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/w3c-cg/threat-modeling",
+      "github_stats": {
+        "stargazers": 34,
+        "forks": 14,
+        "open_issues": 5,
+        "pushed_at": "2026-12-03T10:35:28Z",
+        "repo_name": "w3c-cg/threat-modeling",
+        "subscribers": 10
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 4,
+        "comments": 17,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 6
+      }
     },
     "gen-ui": {
       "name": "Generative UI",
@@ -743,7 +2223,25 @@
       "home": "https://www.w3.org/community/gen-ui/",
       "id": "gen-ui",
       "messages": 5,
-      "cluster": "AI"
+      "list_authors": 4,
+      "cluster": "AI",
+      "github_link": "https://github.com/w3c-cg/gen-ui",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-03-31T16:04:17Z",
+        "repo_name": "w3c-cg/gen-ui",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "voiceinteraction": {
       "name": "Voice Interaction",
@@ -751,7 +2249,25 @@
       "home": "https://www.w3.org/community/voiceinteraction/",
       "id": "voiceinteraction",
       "messages": 13,
-      "cluster": "media"
+      "list_authors": 5,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c-cg/voiceinteraction",
+      "github_stats": {
+        "stargazers": 19,
+        "forks": 5,
+        "open_issues": 3,
+        "pushed_at": "2026-10-09T14:09:21Z",
+        "repo_name": "w3c-cg/voiceinteraction",
+        "subscribers": 18
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "opentrack": {
       "name": "OpenTrack",
@@ -759,7 +2275,25 @@
       "home": "https://www.w3.org/community/opentrack/",
       "id": "opentrack",
       "messages": 1,
-      "cluster": null
+      "list_authors": 1,
+      "cluster": null,
+      "github_link": "https://github.com/w3c/opentrack-cg",
+      "github_stats": {
+        "stargazers": 32,
+        "forks": 5,
+        "open_issues": 1,
+        "pushed_at": "2026-08-28T10:23:55Z",
+        "repo_name": "w3c-cg/opentrack-cg",
+        "subscribers": 14
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "nostr": {
       "name": "nostr",
@@ -767,7 +2301,25 @@
       "home": "https://www.w3.org/community/nostr/",
       "id": "nostr",
       "messages": 0,
-      "cluster": "decentralised web"
+      "list_authors": 0,
+      "cluster": "decentralised web",
+      "github_link": "https://github.com/nostrcg",
+      "github_stats": {
+        "repo_name": "nostrcg/devguide",
+        "repos": 6,
+        "stargazers": 35,
+        "forks": 11,
+        "open_issues": 47,
+        "pushed_at": "2026-11-29T10:45:44Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 7,
+        "comments": 4,
+        "truncated": false,
+        "openers": 4,
+        "commenters": 1
+      }
     },
     "facade-x": {
       "name": "Data Façades",
@@ -775,7 +2327,9 @@
       "home": "https://www.w3.org/community/facade-x/",
       "id": "facade-x",
       "messages": 15,
-      "cluster": "semantic Web"
+      "list_authors": 4,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "adaptation": {
       "name": "Adaptation and Personalization",
@@ -783,7 +2337,25 @@
       "home": "https://www.w3.org/community/adaptation/",
       "id": "adaptation",
       "messages": 11,
-      "cluster": "a11y"
+      "list_authors": 6,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/adaptation",
+      "github_stats": {
+        "stargazers": 7,
+        "forks": 0,
+        "open_issues": 2,
+        "pushed_at": "2026-08-15T16:09:09Z",
+        "repo_name": "w3c-cg/adaptation",
+        "subscribers": 3
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "sstim": {
       "name": "Sensory Stimulation Vocabulary",
@@ -791,7 +2363,25 @@
       "home": "https://www.w3.org/community/sstim/",
       "id": "sstim",
       "messages": 4,
-      "cluster": "semantic Web"
+      "list_authors": 2,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/sstim",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 1,
+        "open_issues": 3,
+        "pushed_at": "2026-12-04T00:28:50Z",
+        "repo_name": "w3c-cg/sstim",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 19,
+        "comments": 14,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 2
+      }
     },
     "webmediaapi": {
       "name": "Web Media API",
@@ -799,7 +2389,25 @@
       "home": "https://www.w3.org/community/webmediaapi/",
       "id": "webmediaapi",
       "messages": 2,
-      "cluster": "media"
+      "list_authors": 1,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c/webmediaporting",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 5,
+        "open_issues": 27,
+        "pushed_at": "2020-06-22T07:21:03Z",
+        "repo_name": "w3c-cg/webmediaporting",
+        "subscribers": 22
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "bdns": {
       "name": "Building Device Naming Standards",
@@ -807,7 +2415,25 @@
       "home": "https://www.w3.org/community/bdns/",
       "id": "bdns",
       "messages": 0,
-      "cluster": "IoT & devices"
+      "list_authors": 0,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/theodi/BDNS",
+      "github_stats": {
+        "stargazers": 79,
+        "forks": 43,
+        "open_issues": 41,
+        "pushed_at": "2026-10-07T08:36:16Z",
+        "repo_name": "theodi/BDNS",
+        "subscribers": 27
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 11,
+        "comments": 48,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 10
+      }
     },
     "webcomponents": {
       "name": "Web Components",
@@ -815,7 +2441,25 @@
       "home": "https://www.w3.org/community/webcomponents/",
       "id": "webcomponents",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/webcomponents-cg",
+      "github_stats": {
+        "stargazers": 234,
+        "forks": 13,
+        "open_issues": 12,
+        "pushed_at": "2026-05-05T13:09:34Z",
+        "repo_name": "w3c-cg/webcomponents-cg",
+        "subscribers": 50
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "metaverse-interop": {
       "name": "Metaverse Interoperability",
@@ -823,7 +2467,25 @@
       "home": "https://www.w3.org/community/metaverse-interop/",
       "id": "metaverse-interop",
       "messages": 7,
-      "cluster": "XR & games"
+      "list_authors": 5,
+      "cluster": "XR & games",
+      "github_link": "https://github.com/omigroup/OMI",
+      "github_stats": {
+        "stargazers": 329,
+        "forks": 22,
+        "open_issues": 13,
+        "pushed_at": "2025-10-01T17:37:41Z",
+        "repo_name": "omigroup/omigroup",
+        "subscribers": 29
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "antifraud": {
       "name": "Anti-Fraud",
@@ -831,7 +2493,25 @@
       "home": "https://www.w3.org/community/antifraud/",
       "id": "antifraud",
       "messages": 5,
-      "cluster": "security & privacy"
+      "list_authors": 2,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/antifraudcg",
+      "github_stats": {
+        "repo_name": "antifraudcg/meetings",
+        "repos": 8,
+        "stargazers": 78,
+        "forks": 28,
+        "open_issues": 37,
+        "pushed_at": "2026-07-15T14:49:15Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "arrm": {
       "name": "Accessibility Roles and Responsibilities Mapping (ARRM)",
@@ -839,7 +2519,9 @@
       "home": "https://www.w3.org/community/arrm/",
       "id": "arrm",
       "messages": 0,
-      "cluster": "a11y"
+      "list_authors": 0,
+      "cluster": "a11y",
+      "github_link": null
     },
     "dia": {
       "name": "Data Interoperating Architecture",
@@ -847,7 +2529,25 @@
       "home": "https://www.w3.org/community/dia/",
       "id": "dia",
       "messages": 4,
-      "cluster": "open data"
+      "list_authors": 3,
+      "cluster": "open data",
+      "github_link": "https://github.com/w3c-cg/dia",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 2,
+        "pushed_at": "2026-11-11T08:42:58Z",
+        "repo_name": "w3c-cg/dia",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 2,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "autofill": {
       "name": "Autofill",
@@ -855,7 +2555,9 @@
       "home": "https://www.w3.org/community/autofill/",
       "id": "autofill",
       "messages": 8,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": null
     },
     "wica": {
       "name": "Web Identity & Credentials Adoption",
@@ -863,7 +2565,25 @@
       "home": "https://www.w3.org/community/wica/",
       "id": "wica",
       "messages": 2,
-      "cluster": "identity"
+      "list_authors": 1,
+      "cluster": "identity",
+      "github_link": "https://github.com/digitalcredentialsdev/digitalcredentials.dev",
+      "github_stats": {
+        "stargazers": 19,
+        "forks": 8,
+        "open_issues": 22,
+        "pushed_at": "2026-10-30T20:12:00Z",
+        "repo_name": "digitalcredentialsdev/digitalcredentials.dev",
+        "subscribers": 9
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "aivs": {
       "name": "Agentic Integrity Verification Specification",
@@ -871,7 +2591,9 @@
       "home": "https://www.w3.org/community/aivs/",
       "id": "aivs",
       "messages": 3,
-      "cluster": "AI"
+      "list_authors": 3,
+      "cluster": "AI",
+      "github_link": null
     },
     "portableweb": {
       "name": "Portable Web Content Format (PortableWeb)",
@@ -879,7 +2601,25 @@
       "home": "https://www.w3.org/community/portableweb/",
       "id": "portableweb",
       "messages": 3,
-      "cluster": "publishing"
+      "list_authors": 1,
+      "cluster": "publishing",
+      "github_link": "https://github.com/w3c-cg/portableweb",
+      "github_stats": {
+        "stargazers": 4,
+        "forks": 1,
+        "open_issues": 8,
+        "pushed_at": "2026-11-02T23:46:54Z",
+        "repo_name": "w3c-cg/portableweb",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "agent-ready-video": {
       "name": "Agent-Ready Video",
@@ -887,7 +2627,9 @@
       "home": "https://www.w3.org/community/agent-ready-video/",
       "id": "agent-ready-video",
       "messages": 1,
-      "cluster": "media"
+      "list_authors": 1,
+      "cluster": "media",
+      "github_link": null
     },
     "games": {
       "name": "Games",
@@ -895,7 +2637,9 @@
       "home": "https://www.w3.org/community/games/",
       "id": "games",
       "messages": 8,
-      "cluster": "XR & games"
+      "list_authors": 5,
+      "cluster": "XR & games",
+      "github_link": null
     },
     "a2wf": {
       "name": "Agent-to-Web Framework (A2WF)",
@@ -903,7 +2647,9 @@
       "home": "https://www.w3.org/community/a2wf/",
       "id": "a2wf",
       "messages": 1,
-      "cluster": "AI"
+      "list_authors": 1,
+      "cluster": "AI",
+      "github_link": null
     },
     "adacg": {
       "name": "Agent Declaration and Assurance",
@@ -911,7 +2657,9 @@
       "home": "https://www.w3.org/community/adacg/",
       "id": "adacg",
       "messages": 2,
-      "cluster": "AI"
+      "list_authors": 2,
+      "cluster": "AI",
+      "github_link": null
     },
     "passkey-signing": {
       "name": "Passkey Document Signing",
@@ -919,7 +2667,9 @@
       "home": "https://www.w3.org/community/passkey-signing/",
       "id": "passkey-signing",
       "messages": 2,
-      "cluster": "identity"
+      "list_authors": 2,
+      "cluster": "identity",
+      "github_link": null
     },
     "web-bluetooth": {
       "name": "Web Bluetooth",
@@ -927,7 +2677,25 @@
       "home": "https://www.w3.org/community/web-bluetooth/",
       "id": "web-bluetooth",
       "messages": 0,
-      "cluster": "IoT & devices"
+      "list_authors": 0,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/WebBluetoothCG/web-bluetooth",
+      "github_stats": {
+        "stargazers": 1445,
+        "forks": 195,
+        "open_issues": 106,
+        "pushed_at": "2026-11-24T17:36:22Z",
+        "repo_name": "whatwg/bluetooth",
+        "subscribers": 148
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 8,
+        "comments": 18,
+        "truncated": false,
+        "openers": 7,
+        "commenters": 7
+      }
     },
     "miniapps": {
       "name": "MiniApps Ecosystem",
@@ -935,7 +2703,25 @@
       "home": "https://www.w3.org/community/miniapps/",
       "id": "miniapps",
       "messages": 6,
-      "cluster": "web platform"
+      "list_authors": 4,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c/miniapp",
+      "github_stats": {
+        "stargazers": 385,
+        "forks": 46,
+        "open_issues": 18,
+        "pushed_at": "2026-04-10T08:15:34Z",
+        "repo_name": "w3c/miniapp",
+        "subscribers": 50
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "docs-cg": {
       "name": "Documentation",
@@ -943,7 +2729,25 @@
       "home": "https://www.w3.org/community/docs-cg/",
       "id": "docs-cg",
       "messages": 3,
-      "cluster": "process"
+      "list_authors": 3,
+      "cluster": "process",
+      "github_link": "https://github.com/w3c-cg/webdocs",
+      "github_stats": {
+        "stargazers": 20,
+        "forks": 6,
+        "open_issues": 8,
+        "pushed_at": "2026-12-02T03:56:03Z",
+        "repo_name": "w3c-cg/webdocs",
+        "subscribers": 8
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 6,
+        "comments": 7,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 4
+      }
     },
     "meta-layer": {
       "name": "Meta-Layer Infrastructure",
@@ -951,7 +2755,25 @@
       "home": "https://www.w3.org/community/meta-layer/",
       "id": "meta-layer",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/meta-layer-infra",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-14T19:01:49Z",
+        "repo_name": "w3c-cg/meta-layer-infra",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "ethicalpresence": {
       "name": "Ethical Presence Anchoring",
@@ -959,7 +2781,25 @@
       "home": "https://www.w3.org/community/ethicalpresence/",
       "id": "ethicalpresence",
       "messages": 1,
-      "cluster": "society"
+      "list_authors": 1,
+      "cluster": "society",
+      "github_link": "https://github.com/w3c-cg/ethicalpresence",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-13T20:18:25Z",
+        "repo_name": "w3c-cg/ethicalpresence",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "browdatport": {
       "name": "Browser Data Portability",
@@ -967,7 +2807,9 @@
       "home": "https://www.w3.org/community/browdatport/",
       "id": "browdatport",
       "messages": 1,
-      "cluster": "browser"
+      "list_authors": 1,
+      "cluster": "browser",
+      "github_link": null
     },
     "sccg": {
       "name": "Screen Capture",
@@ -975,7 +2817,25 @@
       "home": "https://www.w3.org/community/sccg/",
       "id": "sccg",
       "messages": 3,
-      "cluster": "web platform"
+      "list_authors": 3,
+      "cluster": "web platform",
+      "github_link": "https://github.com/screen-share",
+      "github_stats": {
+        "repo_name": "screen-share/screen-share.github.io",
+        "repos": 7,
+        "stargazers": 72,
+        "forks": 16,
+        "open_issues": 23,
+        "pushed_at": "2026-05-23T11:30:46Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "civics": {
       "name": "Civic Technology",
@@ -983,7 +2843,9 @@
       "home": "https://www.w3.org/community/civics/",
       "id": "civics",
       "messages": 4,
-      "cluster": "society"
+      "list_authors": 2,
+      "cluster": "society",
+      "github_link": null
     },
     "dataspaces": {
       "name": "Dataspaces",
@@ -991,7 +2853,25 @@
       "home": "https://www.w3.org/community/dataspaces/",
       "id": "dataspaces",
       "messages": 4,
-      "cluster": "open data"
+      "list_authors": 2,
+      "cluster": "open data",
+      "github_link": "https://github.com/w3c-cg/dataspaces",
+      "github_stats": {
+        "stargazers": 13,
+        "forks": 7,
+        "open_issues": 4,
+        "pushed_at": "2026-05-11T16:57:24Z",
+        "repo_name": "w3c-cg/dataspaces",
+        "subscribers": 14
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "idaan": {
       "name": "India Digital Accessibility Advocacy Network (IDAAN)",
@@ -999,7 +2879,9 @@
       "home": "https://www.w3.org/community/idaan/",
       "id": "idaan",
       "messages": 3,
-      "cluster": "a11y"
+      "list_authors": 3,
+      "cluster": "a11y",
+      "github_link": null
     },
     "wfcg": {
       "name": "Web Frameworks",
@@ -1007,7 +2889,25 @@
       "home": "https://www.w3.org/community/wfcg/",
       "id": "wfcg",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/web-frameworks-cg/wfcg",
+      "github_stats": {
+        "stargazers": 4,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-09-29T21:46:37Z",
+        "repo_name": "web-frameworks-cg/wfcg",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "semantic-3d-a11y": {
       "name": "Semantic 3D Content Accessibility",
@@ -1015,7 +2915,9 @@
       "home": "https://www.w3.org/community/semantic-3d-a11y/",
       "id": "semantic-3d-a11y",
       "messages": 6,
-      "cluster": "semantic Web"
+      "list_authors": 3,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "nobuild": {
       "name": "No Build",
@@ -1023,7 +2925,9 @@
       "home": "https://www.w3.org/community/nobuild/",
       "id": "nobuild",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": null
     },
     "xproc-next": {
       "name": "XProc Next",
@@ -1031,7 +2935,25 @@
       "home": "https://www.w3.org/community/xproc-next/",
       "id": "xproc-next",
       "messages": 5,
-      "cluster": "XML"
+      "list_authors": 3,
+      "cluster": "XML",
+      "github_link": "https://github.com/xproc",
+      "github_stats": {
+        "repo_name": "xproc/xproc.org",
+        "repos": 29,
+        "stargazers": 110,
+        "forks": 64,
+        "open_issues": 154,
+        "pushed_at": "2026-04-06T14:16:51Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "web-adv": {
       "name": "Improving Web Advertising",
@@ -1039,7 +2961,25 @@
       "home": "https://www.w3.org/community/web-adv/",
       "id": "web-adv",
       "messages": 4,
-      "cluster": "advertising"
+      "list_authors": 2,
+      "cluster": "advertising",
+      "github_link": "https://github.com/w3c-cg/web-advertising",
+      "github_stats": {
+        "stargazers": 479,
+        "forks": 130,
+        "open_issues": 45,
+        "pushed_at": "2026-09-07T14:12:43Z",
+        "repo_name": "w3c-cg/web-advertising",
+        "subscribers": 177
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 11,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 4
+      }
     },
     "swag": {
       "name": "Security Web Application Guidelines",
@@ -1047,7 +2987,9 @@
       "home": "https://www.w3.org/community/swag/",
       "id": "swag",
       "messages": 5,
-      "cluster": "security & privacy"
+      "list_authors": 3,
+      "cluster": "security & privacy",
+      "github_link": null
     },
     "oasis": {
       "name": "Ontology for Agents, Systems, and Integration of Services",
@@ -1055,7 +2997,25 @@
       "home": "https://www.w3.org/community/oasis/",
       "id": "oasis",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/dfsantamaria/OASIS",
+      "github_stats": {
+        "stargazers": 10,
+        "forks": 6,
+        "open_issues": 0,
+        "pushed_at": "2026-04-21T13:31:00Z",
+        "repo_name": "dfsantamaria/OASIS",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 3,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "webforensics": {
       "name": "Web Forensics",
@@ -1063,7 +3023,9 @@
       "home": "https://www.w3.org/community/webforensics/",
       "id": "webforensics",
       "messages": 5,
-      "cluster": "security & privacy"
+      "list_authors": 3,
+      "cluster": "security & privacy",
+      "github_link": null
     },
     "cacg": {
       "name": "Cybernetic Avatar",
@@ -1071,7 +3033,25 @@
       "home": "https://www.w3.org/community/cacg/",
       "id": "cacg",
       "messages": 4,
-      "cluster": "XR & games"
+      "list_authors": 3,
+      "cluster": "XR & games",
+      "github_link": "https://github.com/daiyak/cacg",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2026-10-26T15:22:05Z",
+        "repo_name": "daiyak/cacg",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "adorai": {
       "name": "Advancing Democracy with Ontologies, Reasoning, and Artificial Intelligence (ADORAI)",
@@ -1079,7 +3059,9 @@
       "home": "https://www.w3.org/community/adorai/",
       "id": "adorai",
       "messages": 2,
-      "cluster": "AI"
+      "list_authors": null,
+      "cluster": "AI",
+      "github_link": null
     },
     "eudi-4-payments": {
       "name": "Payment Support for the EU Digital Identity Wallet",
@@ -1087,7 +3069,25 @@
       "home": "https://www.w3.org/community/eudi-4-payments/",
       "id": "eudi-4-payments",
       "messages": 1,
-      "cluster": "payments"
+      "list_authors": 1,
+      "cluster": "payments",
+      "github_link": "https://github.com/w3c-cg/eudi-4-payments",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 1,
+        "open_issues": 0,
+        "pushed_at": "2026-10-21T17:19:03Z",
+        "repo_name": "w3c-cg/eudi-4-payments",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "credibility": {
       "name": "Credible Web",
@@ -1095,7 +3095,25 @@
       "home": "https://www.w3.org/community/credibility/",
       "id": "credibility",
       "messages": 2,
-      "cluster": "identity"
+      "list_authors": 2,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c/credweb",
+      "github_stats": {
+        "stargazers": 26,
+        "forks": 6,
+        "open_issues": 3,
+        "pushed_at": "2026-06-30T09:36:00Z",
+        "repo_name": "w3c-cg/credweb",
+        "subscribers": 20
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "a11y-discov-vocab": {
       "name": "Accessibility Discoverability Vocabulary for Schema.org",
@@ -1103,7 +3121,25 @@
       "home": "https://www.w3.org/community/a11y-discov-vocab/",
       "id": "a11y-discov-vocab",
       "messages": 1,
-      "cluster": "semantic Web"
+      "list_authors": 1,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/a11y-discov-vocab",
+      "github_stats": {
+        "stargazers": 31,
+        "forks": 20,
+        "open_issues": 23,
+        "pushed_at": "2026-10-29T13:39:17Z",
+        "repo_name": "w3c-cg/a11y-discov-vocab",
+        "subscribers": 22
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 6,
+        "comments": 2,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 1
+      }
     },
     "vsc": {
       "name": "Verifiable Supply Chain",
@@ -1111,7 +3147,25 @@
       "home": "https://www.w3.org/community/vsc/",
       "id": "vsc",
       "messages": 0,
-      "cluster": "identity"
+      "list_authors": 0,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c-cg/vsc",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 3,
+        "open_issues": 5,
+        "pushed_at": "2026-07-17T11:05:19Z",
+        "repo_name": "w3c-cg/vsc",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "uw2i": {
       "name": "UTXO Web Wallet Interoperability",
@@ -1119,7 +3173,25 @@
       "home": "https://www.w3.org/community/uw2i/",
       "id": "uw2i",
       "messages": 0,
-      "cluster": "identity"
+      "list_authors": 0,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c-cg/uw2i",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 1,
+        "open_issues": 7,
+        "pushed_at": "2026-11-02T07:44:31Z",
+        "repo_name": "w3c-cg/uw2i",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 3,
+        "comments": 0,
+        "truncated": false,
+        "openers": 3,
+        "commenters": 0
+      }
     },
     "expath": {
       "name": "EXPath",
@@ -1127,7 +3199,25 @@
       "home": "https://www.w3.org/community/expath/",
       "id": "expath",
       "messages": 3,
-      "cluster": "XML"
+      "list_authors": 3,
+      "cluster": "XML",
+      "github_link": "https://github.com/expath/expath-cg",
+      "github_stats": {
+        "stargazers": 15,
+        "forks": 8,
+        "open_issues": 39,
+        "pushed_at": "2026-06-09T06:35:10Z",
+        "repo_name": "expath/expath-cg",
+        "subscribers": 18
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 5,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 1
+      }
     },
     "webhistory": {
       "name": "Web History",
@@ -1135,7 +3225,9 @@
       "home": "https://www.w3.org/community/webhistory/",
       "id": "webhistory",
       "messages": 3,
-      "cluster": null
+      "list_authors": 3,
+      "cluster": null,
+      "github_link": null
     },
     "colorweb": {
       "name": "Color on the Web",
@@ -1143,7 +3235,25 @@
       "home": "https://www.w3.org/community/colorweb/",
       "id": "colorweb",
       "messages": 2,
-      "cluster": null
+      "list_authors": 2,
+      "cluster": null,
+      "github_link": "https://github.com/w3c-cg/ColorWeb-CG",
+      "github_stats": {
+        "stargazers": 67,
+        "forks": 16,
+        "open_issues": 15,
+        "pushed_at": "2026-05-19T12:36:07Z",
+        "repo_name": "w3c-cg/ColorWeb-CG",
+        "subscribers": 33
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "smartcity-nordic": {
       "name": "Nordic Chapter Smart City / Web of Things",
@@ -1151,7 +3261,9 @@
       "home": "https://www.w3.org/community/smartcity-nordic/",
       "id": "smartcity-nordic",
       "messages": 2,
-      "cluster": "IoT & devices"
+      "list_authors": 2,
+      "cluster": "IoT & devices",
+      "github_link": null
     },
     "sustainability": {
       "name": "Sustainability",
@@ -1159,7 +3271,25 @@
       "home": "https://www.w3.org/community/sustainability/",
       "id": "sustainability",
       "messages": 1,
-      "cluster": "society"
+      "list_authors": 1,
+      "cluster": "society",
+      "github_link": "https://github.com/w3c-cg/sustainability",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-05-08T22:47:58Z",
+        "repo_name": "w3c-cg/sustainability",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "treecg": {
       "name": "TREE hypermedia",
@@ -1167,7 +3297,25 @@
       "home": "https://www.w3.org/community/treecg/",
       "id": "treecg",
       "messages": 2,
-      "cluster": "media"
+      "list_authors": 2,
+      "cluster": "media",
+      "github_link": "https://github.com/TREEcg",
+      "github_stats": {
+        "repo_name": "TREEcg/extract-cbd-shape",
+        "repos": 28,
+        "stargazers": 100,
+        "forks": 52,
+        "open_issues": 107,
+        "pushed_at": "2026-09-22T13:31:58Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 1,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 1
+      }
     },
     "ce-dpp": {
       "name": "Circular Economy and Digital Product Passports",
@@ -1175,7 +3323,9 @@
       "home": "https://www.w3.org/community/ce-dpp/",
       "id": "ce-dpp",
       "messages": 1,
-      "cluster": "society"
+      "list_authors": 1,
+      "cluster": "society",
+      "github_link": null
     },
     "agentic-arbitration": {
       "name": "Agentic Arbitration Protocol",
@@ -1183,7 +3333,9 @@
       "home": "https://www.w3.org/community/agentic-arbitration/",
       "id": "agentic-arbitration",
       "messages": 1,
-      "cluster": "AI"
+      "list_authors": 1,
+      "cluster": "AI",
+      "github_link": null
     },
     "aije": {
       "name": "AI Judgement Event",
@@ -1191,7 +3343,9 @@
       "home": "https://www.w3.org/community/aije/",
       "id": "aije",
       "messages": 0,
-      "cluster": "AI"
+      "list_authors": 0,
+      "cluster": "AI",
+      "github_link": null
     },
     "webscreens": {
       "name": "Second Screen",
@@ -1199,7 +3353,25 @@
       "home": "https://www.w3.org/community/webscreens/",
       "id": "webscreens",
       "messages": 3,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": "https://github.com/webscreens",
+      "github_stats": {
+        "repo_name": "webscreens/site-initiated-mirroring",
+        "repos": 9,
+        "stargazers": 53,
+        "forks": 21,
+        "open_issues": 16,
+        "pushed_at": "2024-09-14T23:28:40Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "immersive-captions": {
       "name": "Immersive Captions",
@@ -1207,7 +3379,25 @@
       "home": "https://www.w3.org/community/immersive-captions/",
       "id": "immersive-captions",
       "messages": 8,
-      "cluster": "a11y"
+      "list_authors": 4,
+      "cluster": "a11y",
+      "github_link": "https://github.com/michael-n-cooper/immersive-captions-cg",
+      "github_stats": {
+        "stargazers": 3,
+        "forks": 2,
+        "open_issues": 0,
+        "pushed_at": "2023-11-15T17:29:38Z",
+        "repo_name": "michael-n-cooper/immersive-captions-cg",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "css4": {
       "name": "CSS4",
@@ -1215,7 +3405,25 @@
       "home": "https://www.w3.org/community/css4/",
       "id": "css4",
       "messages": 2,
-      "cluster": "web platform"
+      "list_authors": 2,
+      "cluster": "web platform",
+      "github_link": "https://github.com/CSS-Next",
+      "github_stats": {
+        "repo_name": "CSS-Next/css-next",
+        "repos": 2,
+        "stargazers": 650,
+        "forks": 20,
+        "open_issues": 12,
+        "pushed_at": "2024-12-23T16:58:02Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "oki": {
       "name": "Ontologies and Knowledge Graphs in Industry",
@@ -1223,7 +3431,9 @@
       "home": "https://www.w3.org/community/oki/",
       "id": "oki",
       "messages": 2,
-      "cluster": "semantic Web"
+      "list_authors": 2,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "datadoc": {
       "name": "Data Documentation",
@@ -1231,7 +3441,25 @@
       "home": "https://www.w3.org/community/datadoc/",
       "id": "datadoc",
       "messages": 1,
-      "cluster": "open data"
+      "list_authors": 1,
+      "cluster": "open data",
+      "github_link": "https://github.com/w3c-cg/datadoc",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2025-11-26T12:20:06Z",
+        "repo_name": "w3c-cg/datadoc",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "uhds": {
       "name": "Universal Health Data Schemas for Privacy-Preserving AI",
@@ -1239,7 +3467,25 @@
       "home": "https://www.w3.org/community/uhds/",
       "id": "uhds",
       "messages": 1,
-      "cluster": "semantic Web"
+      "list_authors": 1,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/uhds",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-02-05T08:41:06Z",
+        "repo_name": "w3c-cg/uhds",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "web-content-browser-ai": {
       "name": "Web Content Browser for AI Agents",
@@ -1247,7 +3493,9 @@
       "home": "https://www.w3.org/community/web-content-browser-ai/",
       "id": "web-content-browser-ai",
       "messages": 0,
-      "cluster": "browser"
+      "list_authors": 0,
+      "cluster": "browser",
+      "github_link": null
     },
     "intro-layer": {
       "name": "Introduction Layer",
@@ -1255,7 +3503,9 @@
       "home": "https://www.w3.org/community/intro-layer/",
       "id": "intro-layer",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": null
     },
     "informationarchitecture": {
       "name": "Information Architecture",
@@ -1263,7 +3513,25 @@
       "home": "https://www.w3.org/community/informationarchitecture/",
       "id": "informationarchitecture",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/iacg",
+      "github_stats": {
+        "stargazers": 2,
+        "forks": 1,
+        "open_issues": 0,
+        "pushed_at": "2026-07-11T15:38:03Z",
+        "repo_name": "w3c-cg/iacg",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "bpmlod": {
       "name": "Best Practices for Multilingual Linked Open Data",
@@ -1271,7 +3539,25 @@
       "home": "https://www.w3.org/community/bpmlod/",
       "id": "bpmlod",
       "messages": 1,
-      "cluster": "semantic Web"
+      "list_authors": 1,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/bpmlod",
+      "github_stats": {
+        "repo_name": "bpmlod/Crosslingual_linking_report",
+        "repos": 16,
+        "stargazers": 5,
+        "forks": 4,
+        "open_issues": 7,
+        "pushed_at": "2025-03-03T08:10:13Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "lbd": {
       "name": "Linked Building Data",
@@ -1279,7 +3565,25 @@
       "home": "https://www.w3.org/community/lbd/",
       "id": "lbd",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-lbd-cg",
+      "github_stats": {
+        "repo_name": "w3c-lbd-cg/lbd",
+        "repos": 9,
+        "stargazers": 149,
+        "forks": 46,
+        "open_issues": 32,
+        "pushed_at": "2025-06-24T10:03:39Z"
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "audio-description": {
       "name": "Audio Description",
@@ -1287,7 +3591,25 @@
       "home": "https://www.w3.org/community/audio-description/",
       "id": "audio-description",
       "messages": 1,
-      "cluster": "media"
+      "list_authors": 1,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c/adpt",
+      "github_stats": {
+        "stargazers": 4,
+        "forks": 2,
+        "open_issues": 0,
+        "pushed_at": "2023-07-21T16:40:02Z",
+        "repo_name": "w3c/adpt",
+        "subscribers": 22
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "n3-dev": {
       "name": "Notation 3 (N3)",
@@ -1295,7 +3617,25 @@
       "home": "https://www.w3.org/community/n3-dev/",
       "id": "n3-dev",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c-cg/n3Builtins",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 1,
+        "open_issues": 3,
+        "pushed_at": "2026-06-03T11:57:27Z",
+        "repo_name": "w3c-cg/n3Builtins",
+        "subscribers": 4
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "sparql-dev": {
       "name": "SPARQL-dev",
@@ -1303,7 +3643,25 @@
       "home": "https://www.w3.org/community/sparql-dev/",
       "id": "sparql-dev",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/w3c/sparql-dev",
+      "github_stats": {
+        "stargazers": 126,
+        "forks": 20,
+        "open_issues": 157,
+        "pushed_at": "2026-05-11T08:42:30Z",
+        "repo_name": "w3c-cg/sparql-dev",
+        "subscribers": 65
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 2,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 2
+      }
     },
     "web-thing-protocol": {
       "name": "Web Thing Protocol",
@@ -1311,7 +3669,25 @@
       "home": "https://www.w3.org/community/web-thing-protocol/",
       "id": "web-thing-protocol",
       "messages": 0,
-      "cluster": "IoT & devices"
+      "list_authors": 0,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/w3c/web-thing-protocol",
+      "github_stats": {
+        "stargazers": 18,
+        "forks": 5,
+        "open_issues": 17,
+        "pushed_at": "2025-12-02T16:34:54Z",
+        "repo_name": "w3c/web-thing-protocol",
+        "subscribers": 14
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "cndid": {
       "name": "Chinese DID & VC",
@@ -1319,7 +3695,25 @@
       "home": "https://www.w3.org/community/cndid/",
       "id": "cndid",
       "messages": 1,
-      "cluster": "identity"
+      "list_authors": 1,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c-cg/cndid",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 2,
+        "open_issues": 0,
+        "pushed_at": "2026-03-23T13:46:11Z",
+        "repo_name": "w3c-cg/cndid",
+        "subscribers": 5
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "adva11yresources": {
       "name": "Advancing Accessibility Resources",
@@ -1327,7 +3721,25 @@
       "home": "https://www.w3.org/community/adva11yresources/",
       "id": "adva11yresources",
       "messages": 1,
-      "cluster": "a11y"
+      "list_authors": 1,
+      "cluster": "a11y",
+      "github_link": "https://github.com/w3c-cg/aar",
+      "github_stats": {
+        "stargazers": 7,
+        "forks": 2,
+        "open_issues": 2,
+        "pushed_at": "2026-03-06T16:03:55Z",
+        "repo_name": "w3c-cg/aar",
+        "subscribers": 5
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "sync-on-the-web": {
       "name": "Sync on the Web",
@@ -1335,7 +3747,9 @@
       "home": "https://www.w3.org/community/sync-on-the-web/",
       "id": "sync-on-the-web",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": null
     },
     "loading-control-games": {
       "name": "Loading & Control API for Web Games",
@@ -1343,7 +3757,25 @@
       "home": "https://www.w3.org/community/loading-control-games/",
       "id": "loading-control-games",
       "messages": 1,
-      "cluster": "XR & games"
+      "list_authors": 1,
+      "cluster": "XR & games",
+      "github_link": "https://github.com/w3c-cg/loading-control-games",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2025-10-31T16:20:06Z",
+        "repo_name": "w3c-cg/loading-control-games",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "infinite-canvas": {
       "name": "Infinite Canvas",
@@ -1351,7 +3783,9 @@
       "home": "https://www.w3.org/community/infinite-canvas/",
       "id": "infinite-canvas",
       "messages": 1,
-      "cluster": "web platform"
+      "list_authors": 1,
+      "cluster": "web platform",
+      "github_link": null
     },
     "ethtrust": {
       "name": "EthTrust",
@@ -1359,7 +3793,25 @@
       "home": "https://www.w3.org/community/ethtrust/",
       "id": "ethtrust",
       "messages": 1,
-      "cluster": "security & privacy"
+      "list_authors": 1,
+      "cluster": "security & privacy",
+      "github_link": "https://github.com/w3c-cg/EthTrust",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 0,
+        "open_issues": 8,
+        "pushed_at": "2026-05-29T11:11:29Z",
+        "repo_name": "w3c-cg/EthTrust",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "mysignals": {
       "name": "MySignals",
@@ -1367,7 +3819,9 @@
       "home": "https://www.w3.org/community/mysignals/",
       "id": "mysignals",
       "messages": 0,
-      "cluster": null
+      "list_authors": 0,
+      "cluster": null,
+      "github_link": null
     },
     "fibo": {
       "name": "Financial Industry Business Ontology",
@@ -1375,7 +3829,9 @@
       "home": "https://www.w3.org/community/fibo/",
       "id": "fibo",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "eocred-schema": {
       "name": "Educational and Occupational Credentials in schema.org",
@@ -1383,7 +3839,9 @@
       "home": "https://www.w3.org/community/eocred-schema/",
       "id": "eocred-schema",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "bibframe2schema": {
       "name": "Bibframe2Schema.org",
@@ -1391,7 +3849,25 @@
       "home": "https://www.w3.org/community/bibframe2schema/",
       "id": "bibframe2schema",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/RichardWallis/bibframe2schema",
+      "github_stats": {
+        "stargazers": 11,
+        "forks": 1,
+        "open_issues": 0,
+        "pushed_at": "2023-10-25T15:41:45Z",
+        "repo_name": "RichardWallis/bibframe2schema",
+        "subscribers": 1
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "iotschema": {
       "name": "Schema Extensions for IoT",
@@ -1399,7 +3875,9 @@
       "home": "https://www.w3.org/community/iotschema/",
       "id": "iotschema",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "talent-signal": {
       "name": "Talent Marketplace Signaling",
@@ -1407,7 +3885,9 @@
       "home": "https://www.w3.org/community/talent-signal/",
       "id": "talent-signal",
       "messages": 0,
-      "cluster": null
+      "list_authors": 0,
+      "cluster": null,
+      "github_link": null
     },
     "md-odrl-profile": {
       "name": "Rights Automation for Market Data",
@@ -1415,7 +3895,25 @@
       "home": "https://www.w3.org/community/md-odrl-profile/",
       "id": "md-odrl-profile",
       "messages": 0,
-      "cluster": "open data"
+      "list_authors": 0,
+      "cluster": "open data",
+      "github_link": "https://github.com/w3c-cg/market-data-odrl-profile",
+      "github_stats": {
+        "stargazers": 4,
+        "forks": 4,
+        "open_issues": 12,
+        "pushed_at": "2024-01-17T17:16:51Z",
+        "repo_name": "w3c-cg/market-data-odrl-profile",
+        "subscribers": 10
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "wot-jp": {
       "name": "Web of Things Japanese",
@@ -1423,7 +3921,25 @@
       "home": "https://www.w3.org/community/wot-jp/",
       "id": "wot-jp",
       "messages": 0,
-      "cluster": "IoT & devices"
+      "list_authors": 0,
+      "cluster": "IoT & devices",
+      "github_link": "https://github.com/w3c-cg/wot-jp-cg",
+      "github_stats": {
+        "stargazers": 9,
+        "forks": 8,
+        "open_issues": 9,
+        "pushed_at": "2026-04-28T08:41:17Z",
+        "repo_name": "w3c-cg/wot-jp-cg",
+        "subscribers": 12
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "htmlvoc": {
       "name": "Semantic HTML-vocabulary",
@@ -1431,7 +3947,25 @@
       "home": "https://www.w3.org/community/htmlvoc/",
       "id": "htmlvoc",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/floresbakker/htmlvoc",
+      "github_stats": {
+        "stargazers": 29,
+        "forks": 7,
+        "open_issues": 2,
+        "pushed_at": "2026-07-26T18:11:59Z",
+        "repo_name": "floresbakker/htmlvoc",
+        "subscribers": 4
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "mcm-jp": {
       "name": "Media Content Metadata Japanese",
@@ -1439,7 +3973,25 @@
       "home": "https://www.w3.org/community/mcm-jp/",
       "id": "mcm-jp",
       "messages": 0,
-      "cluster": "media"
+      "list_authors": 0,
+      "cluster": "media",
+      "github_link": "https://github.com/w3c-cg/mcm-jp",
+      "github_stats": {
+        "stargazers": 5,
+        "forks": 1,
+        "open_issues": 0,
+        "pushed_at": "2026-08-09T01:31:23Z",
+        "repo_name": "w3c-cg/mcm-jp",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "high-perf-baseline": {
       "name": "High-Performance Baseline for Web Apps",
@@ -1447,7 +3999,9 @@
       "home": "https://www.w3.org/community/high-perf-baseline/",
       "id": "high-perf-baseline",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": null
     },
     "icn": {
       "name": "Information Centric Networking",
@@ -1455,7 +4009,9 @@
       "home": "https://www.w3.org/community/icn/",
       "id": "icn",
       "messages": 0,
-      "cluster": null
+      "list_authors": 0,
+      "cluster": null,
+      "github_link": null
     },
     "did-native-addr": {
       "name": "Universal DID-Native Addressing (UDNA)",
@@ -1463,7 +4019,25 @@
       "home": "https://www.w3.org/community/did-native-addr/",
       "id": "did-native-addr",
       "messages": 0,
-      "cluster": "identity"
+      "list_authors": 0,
+      "cluster": "identity",
+      "github_link": "https://github.com/w3c-cg/udna",
+      "github_stats": {
+        "stargazers": 6,
+        "forks": 2,
+        "open_issues": 6,
+        "pushed_at": "2026-05-13T06:35:18Z",
+        "repo_name": "w3c-cg/udna",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "nlweb": {
       "name": "NLWeb",
@@ -1471,7 +4045,25 @@
       "home": "https://www.w3.org/community/nlweb/",
       "id": "nlweb",
       "messages": 0,
-      "cluster": "AI"
+      "list_authors": 0,
+      "cluster": "AI",
+      "github_link": "https://github.com/nlweb-ai/NLWeb",
+      "github_stats": {
+        "stargazers": 6265,
+        "forks": 693,
+        "open_issues": 65,
+        "pushed_at": "2026-08-11T20:35:58Z",
+        "repo_name": "nlweb-ai/NLWeb",
+        "subscribers": 92
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 1,
+        "comments": 0,
+        "truncated": false,
+        "openers": 1,
+        "commenters": 0
+      }
     },
     "html-workbook": {
       "name": "AI-Editable HTML Workbook",
@@ -1479,7 +4071,9 @@
       "home": "https://www.w3.org/community/html-workbook/",
       "id": "html-workbook",
       "messages": 0,
-      "cluster": "HTML"
+      "list_authors": 0,
+      "cluster": "HTML",
+      "github_link": null
     },
     "web-editing-cg": {
       "name": "Web Editing",
@@ -1487,7 +4081,25 @@
       "home": "https://www.w3.org/community/web-editing-cg/",
       "id": "web-editing-cg",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/web-editing",
+      "github_stats": {
+        "stargazers": 0,
+        "forks": 1,
+        "open_issues": 4,
+        "pushed_at": "2026-07-15T07:56:29Z",
+        "repo_name": "w3c-cg/web-editing",
+        "subscribers": 0
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "embedded-web-engines": {
       "name": "Embedded Web Engines & Native Web Runtimes",
@@ -1495,7 +4107,25 @@
       "home": "https://www.w3.org/community/embedded-web-engines/",
       "id": "embedded-web-engines",
       "messages": 0,
-      "cluster": "web platform"
+      "list_authors": 0,
+      "cluster": "web platform",
+      "github_link": "https://github.com/w3c-cg/embedded-web-engines",
+      "github_stats": {
+        "stargazers": 1,
+        "forks": 1,
+        "open_issues": 3,
+        "pushed_at": "2026-07-11T04:40:56Z",
+        "repo_name": "w3c-cg/embedded-web-engines",
+        "subscribers": 2
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "neuroschema": {
       "name": "NeuroSchema",
@@ -1503,7 +4133,9 @@
       "home": "https://www.w3.org/community/neuroschema/",
       "id": "neuroschema",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "schemabibex": {
       "name": "Schema Bib Extend",
@@ -1511,7 +4143,9 @@
       "home": "https://www.w3.org/community/schemabibex/",
       "id": "schemabibex",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "gao": {
       "name": "Automotive Ontology",
@@ -1519,7 +4153,9 @@
       "home": "https://www.w3.org/community/gao/",
       "id": "gao",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "schemed": {
       "name": "Healthcare Schema Vocabulary",
@@ -1527,7 +4163,25 @@
       "home": "https://www.w3.org/community/schemed/",
       "id": "schemed",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": "https://github.com/twamarc/ScheMed",
+      "github_stats": {
+        "stargazers": 13,
+        "forks": 8,
+        "open_issues": 1,
+        "pushed_at": "2016-06-11T15:31:24Z",
+        "repo_name": "twamarc/ScheMed",
+        "subscribers": 10
+      },
+      "github_activity": {
+        "since": "2026-08-21",
+        "opened": 0,
+        "comments": 0,
+        "truncated": false,
+        "openers": 0,
+        "commenters": 0
+      }
     },
     "sport-schema": {
       "name": "Sport Schema",
@@ -1535,7 +4189,9 @@
       "home": "https://www.w3.org/community/sport-schema/",
       "id": "sport-schema",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "architypes": {
       "name": "Schema Architypes",
@@ -1543,7 +4199,9 @@
       "home": "https://www.w3.org/community/architypes/",
       "id": "architypes",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "tourismdata": {
       "name": "The Tourism Structured Web Data",
@@ -1551,7 +4209,9 @@
       "home": "https://www.w3.org/community/tourismdata/",
       "id": "tourismdata",
       "messages": 0,
-      "cluster": "open data"
+      "list_authors": 0,
+      "cluster": "open data",
+      "github_link": null
     },
     "schema-course-extend": {
       "name": "Schema Course extension",
@@ -1559,7 +4219,9 @@
       "home": "https://www.w3.org/community/schema-course-extend/",
       "id": "schema-course-extend",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     },
     "schemaorg4datasets": {
       "name": "Schema.org for datasets",
@@ -1567,7 +4229,9 @@
       "home": "https://www.w3.org/community/schemaorg4datasets/",
       "id": "schemaorg4datasets",
       "messages": 0,
-      "cluster": "semantic Web"
+      "list_authors": 0,
+      "cluster": "semantic Web",
+      "github_link": null
     }
   }
 }
