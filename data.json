@@ -24,7 +24,8 @@
         "comments": 3407,
         "truncated": true,
         "openers": 180,
-        "commenters": 178
+        "commenters": 178,
+        "people": 231
       }
     },
     "webgamingcreators": {
@@ -49,7 +50,7 @@
       "github_stats": {
         "repo_name": "WICG/html-in-canvas",
         "repos": 209,
-        "stargazers": 42101,
+        "stargazers": 42102,
         "forks": 5279,
         "open_issues": 4027,
         "pushed_at": "2026-12-04T01:16:01Z"
@@ -60,7 +61,8 @@
         "comments": 1501,
         "truncated": false,
         "openers": 154,
-        "commenters": 214
+        "commenters": 214,
+        "people": 274
       }
     },
     "perma-id": {
@@ -86,7 +88,8 @@
         "comments": 830,
         "truncated": false,
         "openers": 487,
-        "commenters": 198
+        "commenters": 198,
+        "people": 509
       }
     },
     "webmachinelearning": {
@@ -101,7 +104,7 @@
       "github_stats": {
         "repo_name": "webmachinelearning/webmcp",
         "repos": 26,
-        "stargazers": 7668,
+        "stargazers": 7667,
         "forks": 879,
         "open_issues": 544,
         "pushed_at": "2026-12-03T20:48:08Z"
@@ -112,7 +115,8 @@
         "comments": 1529,
         "truncated": false,
         "openers": 155,
-        "commenters": 168
+        "commenters": 168,
+        "people": 240
       }
     },
     "webdx": {
@@ -129,8 +133,8 @@
         "repos": 13,
         "stargazers": 1615,
         "forks": 484,
-        "open_issues": 738,
-        "pushed_at": "2026-12-03T17:59:20Z"
+        "open_issues": 739,
+        "pushed_at": "2026-12-04T06:08:40Z"
       },
       "github_activity": {
         "since": "2026-08-21",
@@ -138,7 +142,8 @@
         "comments": 699,
         "truncated": false,
         "openers": 62,
-        "commenters": 141
+        "commenters": 141,
+        "people": 168
       }
     },
     "xslt-40": {
@@ -164,7 +169,8 @@
         "comments": 1076,
         "truncated": false,
         "openers": 15,
-        "commenters": 23
+        "commenters": 23,
+        "people": 26
       }
     },
     "gpu": {
@@ -190,7 +196,8 @@
         "comments": 222,
         "truncated": true,
         "openers": 34,
-        "commenters": 25
+        "commenters": 25,
+        "people": 42
       }
     },
     "agent-conformance": {
@@ -226,7 +233,8 @@
         "comments": 341,
         "truncated": false,
         "openers": 12,
-        "commenters": 13
+        "commenters": 13,
+        "people": 17
       }
     },
     "speced-cg": {
@@ -252,7 +260,8 @@
         "comments": 425,
         "truncated": false,
         "openers": 30,
-        "commenters": 22
+        "commenters": 22,
+        "people": 36
       }
     },
     "socialcg": {
@@ -278,7 +287,8 @@
         "comments": 466,
         "truncated": false,
         "openers": 26,
-        "commenters": 33
+        "commenters": 33,
+        "people": 42
       }
     },
     "credentials": {
@@ -304,7 +314,8 @@
         "comments": 167,
         "truncated": false,
         "openers": 11,
-        "commenters": 22
+        "commenters": 22,
+        "people": 26
       }
     },
     "immersive-web": {
@@ -330,7 +341,8 @@
         "comments": 357,
         "truncated": false,
         "openers": 21,
-        "commenters": 33
+        "commenters": 33,
+        "people": 39
       }
     },
     "agentprotocol": {
@@ -356,7 +368,8 @@
         "comments": 35,
         "truncated": false,
         "openers": 4,
-        "commenters": 15
+        "commenters": 15,
+        "people": 15
       }
     },
     "aikr": {
@@ -382,7 +395,8 @@
         "comments": 99,
         "truncated": false,
         "openers": 20,
-        "commenters": 17
+        "commenters": 17,
+        "people": 24
       }
     },
     "agent-identity": {
@@ -408,7 +422,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 7,
-        "commenters": 0
+        "commenters": 0,
+        "people": 7
       }
     },
     "act-r": {
@@ -434,7 +449,8 @@
         "comments": 265,
         "truncated": false,
         "openers": 7,
-        "commenters": 19
+        "commenters": 19,
+        "people": 20
       }
     },
     "webextensions": {
@@ -460,7 +476,8 @@
         "comments": 1029,
         "truncated": false,
         "openers": 34,
-        "commenters": 61
+        "commenters": 61,
+        "people": 66
       }
     },
     "schemaorg": {
@@ -475,8 +492,8 @@
       "github_stats": {
         "repo_name": "schemaorg/schemaorg",
         "repos": 5,
-        "stargazers": 6378,
-        "forks": 1012,
+        "stargazers": 6379,
+        "forks": 1013,
         "open_issues": 580,
         "pushed_at": "2026-12-03T23:41:34Z"
       },
@@ -486,7 +503,8 @@
         "comments": 244,
         "truncated": false,
         "openers": 45,
-        "commenters": 61
+        "commenters": 61,
+        "people": 83
       }
     },
     "music-notation": {
@@ -512,7 +530,8 @@
         "comments": 20,
         "truncated": false,
         "openers": 5,
-        "commenters": 7
+        "commenters": 7,
+        "people": 9
       }
     },
     "cogai": {
@@ -538,7 +557,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 2
       }
     },
     "ai-agent-memory-interop": {
@@ -574,7 +594,8 @@
         "comments": 60,
         "truncated": false,
         "openers": 4,
-        "commenters": 5
+        "commenters": 5,
+        "people": 5
       }
     },
     "nordic-accessibility": {
@@ -600,7 +621,8 @@
         "comments": 4,
         "truncated": false,
         "openers": 4,
-        "commenters": 2
+        "commenters": 2,
+        "people": 4
       }
     },
     "ontolex": {
@@ -626,7 +648,8 @@
         "comments": 24,
         "truncated": false,
         "openers": 2,
-        "commenters": 6
+        "commenters": 6,
+        "people": 7
       }
     },
     "solid": {
@@ -652,7 +675,8 @@
         "comments": 172,
         "truncated": false,
         "openers": 6,
-        "commenters": 14
+        "commenters": 14,
+        "people": 15
       }
     },
     "ixml": {
@@ -678,7 +702,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "rdf-tests": {
@@ -704,7 +729,8 @@
         "comments": 218,
         "truncated": false,
         "openers": 17,
-        "commenters": 19
+        "commenters": 19,
+        "people": 21
       }
     },
     "accessible-syncmedia-pub": {
@@ -730,7 +756,8 @@
         "comments": 7,
         "truncated": false,
         "openers": 4,
-        "commenters": 3
+        "commenters": 3,
+        "people": 5
       }
     },
     "publishingcg": {
@@ -756,7 +783,8 @@
         "comments": 40,
         "truncated": false,
         "openers": 5,
-        "commenters": 13
+        "commenters": 13,
+        "people": 14
       }
     },
     "shex": {
@@ -782,7 +810,8 @@
         "comments": 13,
         "truncated": false,
         "openers": 3,
-        "commenters": 3
+        "commenters": 3,
+        "people": 3
       }
     },
     "openactive": {
@@ -808,7 +837,8 @@
         "comments": 72,
         "truncated": false,
         "openers": 4,
-        "commenters": 6
+        "commenters": 6,
+        "people": 6
       }
     },
     "typed-context-protocol": {
@@ -834,7 +864,8 @@
         "comments": 2,
         "truncated": false,
         "openers": 2,
-        "commenters": 1
+        "commenters": 1,
+        "people": 2
       }
     },
     "kg-construct": {
@@ -860,7 +891,8 @@
         "comments": 64,
         "truncated": false,
         "openers": 14,
-        "commenters": 10
+        "commenters": 10,
+        "people": 15
       }
     },
     "atag": {
@@ -886,7 +918,8 @@
         "comments": 6,
         "truncated": false,
         "openers": 7,
-        "commenters": 4
+        "commenters": 4,
+        "people": 7
       }
     },
     "pm-kr": {
@@ -899,7 +932,7 @@
       "cluster": "semantic Web",
       "github_link": "https://github.com/w3c-cg/pm-kr",
       "github_stats": {
-        "stargazers": 5,
+        "stargazers": 6,
         "forks": 1,
         "open_issues": 4,
         "pushed_at": "2026-11-27T21:21:42Z",
@@ -912,7 +945,8 @@
         "comments": 3,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "open-ui": {
@@ -938,7 +972,8 @@
         "comments": 225,
         "truncated": false,
         "openers": 19,
-        "commenters": 27
+        "commenters": 27,
+        "people": 32
       }
     },
     "boost-01": {
@@ -964,7 +999,8 @@
         "comments": 24,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "aria-at": {
@@ -990,7 +1026,8 @@
         "comments": 43,
         "truncated": false,
         "openers": 7,
-        "commenters": 8
+        "commenters": 8,
+        "people": 9
       }
     },
     "global-inclusion": {
@@ -1016,7 +1053,8 @@
         "comments": 7,
         "truncated": false,
         "openers": 2,
-        "commenters": 2
+        "commenters": 2,
+        "people": 2
       }
     },
     "dpvcg": {
@@ -1042,7 +1080,8 @@
         "comments": 43,
         "truncated": false,
         "openers": 7,
-        "commenters": 8
+        "commenters": 8,
+        "people": 12
       }
     },
     "ai-content-disclosure": {
@@ -1068,7 +1107,8 @@
         "comments": 17,
         "truncated": false,
         "openers": 5,
-        "commenters": 6
+        "commenters": 6,
+        "people": 8
       }
     },
     "odrl": {
@@ -1094,7 +1134,8 @@
         "comments": 54,
         "truncated": false,
         "openers": 8,
-        "commenters": 11
+        "commenters": 11,
+        "people": 14
       }
     },
     "reconciliation": {
@@ -1120,7 +1161,8 @@
         "comments": 20,
         "truncated": false,
         "openers": 6,
-        "commenters": 6
+        "commenters": 6,
+        "people": 7
       }
     },
     "holon": {
@@ -1146,7 +1188,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "ujg": {
@@ -1172,7 +1215,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "bioschemas": {
@@ -1198,7 +1242,8 @@
         "comments": 15,
         "truncated": false,
         "openers": 3,
-        "commenters": 4
+        "commenters": 4,
+        "people": 6
       }
     },
     "atp": {
@@ -1224,7 +1269,8 @@
         "comments": 38,
         "truncated": false,
         "openers": 1,
-        "commenters": 4
+        "commenters": 4,
+        "people": 4
       }
     },
     "rdf-dev": {
@@ -1250,7 +1296,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "webagents": {
@@ -1276,7 +1323,8 @@
         "comments": 3,
         "truncated": false,
         "openers": 3,
-        "commenters": 1
+        "commenters": 1,
+        "people": 3
       }
     },
     "s-agent-comm": {
@@ -1302,7 +1350,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "w3process": {
@@ -1328,7 +1377,8 @@
         "comments": 181,
         "truncated": false,
         "openers": 8,
-        "commenters": 27
+        "commenters": 27,
+        "people": 27
       }
     },
     "rsp": {
@@ -1354,7 +1404,8 @@
         "comments": 33,
         "truncated": false,
         "openers": 2,
-        "commenters": 5
+        "commenters": 5,
+        "people": 5
       }
     },
     "vc-haip": {
@@ -1380,7 +1431,8 @@
         "comments": 25,
         "truncated": false,
         "openers": 2,
-        "commenters": 3
+        "commenters": 3,
+        "people": 3
       }
     },
     "xformsusers": {
@@ -1416,7 +1468,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "audio-comgp": {
@@ -1442,7 +1495,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "design-tokens": {
@@ -1468,7 +1522,8 @@
         "comments": 16,
         "truncated": false,
         "openers": 5,
-        "commenters": 11
+        "commenters": 11,
+        "people": 14
       }
     },
     "privacycg": {
@@ -1494,7 +1549,8 @@
         "comments": 5,
         "truncated": false,
         "openers": 5,
-        "commenters": 4
+        "commenters": 4,
+        "people": 8
       }
     },
     "w3c-open-source-program": {
@@ -1520,7 +1576,8 @@
         "comments": 8,
         "truncated": false,
         "openers": 4,
-        "commenters": 2
+        "commenters": 2,
+        "people": 4
       }
     },
     "dds": {
@@ -1546,7 +1603,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 5,
-        "commenters": 1
+        "commenters": 1,
+        "people": 5
       }
     },
     "aiwss": {
@@ -1582,7 +1640,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "unhosted": {
@@ -1608,7 +1667,8 @@
         "comments": 7,
         "truncated": false,
         "openers": 1,
-        "commenters": 3
+        "commenters": 3,
+        "people": 3
       }
     },
     "pwe": {
@@ -1634,7 +1694,8 @@
         "comments": 16,
         "truncated": false,
         "openers": 15,
-        "commenters": 9
+        "commenters": 9,
+        "people": 21
       }
     },
     "patcg": {
@@ -1660,7 +1721,8 @@
         "comments": 2,
         "truncated": false,
         "openers": 1,
-        "commenters": 2
+        "commenters": 2,
+        "people": 2
       }
     },
     "online-safety": {
@@ -1686,7 +1748,8 @@
         "comments": 15,
         "truncated": false,
         "openers": 3,
-        "commenters": 3
+        "commenters": 3,
+        "people": 4
       }
     },
     "a11yedge": {
@@ -1712,7 +1775,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 2,
-        "commenters": 1
+        "commenters": 1,
+        "people": 3
       }
     },
     "jim-graphics": {
@@ -1738,7 +1802,8 @@
         "comments": 22,
         "truncated": false,
         "openers": 3,
-        "commenters": 1
+        "commenters": 1,
+        "people": 3
       }
     },
     "coa-cg": {
@@ -1774,7 +1839,8 @@
         "comments": 23,
         "truncated": false,
         "openers": 1,
-        "commenters": 2
+        "commenters": 2,
+        "people": 2
       }
     },
     "equity": {
@@ -1800,7 +1866,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "designsystemdocs": {
@@ -1846,7 +1913,8 @@
         "comments": 3,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "fed-id": {
@@ -1872,7 +1940,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 2,
-        "commenters": 0
+        "commenters": 0,
+        "people": 2
       }
     },
     "threats-and-harms": {
@@ -1898,7 +1967,8 @@
         "comments": 9,
         "truncated": false,
         "openers": 1,
-        "commenters": 3
+        "commenters": 3,
+        "people": 3
       }
     },
     "fdp": {
@@ -1924,7 +1994,8 @@
         "comments": 45,
         "truncated": false,
         "openers": 2,
-        "commenters": 4
+        "commenters": 4,
+        "people": 4
       }
     },
     "web-nfc": {
@@ -1950,7 +2021,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 2,
-        "commenters": 1
+        "commenters": 1,
+        "people": 2
       }
     },
     "mqmcg": {
@@ -1986,7 +2058,8 @@
         "comments": 2,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "texttracks": {
@@ -2012,7 +2085,8 @@
         "comments": 54,
         "truncated": false,
         "openers": 5,
-        "commenters": 10
+        "commenters": 10,
+        "people": 12
       }
     },
     "chem-web-pub": {
@@ -2038,7 +2112,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "ai-web-visibility": {
@@ -2064,7 +2139,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "council": {
@@ -2100,7 +2176,8 @@
         "comments": 6,
         "truncated": false,
         "openers": 3,
-        "commenters": 3
+        "commenters": 3,
+        "people": 5
       }
     },
     "rumcg": {
@@ -2126,7 +2203,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "recordweb": {
@@ -2162,7 +2240,8 @@
         "comments": 6,
         "truncated": false,
         "openers": 5,
-        "commenters": 4
+        "commenters": 4,
+        "people": 8
       }
     },
     "webview": {
@@ -2188,7 +2267,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 2,
-        "commenters": 0
+        "commenters": 0,
+        "people": 2
       }
     },
     "threat-modeling": {
@@ -2214,7 +2294,8 @@
         "comments": 17,
         "truncated": false,
         "openers": 3,
-        "commenters": 6
+        "commenters": 6,
+        "people": 6
       }
     },
     "gen-ui": {
@@ -2240,7 +2321,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "voiceinteraction": {
@@ -2266,7 +2348,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "opentrack": {
@@ -2292,7 +2375,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "nostr": {
@@ -2318,7 +2402,8 @@
         "comments": 4,
         "truncated": false,
         "openers": 4,
-        "commenters": 1
+        "commenters": 1,
+        "people": 4
       }
     },
     "facade-x": {
@@ -2354,7 +2439,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "sstim": {
@@ -2380,7 +2466,8 @@
         "comments": 14,
         "truncated": false,
         "openers": 3,
-        "commenters": 2
+        "commenters": 2,
+        "people": 3
       }
     },
     "webmediaapi": {
@@ -2406,7 +2493,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "bdns": {
@@ -2432,7 +2520,8 @@
         "comments": 48,
         "truncated": false,
         "openers": 7,
-        "commenters": 10
+        "commenters": 10,
+        "people": 12
       }
     },
     "webcomponents": {
@@ -2458,7 +2547,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "metaverse-interop": {
@@ -2484,7 +2574,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "antifraud": {
@@ -2510,7 +2601,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "arrm": {
@@ -2546,7 +2638,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "autofill": {
@@ -2582,7 +2675,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "aivs": {
@@ -2618,7 +2712,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "agent-ready-video": {
@@ -2694,7 +2789,8 @@
         "comments": 18,
         "truncated": false,
         "openers": 7,
-        "commenters": 7
+        "commenters": 7,
+        "people": 11
       }
     },
     "miniapps": {
@@ -2720,7 +2816,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "docs-cg": {
@@ -2746,7 +2843,8 @@
         "comments": 7,
         "truncated": false,
         "openers": 1,
-        "commenters": 4
+        "commenters": 4,
+        "people": 4
       }
     },
     "meta-layer": {
@@ -2772,7 +2870,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "ethicalpresence": {
@@ -2798,7 +2897,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "browdatport": {
@@ -2834,7 +2934,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "civics": {
@@ -2870,7 +2971,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "idaan": {
@@ -2906,7 +3008,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "semantic-3d-a11y": {
@@ -2952,7 +3055,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "web-adv": {
@@ -2978,7 +3082,8 @@
         "comments": 11,
         "truncated": false,
         "openers": 1,
-        "commenters": 4
+        "commenters": 4,
+        "people": 4
       }
     },
     "swag": {
@@ -3014,7 +3119,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "webforensics": {
@@ -3050,7 +3156,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "adorai": {
@@ -3086,7 +3193,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "credibility": {
@@ -3112,7 +3220,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "a11y-discov-vocab": {
@@ -3138,7 +3247,8 @@
         "comments": 2,
         "truncated": false,
         "openers": 3,
-        "commenters": 1
+        "commenters": 1,
+        "people": 3
       }
     },
     "vsc": {
@@ -3164,7 +3274,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "uw2i": {
@@ -3190,7 +3301,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 3,
-        "commenters": 0
+        "commenters": 0,
+        "people": 3
       }
     },
     "expath": {
@@ -3216,7 +3328,8 @@
         "comments": 5,
         "truncated": false,
         "openers": 0,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "webhistory": {
@@ -3252,7 +3365,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "smartcity-nordic": {
@@ -3288,7 +3402,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "treecg": {
@@ -3314,7 +3429,8 @@
         "comments": 1,
         "truncated": false,
         "openers": 1,
-        "commenters": 1
+        "commenters": 1,
+        "people": 1
       }
     },
     "ce-dpp": {
@@ -3370,7 +3486,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "immersive-captions": {
@@ -3396,7 +3513,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "css4": {
@@ -3422,7 +3540,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "oki": {
@@ -3458,7 +3577,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "uhds": {
@@ -3484,7 +3604,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "web-content-browser-ai": {
@@ -3530,7 +3651,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "bpmlod": {
@@ -3556,7 +3678,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "lbd": {
@@ -3582,7 +3705,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "audio-description": {
@@ -3608,7 +3732,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "n3-dev": {
@@ -3634,7 +3759,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "sparql-dev": {
@@ -3660,7 +3786,8 @@
         "comments": 2,
         "truncated": false,
         "openers": 0,
-        "commenters": 2
+        "commenters": 2,
+        "people": 2
       }
     },
     "web-thing-protocol": {
@@ -3686,7 +3813,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "cndid": {
@@ -3712,7 +3840,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "adva11yresources": {
@@ -3738,7 +3867,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "sync-on-the-web": {
@@ -3774,7 +3904,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "infinite-canvas": {
@@ -3810,7 +3941,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "mysignals": {
@@ -3866,7 +3998,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "iotschema": {
@@ -3912,7 +4045,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "wot-jp": {
@@ -3938,7 +4072,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "htmlvoc": {
@@ -3964,7 +4099,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "mcm-jp": {
@@ -3990,7 +4126,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "high-perf-baseline": {
@@ -4036,7 +4173,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "nlweb": {
@@ -4062,7 +4200,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 1,
-        "commenters": 0
+        "commenters": 0,
+        "people": 1
       }
     },
     "html-workbook": {
@@ -4098,7 +4237,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "embedded-web-engines": {
@@ -4124,7 +4264,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "neuroschema": {
@@ -4180,7 +4321,8 @@
         "comments": 0,
         "truncated": false,
         "openers": 0,
-        "commenters": 0
+        "commenters": 0,
+        "people": 0
       }
     },
     "sport-schema": {
