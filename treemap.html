@@ -43,10 +43,13 @@ div.tooltip {
   <p><em>This map shows the number of messages sent in the 105 days to <span id="date_gathered"></span>,
     as well as the number of participants, in each CG. Messages are mailing list messages plus
     GitHub issues and pull requests opened and comments on them (by people, not bots); hover for the breakdown.
+    Participants are everyone signed up to the group; active participants are the people who posted
+    (on the list, plus on GitHub by opening an issue or PR or commenting), so someone active in both places counts twice.
     Names link to each group's page. See also <a href="index.html" style="text-decoration: underline">a bar chart</a>.</em></p>
 <form>
   <label><input type="radio" name="mode" value="messages" checked> Messages</label>
   <label><input type="radio" name="mode" value="participants"> Participants</label>
+  <label><input type="radio" name="mode" value="active"> Active participants</label>
 </form>
 <script src="//d3js.org/d3.v3.min.js"></script>
 <script>
@@ -59,6 +62,7 @@ var color = d3.scale.category20c();
 
 function github(d, key) { return d.github_activity ? d.github_activity[key] : 0; }
 function total(d) { return (d.messages || 0) + github(d, 'opened') + github(d, 'comments'); }
+function active(d) { return (d.list_authors || 0) + (github(d, 'people') || 0); }
 function people(n) {
   if (n === null || n === undefined) { return ""; }
   return " (" + n + (n === 1 ? " person)" : " people)");
@@ -120,6 +124,8 @@ d3.json("data.json", function(error, root) {
                   tt.text("")
                     .append("div").text(d.name);
                   [ d.participants + " participants",
+                    active(d) + " active (" + (d.list_authors || 0) + " on the list, "
+                      + (github(d, 'people') || 0) + " on GitHub)",
                     total(d) + " messages:",
                     (d.messages || 0) + " on the mailing list" + people(d.list_authors),
                     github(d, 'opened') + " GitHub issues and PRs opened" + people(github(d, 'openers')),
@@ -136,9 +142,9 @@ d3.json("data.json", function(error, root) {
               });
 
   d3.selectAll("input").on("change", function change() {
-    var value = this.value === "participants"
-        ? function(d) { return d.participants || 0; }
-        : total;
+    var value = { participants: function(d) { return d.participants || 0; },
+                  active: active,
+                  messages: total }[this.value];
 
     node
         .data(treemap.value(value).nodes)
