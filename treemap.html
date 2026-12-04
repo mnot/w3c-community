@@ -55,7 +55,7 @@ var color = d3.scale.category20c();
 var treemap = d3.layout.treemap()
     .size([width, height])
     .sticky(true)
-    .value(function(d) { return d.messages; });
+    .value(function(d) { return d.messages || 0; });
 
 var div = d3.select("body").append("div")
     .attr("class", "chart")
@@ -118,8 +118,8 @@ d3.json("data.json", function(error, root) {
 
   d3.selectAll("input").on("change", function change() {
     var value = this.value === "participants"
-        ? function(d) { return d.participants; }
-        : function(d) { return d.messages; };
+        ? function(d) { return d.participants || 0; }
+        : function(d) { return d.messages || 0; };
 
     node
         .data(treemap.value(value).nodes)

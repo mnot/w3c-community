@@ -1,2901 +1,1573 @@
 {
-  "date_gathered": "2022-01-06",
+  "date_gathered": "2026-12-04",
   "results": {
-    "decentralizdcomm": {
-      "name": "Decentralized Communications",
-      "participants": 29,
-      "home": "http://www.w3.org/community/decentralizdcomm/",
-      "id": "decentralizdcomm",
-      "messages": 0,
-      "cluster": null
-    },
-    "mixedreality": {
-      "name": "Mixed Reality Service",
-      "participants": 61,
-      "home": "http://www.w3.org/community/mixedreality/",
-      "id": "mixedreality",
-      "messages": 0,
-      "cluster": null
-    },
-    "opensci": {
-      "name": "Open Science",
-      "participants": 16,
-      "home": "http://www.w3.org/community/opensci/",
-      "id": "opensci",
-      "messages": 0,
-      "cluster": null
-    },
-    "dui": {
-      "name": "Distributed User Interfaces",
-      "participants": 10,
-      "home": "http://www.w3.org/community/dui/",
-      "id": "dui",
-      "messages": 0,
-      "cluster": null
-    },
-    "schema-gen": {
-      "name": "Schema Generator",
-      "participants": 18,
-      "home": "http://www.w3.org/community/schema-gen/",
-      "id": "schema-gen",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "dwbp": {
-      "name": "Data on the Web Best Practices",
-      "participants": 22,
-      "home": "http://www.w3.org/community/dwbp/",
-      "id": "dwbp",
-      "messages": 0,
-      "cluster": null
-    },
-    "httpslocal": {
-      "name": "HTTPS in Local Network",
-      "participants": 41,
-      "home": "http://www.w3.org/community/httpslocal/",
-      "id": "httpslocal",
-      "messages": 0,
-      "cluster": null
-    },
-    "enterprise-ethereum": {
-      "name": "Enterprise Ethereum",
-      "participants": 24,
-      "home": "http://www.w3.org/community/enterprise-ethereum/",
-      "id": "enterprise-ethereum",
-      "messages": 0,
-      "cluster": null
-    },
-    "skosowlinterop": {
-      "name": "SKOS and OWL for Interoperabilty",
-      "participants": 17,
-      "home": "http://www.w3.org/community/skosowlinterop/",
-      "id": "skosowlinterop",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "schemaorg4datasets": {
-      "name": "Schema.org for datasets",
-      "participants": 41,
-      "home": "http://www.w3.org/community/schemaorg4datasets/",
-      "id": "schemaorg4datasets",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "videogameschema": {
-      "name": "Video Game Schema",
-      "participants": 12,
-      "home": "http://www.w3.org/community/videogameschema/",
-      "id": "videogameschema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "decwebvr": {
-      "name": "Declarative WebVR",
-      "participants": 41,
-      "home": "http://www.w3.org/community/decwebvr/",
-      "id": "decwebvr",
-      "messages": 0,
-      "cluster": null
-    },
-    "chainpoint": {
-      "name": "Chainpoint",
-      "participants": 29,
-      "home": "http://www.w3.org/community/chainpoint/",
-      "id": "chainpoint",
-      "messages": 0,
-      "cluster": null
-    },
-    "webmediaapi": {
-      "name": "Web Media API",
-      "participants": 44,
-      "home": "http://www.w3.org/community/webmediaapi/",
-      "id": "webmediaapi",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "exp-protocols": {
-      "name": "experimental protocols",
-      "participants": 12,
-      "home": "http://www.w3.org/community/exp-protocols/",
-      "id": "exp-protocols",
-      "messages": 0,
-      "cluster": null
-    },
-    "sparql-exists": {
-      "name": "SPARQL Maintenance (EXISTS)",
-      "participants": 15,
-      "home": "http://www.w3.org/community/sparql-exists/",
-      "id": "sparql-exists",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "oerschema": {
-      "name": "Open Educational Resources Schema",
-      "participants": 28,
-      "home": "http://www.w3.org/community/oerschema/",
-      "id": "oerschema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "smartmfg": {
-      "name": "Smart Manufacturing",
-      "participants": 12,
-      "home": "http://www.w3.org/community/smartmfg/",
-      "id": "smartmfg",
-      "messages": 0,
-      "cluster": null
-    },
-    "playlist-a11y": {
-      "name": "Accessible Playlist",
-      "participants": 11,
-      "home": "http://www.w3.org/community/playlist-a11y/",
-      "id": "playlist-a11y",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "rax": {
-      "name": "RDF and XML Interoperability",
-      "participants": 32,
-      "home": "http://www.w3.org/community/rax/",
-      "id": "rax",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "mathonwebpages": {
-      "name": "Getting Math onto Web Pages",
-      "participants": 56,
-      "home": "http://www.w3.org/community/mathonwebpages/",
-      "id": "mathonwebpages",
-      "messages": 0,
-      "cluster": null
-    },
-    "bde": {
-      "name": "Big Data Europe",
-      "participants": 34,
-      "home": "http://www.w3.org/community/bde/",
-      "id": "bde",
-      "messages": 0,
-      "cluster": null
-    },
-    "hb-secure-services": {
-      "name": "Hardware Based Secure Services",
-      "participants": 34,
-      "home": "http://www.w3.org/community/hb-secure-services/",
-      "id": "hb-secure-services",
-      "messages": 0,
-      "cluster": null
-    },
-    "datapipelining": {
-      "name": "Data Pipelining Use Cases",
-      "participants": 24,
-      "home": "http://www.w3.org/community/datapipelining/",
-      "id": "datapipelining",
-      "messages": 0,
-      "cluster": null
-    },
-    "meat": {
-      "name": "Meat Products",
-      "participants": 13,
-      "home": "http://www.w3.org/community/meat/",
-      "id": "meat",
-      "messages": 0,
-      "cluster": null
-    },
-    "wwca": {
-      "name": "Web We Can Afford",
-      "participants": 60,
-      "home": "http://www.w3.org/community/wwca/",
-      "id": "wwca",
-      "messages": 0,
-      "cluster": null
-    },
-    "csvw": {
-      "name": "CSV on the Web",
-      "participants": 34,
-      "home": "http://www.w3.org/community/csvw/",
-      "id": "csvw",
-      "messages": 8,
-      "cluster": null
-    },
-    "schema-course-extend": {
-      "name": "Schema Course extension",
-      "participants": 46,
-      "home": "http://www.w3.org/community/schema-course-extend/",
-      "id": "schema-course-extend",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "tourismdata": {
-      "name": "The Tourism Structured Web Data",
-      "participants": 52,
-      "home": "http://www.w3.org/community/tourismdata/",
-      "id": "tourismdata",
-      "messages": 0,
-      "cluster": null
-    },
-    "scholarlyhtml": {
-      "name": "Scholarly HTML",
-      "participants": 52,
-      "home": "http://www.w3.org/community/scholarlyhtml/",
-      "id": "scholarlyhtml",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "kiss": {
-      "name": "Open knowledge-driven service-oriented system architectures and APIs (KiSS)",
-      "participants": 14,
-      "home": "http://www.w3.org/community/kiss/",
-      "id": "kiss",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "vrwebmetaverse": {
-      "name": "Virtual Reality website and Metaverse",
-      "participants": 21,
-      "home": "http://www.w3.org/community/vrwebmetaverse/",
-      "id": "vrwebmetaverse",
-      "messages": 0,
-      "cluster": null
-    },
-    "fibo": {
-      "name": "Financial Industry Business Ontology",
-      "participants": 56,
-      "home": "http://www.w3.org/community/fibo/",
-      "id": "fibo",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "datasheets": {
-      "name": "DataSheets",
-      "participants": 5,
-      "home": "http://www.w3.org/community/datasheets/",
-      "id": "datasheets",
-      "messages": 0,
-      "cluster": null
-    },
-    "webarchivability": {
-      "name": "Web Archivability",
-      "participants": 21,
-      "home": "http://www.w3.org/community/webarchivability/",
-      "id": "webarchivability",
-      "messages": 0,
-      "cluster": null
-    },
-    "pom": {
-      "name": "Publications Object Model",
-      "participants": 14,
-      "home": "http://www.w3.org/community/pom/",
-      "id": "pom",
-      "messages": 0,
-      "cluster": null
-    },
-    "semtechdoc": {
-      "name": "Technical Documentation in the Semantic Web",
-      "participants": 11,
-      "home": "http://www.w3.org/community/semtechdoc/",
-      "id": "semtechdoc",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "awpat": {
-      "name": "Advancing Web Platform Application Testing",
-      "participants": 26,
-      "home": "http://www.w3.org/community/awpat/",
-      "id": "awpat",
-      "messages": 0,
-      "cluster": null
-    },
-    "economy": {
-      "name": "Social Economy",
-      "participants": 21,
-      "home": "http://www.w3.org/community/economy/",
-      "id": "economy",
-      "messages": 0,
-      "cluster": null
-    },
-    "xapivocabulary": {
-      "name": "Experience API (xAPI) Vocabulary & Semantic Interoperability",
-      "participants": 27,
-      "home": "http://www.w3.org/community/xapivocabulary/",
-      "id": "xapivocabulary",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "ldpnext": {
-      "name": "LDP Next",
-      "participants": 36,
-      "home": "http://www.w3.org/community/ldpnext/",
-      "id": "ldpnext",
-      "messages": 0,
-      "cluster": null
-    },
-    "architypes": {
-      "name": "Schema Architypes",
-      "participants": 64,
-      "home": "http://www.w3.org/community/architypes/",
-      "id": "architypes",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "sport-schema": {
-      "name": "Sport Schema",
-      "participants": 21,
-      "home": "http://www.w3.org/community/sport-schema/",
-      "id": "sport-schema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "stroke-fonts": {
-      "name": "Stroke Fonts",
-      "participants": 16,
-      "home": "http://www.w3.org/community/stroke-fonts/",
-      "id": "stroke-fonts",
-      "messages": 0,
-      "cluster": null
-    },
-    "linkedculture": {
-      "name": "Exposing and Linking Cultural Heritage data",
-      "participants": 19,
-      "home": "http://www.w3.org/community/linkedculture/",
-      "id": "linkedculture",
-      "messages": 0,
-      "cluster": null
-    },
-    "schemed": {
-      "name": "Healthcare Schema Vocabulary",
-      "participants": 44,
-      "home": "http://www.w3.org/community/schemed/",
-      "id": "schemed",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "gao": {
-      "name": "Automotive Ontology",
-      "participants": 89,
-      "home": "http://www.w3.org/community/gao/",
-      "id": "gao",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "browserext": {
-      "name": "Browser Extension",
-      "participants": 55,
-      "home": "http://www.w3.org/community/browserext/",
-      "id": "browserext",
-      "messages": 0,
-      "cluster": "browser"
-    },
-    "restonto": {
-      "name": "Restaurant Ontology",
-      "participants": 14,
-      "home": "http://www.w3.org/community/restonto/",
-      "id": "restonto",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "annoux": {
-      "name": "Annotation UX",
-      "participants": 27,
-      "home": "http://www.w3.org/community/annoux/",
-      "id": "annoux",
-      "messages": 0,
-      "cluster": null
-    },
-    "wearableweb": {
-      "name": "Wearable Web",
-      "participants": 12,
-      "home": "http://www.w3.org/community/wearableweb/",
-      "id": "wearableweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "decsharing": {
-      "name": "Decentralized Sharing",
-      "participants": 21,
-      "home": "http://www.w3.org/community/decsharing/",
-      "id": "decsharing",
-      "messages": 0,
-      "cluster": null
-    },
-    "cryptoledgers": {
-      "name": "Cryptoledgers",
-      "participants": 29,
-      "home": "http://www.w3.org/community/cryptoledgers/",
-      "id": "cryptoledgers",
-      "messages": 2,
-      "cluster": null
-    },
-    "omn": {
-      "name": "Federated Infrastructures",
-      "participants": 18,
-      "home": "http://www.w3.org/community/omn/",
-      "id": "omn",
-      "messages": 0,
-      "cluster": null
-    },
-    "html5kr": {
-      "name": "HTML5 Korean",
-      "participants": 52,
-      "home": "http://www.w3.org/community/html5kr/",
-      "id": "html5kr",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "xdmdl": {
-      "name": "Extensible Data Model Declaration Language for Education",
-      "participants": 11,
-      "home": "http://www.w3.org/community/xdmdl/",
-      "id": "xdmdl",
-      "messages": 0,
-      "cluster": null
-    },
-    "lom2ld": {
-      "name": "Exposing IEEE LOM metadata as Linked Data",
-      "participants": 7,
-      "home": "http://www.w3.org/community/lom2ld/",
-      "id": "lom2ld",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "htacg": {
-      "name": "HTML Tidy Advocacy",
-      "participants": 11,
-      "home": "http://www.w3.org/community/htacg/",
-      "id": "htacg",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "trustperms": {
-      "name": "Trust & Permissions",
-      "participants": 10,
-      "home": "http://www.w3.org/community/trustperms/",
-      "id": "trustperms",
-      "messages": 0,
-      "cluster": null
-    },
-    "html5jp": {
-      "name": "HTML5 Japanese",
-      "participants": 66,
-      "home": "http://www.w3.org/community/html5jp/",
-      "id": "html5jp",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "datavis": {
-      "name": "Data Visualization",
-      "participants": 52,
-      "home": "http://www.w3.org/community/datavis/",
-      "id": "datavis",
-      "messages": 0,
-      "cluster": null
-    },
-    "benchweb": {
-      "name": "Benchmarking for the Web",
-      "participants": 9,
-      "home": "http://www.w3.org/community/benchweb/",
-      "id": "benchweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "colourblindness": {
-      "name": "Colour blindness accessibility",
-      "participants": 20,
-      "home": "http://www.w3.org/community/colourblindness/",
-      "id": "colourblindness",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "exploresemdata": {
-      "name": "Exploration of Semantic Data",
-      "participants": 32,
-      "home": "http://www.w3.org/community/exploresemdata/",
-      "id": "exploresemdata",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "browserobo": {
-      "name": "Browsers and Robotics",
-      "participants": 18,
-      "home": "http://www.w3.org/community/browserobo/",
-      "id": "browserobo",
-      "messages": 1,
-      "cluster": "browser"
-    },
-    "agri": {
-      "name": "Agriculture",
-      "participants": 61,
-      "home": "http://www.w3.org/community/agri/",
-      "id": "agri",
-      "messages": 0,
-      "cluster": null
-    },
-    "cdl": {
-      "name": "Character Description Language",
-      "participants": 21,
-      "home": "http://www.w3.org/community/cdl/",
-      "id": "cdl",
-      "messages": 0,
-      "cluster": null
-    },
-    "browsersync": {
-      "name": "Browser Sync",
-      "participants": 12,
-      "home": "http://www.w3.org/community/browsersync/",
-      "id": "browsersync",
-      "messages": 0,
-      "cluster": "browser"
-    },
-    "irobar": {
-      "name": "Robustness and Archiving",
-      "participants": 11,
-      "home": "http://www.w3.org/community/irobar/",
-      "id": "irobar",
-      "messages": 0,
-      "cluster": null
-    },
-    "tvapi": {
-      "name": "TV Control API",
-      "participants": 42,
-      "home": "http://www.w3.org/community/tvapi/",
-      "id": "tvapi",
-      "messages": 0,
-      "cluster": null
-    },
-    "collaboration": {
-      "name": "Collaborative Software",
-      "participants": 24,
-      "home": "http://www.w3.org/community/collaboration/",
-      "id": "collaboration",
-      "messages": 0,
-      "cluster": null
-    },
-    "htmail": {
-      "name": "HTML for email",
-      "participants": 116,
-      "home": "http://www.w3.org/community/htmail/",
-      "id": "htmail",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "webize": {
-      "name": "Webize Everything",
-      "participants": 13,
-      "home": "http://www.w3.org/community/webize/",
-      "id": "webize",
-      "messages": 0,
-      "cluster": null
-    },
-    "cndpubcg": {
-      "name": "Chinese Digital Publishing",
-      "participants": 29,
-      "home": "http://www.w3.org/community/cndpubcg/",
-      "id": "cndpubcg",
-      "messages": 0,
-      "cluster": null
-    },
-    "sentiment": {
-      "name": "Linked Data Models for Emotion and Sentiment Analysis",
-      "participants": 42,
-      "home": "http://www.w3.org/community/sentiment/",
-      "id": "sentiment",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "semstats": {
-      "name": "Semantic Statistics",
-      "participants": 33,
-      "home": "http://www.w3.org/community/semstats/",
-      "id": "semstats",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "svgstreaming": {
-      "name": "SVG Streaming",
-      "participants": 6,
-      "home": "http://www.w3.org/community/svgstreaming/",
-      "id": "svgstreaming",
-      "messages": 0,
-      "cluster": "SVG"
-    },
-    "inbandtracks": {
-      "name": "Media Resource In-band Tracks",
-      "participants": 11,
-      "home": "http://www.w3.org/community/inbandtracks/",
-      "id": "inbandtracks",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "stemwidgets": {
-      "name": "Open and Interactive Widgets for STEM",
-      "participants": 4,
-      "home": "http://www.w3.org/community/stemwidgets/",
-      "id": "stemwidgets",
-      "messages": 0,
-      "cluster": null
-    },
-    "web-copyright": {
-      "name": "Web Copyright",
-      "participants": 11,
-      "home": "http://www.w3.org/community/web-copyright/",
-      "id": "web-copyright",
-      "messages": 0,
-      "cluster": null
-    },
-    "stereoweb": {
-      "name": "Stereoscopic 3D Web",
-      "participants": 9,
-      "home": "http://www.w3.org/community/stereoweb/",
-      "id": "stereoweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "traffic": {
-      "name": "Traffic Event Ontology",
-      "participants": 10,
-      "home": "http://www.w3.org/community/traffic/",
-      "id": "traffic",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "propertygraphs": {
-      "name": "Property Graphs Model and API",
-      "participants": 21,
-      "home": "http://www.w3.org/community/propertygraphs/",
-      "id": "propertygraphs",
-      "messages": 0,
-      "cluster": null
-    },
-    "cnwa": {
-      "name": "Chinese Web Accessibility",
-      "participants": 32,
-      "home": "http://www.w3.org/community/cnwa/",
-      "id": "cnwa",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "fedid": {
-      "name": "Federated Identities for the Open Web",
-      "participants": 16,
-      "home": "http://www.w3.org/community/fedid/",
-      "id": "fedid",
-      "messages": 0,
-      "cluster": null
-    },
-    "agelabels": {
-      "name": "Age Labels Data Model",
-      "participants": 9,
-      "home": "http://www.w3.org/community/agelabels/",
-      "id": "agelabels",
-      "messages": 0,
-      "cluster": null
-    },
-    "offx": {
-      "name": "OFF/X",
-      "participants": 4,
-      "home": "http://www.w3.org/community/offx/",
-      "id": "offx",
-      "messages": 0,
-      "cluster": null
-    },
-    "mmarkup": {
-      "name": "Multi Markup",
-      "participants": 3,
-      "home": "http://www.w3.org/community/mmarkup/",
-      "id": "mmarkup",
-      "messages": 0,
-      "cluster": null
-    },
-    "egovernance": {
-      "name": "Electronic Governance (eGov)",
-      "participants": 53,
-      "home": "http://www.w3.org/community/egovernance/",
-      "id": "egovernance",
-      "messages": 0,
-      "cluster": "egov"
-    },
-    "svga11y": {
-      "name": "Accessible SVG",
-      "participants": 39,
-      "home": "http://www.w3.org/community/svga11y/",
-      "id": "svga11y",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "uad": {
-      "name": "Ubiquitous Application Design",
-      "participants": 23,
-      "home": "http://www.w3.org/community/uad/",
-      "id": "uad",
-      "messages": 0,
-      "cluster": null
-    },
-    "opendatadir": {
-      "name": "Open Data Directory",
-      "participants": 18,
-      "home": "http://www.w3.org/community/opendatadir/",
-      "id": "opendatadir",
-      "messages": 0,
-      "cluster": "open data"
-    },
-    "webappscp": {
-      "name": "Web App Source Code Protection",
-      "participants": 16,
-      "home": "http://www.w3.org/community/webappscp/",
-      "id": "webappscp",
-      "messages": 0,
-      "cluster": null
-    },
-    "argmntreprsnt": {
-      "name": "Argument Representation",
-      "participants": 6,
-      "home": "http://www.w3.org/community/argmntreprsnt/",
-      "id": "argmntreprsnt",
-      "messages": 0,
-      "cluster": null
-    },
-    "model": {
-      "name": "Algorithmic Modelling",
-      "participants": 18,
-      "home": "http://www.w3.org/community/model/",
-      "id": "model",
-      "messages": 0,
-      "cluster": null
-    },
-    "opened": {
-      "name": "Open Linked Education",
-      "participants": 64,
-      "home": "http://www.w3.org/community/opened/",
-      "id": "opened",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "restrictedmedia": {
-      "name": "Restricted Media",
-      "participants": 36,
-      "home": "http://www.w3.org/community/restrictedmedia/",
-      "id": "restrictedmedia",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "opengov": {
-      "name": "Open Government",
-      "participants": 81,
-      "home": "http://www.w3.org/community/opengov/",
-      "id": "opengov",
-      "messages": 0,
-      "cluster": "egov"
-    },
-    "vxmlcg": {
-      "name": "VoiceXML",
-      "participants": 7,
-      "home": "http://www.w3.org/community/vxmlcg/",
-      "id": "vxmlcg",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "interative-apis": {
-      "name": "Interactive APIs",
-      "participants": 16,
-      "home": "http://www.w3.org/community/interative-apis/",
-      "id": "interative-apis",
-      "messages": 0,
-      "cluster": null
-    },
-    "emergency": {
-      "name": "Emergency Information",
-      "participants": 46,
-      "home": "http://www.w3.org/community/emergency/",
-      "id": "emergency",
-      "messages": 0,
-      "cluster": null
-    },
-    "webhaptics": {
-      "name": "Haptic Interaction on the Web",
-      "participants": 11,
-      "home": "http://www.w3.org/community/webhaptics/",
-      "id": "webhaptics",
-      "messages": 0,
-      "cluster": null
-    },
-    "accessibilityinindia": {
-      "name": "Accessibility in India",
-      "participants": 118,
-      "home": "http://www.w3.org/community/accessibilityinindia/",
-      "id": "accessibilityinindia",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "opendataspain": {
-      "name": "Open Data Spain",
-      "participants": 53,
-      "home": "http://www.w3.org/community/opendataspain/",
-      "id": "opendataspain",
-      "messages": 0,
-      "cluster": "open data"
-    },
-    "sodata": {
-      "name": "Semantic Open Data",
-      "participants": 21,
-      "home": "http://www.w3.org/community/sodata/",
-      "id": "sodata",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "nextweb": {
-      "name": "Extensible Web",
-      "participants": 44,
-      "home": "http://www.w3.org/community/nextweb/",
-      "id": "nextweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "custexpdata": {
-      "name": "Customer Experience Digital Data",
-      "participants": 108,
-      "home": "http://www.w3.org/community/custexpdata/",
-      "id": "custexpdata",
-      "messages": 0,
-      "cluster": null
-    },
-    "carto": {
-      "name": "Cartography",
-      "participants": 9,
-      "home": "http://www.w3.org/community/carto/",
-      "id": "carto",
-      "messages": 0,
-      "cluster": null
-    },
-    "change": {
-      "name": "Change Tracking Markup",
-      "participants": 22,
-      "home": "http://www.w3.org/community/change/",
-      "id": "change",
-      "messages": 0,
-      "cluster": null
-    },
-    "svgmap": {
-      "name": "SVG Mapping",
-      "participants": 11,
-      "home": "http://www.w3.org/community/svgmap/",
-      "id": "svgmap",
-      "messages": 0,
-      "cluster": "SVG"
-    },
-    "webperfs": {
-      "name": "Web Performance",
-      "participants": 22,
-      "home": "http://www.w3.org/community/webperfs/",
-      "id": "webperfs",
-      "messages": 0,
-      "cluster": null
-    },
-    "places": {
-      "name": "Places",
-      "participants": 19,
-      "home": "http://www.w3.org/community/places/",
-      "id": "places",
-      "messages": 0,
-      "cluster": null
-    },
-    "pua": {
-      "name": "Private User Agent",
-      "participants": 6,
-      "home": "http://www.w3.org/community/pua/",
-      "id": "pua",
-      "messages": 0,
-      "cluster": null
-    },
-    "law": {
-      "name": "Law and Technology",
-      "participants": 27,
-      "home": "http://www.w3.org/community/law/",
-      "id": "law",
-      "messages": 0,
-      "cluster": null
-    },
-    "locadd": {
-      "name": "Locations and Addresses",
-      "participants": 49,
-      "home": "http://www.w3.org/community/locadd/",
-      "id": "locadd",
-      "messages": 0,
-      "cluster": null
-    },
-    "mobileacc": {
-      "name": "Mobile Accessibility",
-      "participants": 39,
-      "home": "http://www.w3.org/community/mobileacc/",
-      "id": "mobileacc",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "microxml": {
-      "name": "MicroXML",
-      "participants": 31,
-      "home": "http://www.w3.org/community/microxml/",
-      "id": "microxml",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "xmlhypermedia": {
-      "name": "XML Hypermedia",
-      "participants": 6,
-      "home": "http://www.w3.org/community/xmlhypermedia/",
-      "id": "xmlhypermedia",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "dld": {
-      "name": "Development Linked Data",
-      "participants": 26,
-      "home": "http://www.w3.org/community/dld/",
-      "id": "dld",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "jseverywhere": {
-      "name": "Client and Server JavaScript APIs",
-      "participants": 35,
-      "home": "http://www.w3.org/community/jseverywhere/",
-      "id": "jseverywhere",
-      "messages": 0,
-      "cluster": null
-    },
-    "opentag": {
-      "name": "Technical Architecture",
-      "participants": 21,
-      "home": "http://www.w3.org/community/opentag/",
-      "id": "opentag",
-      "messages": 0,
-      "cluster": null
-    },
-    "expath": {
-      "name": "EXPath",
-      "participants": 31,
-      "home": "http://www.w3.org/community/expath/",
-      "id": "expath",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "microposts": {
-      "name": "Microposts",
-      "participants": 17,
-      "home": "http://www.w3.org/community/microposts/",
-      "id": "microposts",
-      "messages": 0,
-      "cluster": null
-    },
-    "philoweb": {
-      "name": "Philosophy of the Web",
-      "participants": 59,
-      "home": "http://www.w3.org/community/philoweb/",
-      "id": "philoweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "coders4africa": {
-      "name": "African Developers Taking on the Web",
-      "participants": 22,
-      "home": "http://www.w3.org/community/coders4africa/",
-      "id": "coders4africa",
-      "messages": 0,
-      "cluster": null
-    },
-    "wai-engage": {
-      "name": "WAI-Engage: Web Accessibility",
-      "participants": 76,
-      "home": "http://www.w3.org/community/wai-engage/",
-      "id": "wai-engage",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "webappstore": {
-      "name": "Web Application Store",
-      "participants": 15,
-      "home": "http://www.w3.org/community/webappstore/",
-      "id": "webappstore",
-      "messages": 0,
-      "cluster": null
-    },
-    "webapps-ui": {
-      "name": "WebApps UI",
-      "participants": 13,
-      "home": "http://www.w3.org/community/webapps-ui/",
-      "id": "webapps-ui",
-      "messages": 0,
-      "cluster": null
-    },
-    "mws": {
-      "name": "Multilingual Web Sites",
-      "participants": 28,
-      "home": "http://www.w3.org/community/mws/",
-      "id": "mws",
-      "messages": 0,
-      "cluster": null
-    },
-    "webobservatory": {
-      "name": "Web Observatory",
-      "participants": 54,
-      "home": "http://www.w3.org/community/webobservatory/",
-      "id": "webobservatory",
-      "messages": 0,
-      "cluster": null
-    },
-    "film": {
-      "name": "Film Industry",
-      "participants": 13,
-      "home": "http://www.w3.org/community/film/",
-      "id": "film",
-      "messages": 0,
-      "cluster": null
-    },
-    "cssselfrags": {
-      "name": "CSS Selectors as Fragment Identifiers",
-      "participants": 26,
-      "home": "http://www.w3.org/community/cssselfrags/",
-      "id": "cssselfrags",
-      "messages": 0,
-      "cluster": null
-    },
-    "ssn-cg": {
-      "name": "Semantic Sensor Networks",
-      "participants": 46,
-      "home": "http://www.w3.org/community/ssn-cg/",
-      "id": "ssn-cg",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "sensorweb": {
-      "name": "Web of Sensors",
-      "participants": 32,
-      "home": "http://www.w3.org/community/sensorweb/",
-      "id": "sensorweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "xml-er": {
-      "name": "XML Error Recovery",
-      "participants": 13,
-      "home": "http://www.w3.org/community/xml-er/",
-      "id": "xml-er",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "decisionml": {
-      "name": "Decisions and Decision-Making",
-      "participants": 19,
-      "home": "http://www.w3.org/community/decisionml/",
-      "id": "decisionml",
-      "messages": 0,
-      "cluster": null
-    },
-    "spade": {
-      "name": "Smart Phone Application Developer",
-      "participants": 10,
-      "home": "http://www.w3.org/community/spade/",
-      "id": "spade",
-      "messages": 0,
-      "cluster": null
-    },
-    "learnonline": {
-      "name": "E-learning: Evolving technologies and growing reach",
-      "participants": 47,
-      "home": "http://www.w3.org/community/learnonline/",
-      "id": "learnonline",
-      "messages": 0,
-      "cluster": null
-    },
-    "d-tasks": {
-      "name": "Distributed Tasks",
-      "participants": 6,
-      "home": "http://www.w3.org/community/d-tasks/",
-      "id": "d-tasks",
-      "messages": 0,
-      "cluster": null
-    },
-    "mobindic": {
-      "name": "Mobile Web in Indian Languages",
-      "participants": 9,
-      "home": "http://www.w3.org/community/mobindic/",
-      "id": "mobindic",
-      "messages": 0,
-      "cluster": "mobile"
-    },
-    "networkfriendly": {
-      "name": "Network-Friendly App and WebApp Best Practices",
-      "participants": 22,
-      "home": "http://www.w3.org/community/networkfriendly/",
-      "id": "networkfriendly",
-      "messages": 0,
-      "cluster": null
-    },
-    "data-driven-standards": {
-      "name": "Data Driven Standards",
-      "participants": 16,
-      "home": "http://www.w3.org/community/data-driven-standards/",
-      "id": "data-driven-standards",
-      "messages": 0,
-      "cluster": null
-    },
-    "cloud": {
-      "name": "Cloud Computing",
-      "participants": 44,
-      "home": "http://www.w3.org/community/cloud/",
-      "id": "cloud",
-      "messages": 0,
-      "cluster": null
-    },
-    "scriptlib": {
-      "name": "Script Library",
-      "participants": 13,
-      "home": "http://www.w3.org/community/scriptlib/",
-      "id": "scriptlib",
-      "messages": 0,
-      "cluster": null
-    },
-    "dntrack": {
-      "name": "Do-Not-Track",
-      "participants": 14,
-      "home": "http://www.w3.org/community/dntrack/",
-      "id": "dntrack",
-      "messages": 0,
-      "cluster": null
-    },
-    "svgopentype": {
-      "name": "SVG glyphs for OpenType",
-      "participants": 14,
-      "home": "http://www.w3.org/community/svgopentype/",
-      "id": "svgopentype",
-      "messages": 0,
-      "cluster": "SVG"
-    },
-    "timed-text": {
-      "name": "Timed Text",
-      "participants": 10,
-      "home": "http://www.w3.org/community/timed-text/",
-      "id": "timed-text",
-      "messages": 0,
-      "cluster": null
-    },
-    "networked-data": {
-      "name": "Networked Data",
-      "participants": 14,
-      "home": "http://www.w3.org/community/networked-data/",
-      "id": "networked-data",
-      "messages": 0,
-      "cluster": null
-    },
-    "userix": {
-      "name": "User Interaction and Experience",
-      "participants": 18,
-      "home": "http://www.w3.org/community/userix/",
-      "id": "userix",
-      "messages": 0,
-      "cluster": null
-    },
-    "vivo": {
-      "name": "VIVO Open Research Networking",
-      "participants": 8,
-      "home": "http://www.w3.org/community/vivo/",
-      "id": "vivo",
-      "messages": 0,
-      "cluster": null
-    },
-    "hpcweb": {
-      "name": "High-Performance Computing",
-      "participants": 36,
-      "home": "http://www.w3.org/community/hpcweb/",
-      "id": "hpcweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "unhosted": {
-      "name": "Unhosted Web",
-      "participants": 24,
-      "home": "http://www.w3.org/community/unhosted/",
-      "id": "unhosted",
-      "messages": 0,
-      "cluster": null
-    },
-    "community-io": {
-      "name": "Community I/O",
-      "participants": 11,
-      "home": "http://www.w3.org/community/community-io/",
-      "id": "community-io",
-      "messages": 0,
-      "cluster": null
-    },
-    "ar": {
-      "name": "Augmented Reality",
-      "participants": 113,
-      "home": "http://www.w3.org/community/ar/",
-      "id": "ar",
-      "messages": 1,
-      "cluster": null
-    },
-    "native-web-apps": {
-      "name": "Native Web Apps",
-      "participants": 25,
-      "home": "http://www.w3.org/community/native-web-apps/",
-      "id": "native-web-apps",
-      "messages": 0,
-      "cluster": null
-    },
-    "editing": {
-      "name": "HTML Editing APIs",
-      "participants": 18,
-      "home": "http://www.w3.org/community/editing/",
-      "id": "editing",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "rww": {
-      "name": "Read Write Web",
-      "participants": 68,
-      "home": "http://www.w3.org/community/rww/",
-      "id": "rww",
-      "messages": 19,
-      "cluster": null
-    },
-    "semnews": {
-      "name": "Semantic News",
-      "participants": 39,
-      "home": "http://www.w3.org/community/semnews/",
-      "id": "semnews",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "webed": {
-      "name": "Web Education",
-      "participants": 119,
-      "home": "http://www.w3.org/community/webed/",
-      "id": "webed",
-      "messages": 0,
-      "cluster": null
-    },
-    "xmlperf": {
-      "name": "XML Performance",
-      "participants": 8,
-      "home": "http://www.w3.org/community/xmlperf/",
-      "id": "xmlperf",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "declarative3d": {
-      "name": "Declarative 3D for the Web Architecture",
-      "participants": 37,
-      "home": "http://www.w3.org/community/declarative3d/",
-      "id": "declarative3d",
-      "messages": 0,
-      "cluster": null
-    },
-    "prtbl-prsnl-prefs": {
-      "name": "Portable Personal Data Preferences",
-      "participants": 15,
-      "home": "http://www.w3.org/community/prtbl-prsnl-prefs/",
-      "id": "prtbl-prsnl-prefs",
-      "messages": 1,
-      "cluster": null
-    },
-    "a11yfeat": {
-      "name": "Accessibility Features",
-      "participants": 29,
-      "home": "http://www.w3.org/community/a11yfeat/",
-      "id": "a11yfeat",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "sparql-ml": {
-      "name": "SPARQL-ML",
-      "participants": 10,
-      "home": "http://www.w3.org/community/sparql-ml/",
-      "id": "sparql-ml",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "olsn": {
-      "name": "Universal Safety Net for Online Learning",
-      "participants": 4,
-      "home": "http://www.w3.org/community/olsn/",
-      "id": "olsn",
-      "messages": 0,
-      "cluster": null
-    },
-    "webeco": {
-      "name": "Web Ecology",
-      "participants": 5,
-      "home": "http://www.w3.org/community/webeco/",
-      "id": "webeco",
-      "messages": 0,
-      "cluster": null
-    },
-    "services": {
-      "name": "Document Services",
-      "participants": 9,
-      "home": "http://www.w3.org/community/services/",
-      "id": "services",
-      "messages": 2,
-      "cluster": null
-    },
-    "webcomponents": {
-      "name": "Web Components",
-      "participants": 70,
-      "home": "http://www.w3.org/community/webcomponents/",
-      "id": "webcomponents",
-      "messages": 0,
-      "cluster": null
-    },
-    "rebase": {
-      "name": "Rebase",
-      "participants": 5,
-      "home": "http://www.w3.org/community/rebase/",
-      "id": "rebase",
-      "messages": 0,
-      "cluster": null
-    },
-    "hfvrp": {
-      "name": "HFVRP",
-      "participants": 12,
-      "home": "http://www.w3.org/community/hfvrp/",
-      "id": "hfvrp",
-      "messages": 0,
-      "cluster": null
-    },
-    "ptbcg": {
-      "name": "Product Tracing & Blockchain",
-      "participants": 10,
-      "home": "http://www.w3.org/community/ptbcg/",
-      "id": "ptbcg",
-      "messages": 0,
-      "cluster": null
-    },
-    "federated-commerce": {
-      "name": "Federated Commerce",
-      "participants": 8,
-      "home": "http://www.w3.org/community/federated-commerce/",
-      "id": "federated-commerce",
-      "messages": 0,
-      "cluster": null
-    },
-    "atomic-data": {
-      "name": "Atomic Data",
-      "participants": 7,
-      "home": "http://www.w3.org/community/atomic-data/",
-      "id": "atomic-data",
-      "messages": 0,
-      "cluster": null
-    },
-    "foss-3d": {
-      "name": "3D FOSS Web Development",
-      "participants": 12,
-      "home": "http://www.w3.org/community/foss-3d/",
-      "id": "foss-3d",
-      "messages": 0,
-      "cluster": null
-    },
-    "font-text": {
-      "name": "Font and Text",
-      "participants": 60,
-      "home": "http://www.w3.org/community/font-text/",
-      "id": "font-text",
-      "messages": 0,
-      "cluster": null
-    },
-    "dascg-dfi168": {
-      "name": "Digital ssset standard",
-      "participants": 15,
-      "home": "http://www.w3.org/community/dascg-dfi168/",
-      "id": "dascg-dfi168",
-      "messages": 0,
-      "cluster": null
-    },
-    "svg-zh": {
-      "name": "svg-zh",
-      "participants": 2,
-      "home": "http://www.w3.org/community/svg-zh/",
-      "id": "svg-zh",
-      "messages": 0,
-      "cluster": "SVG"
-    },
-    "mediadelivery": {
-      "name": "Media Delivery",
-      "participants": 11,
-      "home": "http://www.w3.org/community/mediadelivery/",
-      "id": "mediadelivery",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "web-vs-covid19": {
-      "name": "Web fights covid19",
-      "participants": 11,
-      "home": "http://www.w3.org/community/web-vs-covid19/",
-      "id": "web-vs-covid19",
-      "messages": 0,
-      "cluster": null
-    },
-    "tnsblockchain": {
-      "name": "TNS Blockchain",
-      "participants": 7,
-      "home": "http://www.w3.org/community/tnsblockchain/",
-      "id": "tnsblockchain",
-      "messages": 1,
-      "cluster": null
-    },
-    "lda": {
-      "name": "Linked Data for Accessibility",
-      "participants": 26,
-      "home": "http://www.w3.org/community/lda/",
-      "id": "lda",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "net-maint": {
-      "name": "Network Maintenance Notifications",
-      "participants": 8,
-      "home": "http://www.w3.org/community/net-maint/",
-      "id": "net-maint",
-      "messages": 0,
-      "cluster": null
-    },
-    "covid-19": {
-      "name": "CoVid-19 Remote Meet, Work, Class",
-      "participants": 14,
-      "home": "http://www.w3.org/community/covid-19/",
-      "id": "covid-19",
-      "messages": 0,
-      "cluster": null
-    },
-    "did-kr": {
-      "name": "Decentralized Identity Korean",
-      "participants": 16,
-      "home": "http://www.w3.org/community/did-kr/",
-      "id": "did-kr",
-      "messages": 0,
-      "cluster": null
-    },
-    "synthetic-media": {
-      "name": "Synthetic Media",
-      "participants": 16,
-      "home": "http://www.w3.org/community/synthetic-media/",
-      "id": "synthetic-media",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "css4": {
-      "name": "CSS4",
-      "participants": 30,
-      "home": "http://www.w3.org/community/css4/",
-      "id": "css4",
-      "messages": 0,
-      "cluster": null
-    },
-    "theunitiveweb": {
-      "name": "The Unitive Web",
-      "participants": 6,
-      "home": "http://www.w3.org/community/theunitiveweb/",
-      "id": "theunitiveweb",
-      "messages": 0,
-      "cluster": null
-    },
-    "cssprint": {
-      "name": "CSS Print",
-      "participants": 48,
-      "home": "http://www.w3.org/community/cssprint/",
-      "id": "cssprint",
-      "messages": 0,
-      "cluster": null
-    },
-    "idiw": {
-      "name": "Inclusive Design for the Immersive Web",
-      "participants": 9,
-      "home": "http://www.w3.org/community/idiw/",
-      "id": "idiw",
-      "messages": 0,
-      "cluster": null
-    },
-    "mfxmedia": {
-      "name": "MFX Media",
-      "participants": 11,
-      "home": "http://www.w3.org/community/mfxmedia/",
-      "id": "mfxmedia",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "graphql-rdf": {
-      "name": "Bridging GraphQL and RDF",
-      "participants": 53,
-      "home": "http://www.w3.org/community/graphql-rdf/",
-      "id": "graphql-rdf",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "bdns": {
-      "name": "Building Device Naming Standards",
-      "participants": 15,
-      "home": "http://www.w3.org/community/bdns/",
-      "id": "bdns",
-      "messages": 0,
-      "cluster": null
-    },
-    "businessdata": {
-      "name": "Business Data APIs and Interchange",
-      "participants": 9,
-      "home": "http://www.w3.org/community/businessdata/",
-      "id": "businessdata",
-      "messages": 0,
-      "cluster": null
-    },
-    "abcg": {
-      "name": "Content Blocking",
-      "participants": 16,
-      "home": "http://www.w3.org/community/abcg/",
-      "id": "abcg",
-      "messages": 0,
-      "cluster": null
-    },
-    "bullet-chatting": {
-      "name": "Bullet Chatting",
-      "participants": 17,
-      "home": "http://www.w3.org/community/bullet-chatting/",
-      "id": "bullet-chatting",
-      "messages": 0,
-      "cluster": null
-    },
-    "bitcoin": {
-      "name": "Bitcoin Hypermedia",
-      "participants": 42,
-      "home": "http://www.w3.org/community/bitcoin/",
-      "id": "bitcoin",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "web-thing-protocol": {
-      "name": "Web Thing Protocol",
-      "participants": 11,
-      "home": "http://www.w3.org/community/web-thing-protocol/",
-      "id": "web-thing-protocol",
-      "messages": 0,
-      "cluster": null
-    },
-    "web-cert-api": {
-      "name": "Web Certificate API",
-      "participants": 8,
-      "home": "http://www.w3.org/community/web-cert-api/",
-      "id": "web-cert-api",
-      "messages": 0,
-      "cluster": null
-    },
-    "zot": {
-      "name": "zot protocol",
-      "participants": 18,
-      "home": "http://www.w3.org/community/zot/",
-      "id": "zot",
-      "messages": 0,
-      "cluster": null
-    },
-    "semind": {
-      "name": "Semantic Industries",
-      "participants": 14,
-      "home": "http://www.w3.org/community/semind/",
-      "id": "semind",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "fkg": {
-      "name": "Functional Knowledge Graph",
-      "participants": 9,
-      "home": "http://www.w3.org/community/fkg/",
-      "id": "fkg",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "conv": {
-      "name": "Conversational Interfaces",
-      "participants": 37,
-      "home": "http://www.w3.org/community/conv/",
-      "id": "conv",
-      "messages": 0,
-      "cluster": null
-    },
-    "knowledge-domain": {
-      "name": "Knowledge Domain",
-      "participants": 16,
-      "home": "http://www.w3.org/community/knowledge-domain/",
-      "id": "knowledge-domain",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "talent-signal": {
-      "name": "Talent Marketplace Signaling",
-      "participants": 36,
-      "home": "http://www.w3.org/community/talent-signal/",
-      "id": "talent-signal",
-      "messages": 0,
-      "cluster": null
-    },
-    "iotschema": {
-      "name": "Schema Extensions for IoT",
-      "participants": 19,
-      "home": "http://www.w3.org/community/iotschema/",
-      "id": "iotschema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "ceddl-webspec": {
-      "name": "ceddl html attribute-based markup and javascript api",
-      "participants": 3,
-      "home": "http://www.w3.org/community/ceddl-webspec/",
-      "id": "ceddl-webspec",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "webvmt-cg": {
-      "name": "Web Video Map Tracks (WebVMT)",
-      "participants": 3,
-      "home": "http://www.w3.org/community/webvmt-cg/",
-      "id": "webvmt-cg",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "voter-decision-support": {
-      "name": "Voter Decision Support",
-      "participants": 8,
-      "home": "http://www.w3.org/community/voter-decision-support/",
-      "id": "voter-decision-support",
-      "messages": 0,
-      "cluster": null
-    },
-    "bdcomacg": {
-      "name": "BD Comics Manga",
-      "participants": 55,
-      "home": "http://www.w3.org/community/bdcomacg/",
-      "id": "bdcomacg",
-      "messages": 0,
-      "cluster": null
-    },
-    "itlcg": {
-      "name": "Interlinear Text Layout",
-      "participants": 4,
-      "home": "http://www.w3.org/community/itlcg/",
-      "id": "itlcg",
-      "messages": 0,
-      "cluster": null
-    },
-    "voice-assistant": {
-      "name": "Voice Assistant Standardisation",
-      "participants": 39,
-      "home": "http://www.w3.org/community/voice-assistant/",
-      "id": "voice-assistant",
-      "messages": 0,
-      "cluster": null
-    },
-    "volunteering-ontology": {
-      "name": "Volunteering Ontology",
-      "participants": 8,
-      "home": "http://www.w3.org/community/volunteering-ontology/",
-      "id": "volunteering-ontology",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "exi-next": {
-      "name": "Efficient Extensible Interchange",
-      "participants": 11,
-      "home": "http://www.w3.org/community/exi-next/",
-      "id": "exi-next",
-      "messages": 0,
-      "cluster": null
-    },
-    "exercises-and-activities": {
-      "name": "Educational Exercises and Activities",
-      "participants": 64,
-      "home": "http://www.w3.org/community/exercises-and-activities/",
-      "id": "exercises-and-activities",
-      "messages": 0,
-      "cluster": null
-    },
-    "smartcontracts": {
-      "name": "Smart Contracts",
-      "participants": 15,
-      "home": "http://www.w3.org/community/smartcontracts/",
-      "id": "smartcontracts",
-      "messages": 0,
-      "cluster": null
-    },
-    "audio-description": {
-      "name": "Audio Description",
-      "participants": 25,
-      "home": "http://www.w3.org/community/audio-description/",
-      "id": "audio-description",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "opendatanepal": {
-      "name": "Open Data Nepal",
-      "participants": 10,
-      "home": "http://www.w3.org/community/opendatanepal/",
-      "id": "opendatanepal",
-      "messages": 0,
-      "cluster": "open data"
-    },
-    "veres-one": {
-      "name": "Veres One",
-      "participants": 46,
-      "home": "http://www.w3.org/community/veres-one/",
-      "id": "veres-one",
-      "messages": 0,
-      "cluster": null
-    },
-    "mwma": {
-      "name": "Merging of Web and Mobile APP",
-      "participants": 6,
-      "home": "http://www.w3.org/community/mwma/",
-      "id": "mwma",
-      "messages": 0,
-      "cluster": "mobile"
-    },
-    "eocred-schema": {
-      "name": "Educational and Occupational Credentials in schema.org",
-      "participants": 39,
-      "home": "http://www.w3.org/community/eocred-schema/",
-      "id": "eocred-schema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "bigdata-tools": {
-      "name": "Vocabularies for big data analysis",
-      "participants": 17,
-      "home": "http://www.w3.org/community/bigdata-tools/",
-      "id": "bigdata-tools",
-      "messages": 0,
-      "cluster": null
-    },
-    "digitalassetmanagement": {
-      "name": "Digital Asset Management Industry Business Ontology",
-      "participants": 54,
-      "home": "http://www.w3.org/community/digitalassetmanagement/",
-      "id": "digitalassetmanagement",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "syndicatedmedia": {
-      "name": "syndicated.media",
-      "participants": 20,
-      "home": "http://www.w3.org/community/syndicatedmedia/",
-      "id": "syndicatedmedia",
-      "messages": 0,
-      "cluster": "media"
-    },
-    "brazilpub": {
-      "name": "Brazilian Publishing",
-      "participants": 40,
-      "home": "http://www.w3.org/community/brazilpub/",
-      "id": "brazilpub",
-      "messages": 0,
-      "cluster": null
-    },
-    "mqmcg": {
-      "name": "Multidimensional Quality Metrics (MQM)",
-      "participants": 17,
-      "home": "http://www.w3.org/community/mqmcg/",
-      "id": "mqmcg",
-      "messages": 1,
-      "cluster": null
-    },
-    "physical-ledger": {
-      "name": "Physical Ledger",
-      "participants": 8,
-      "home": "http://www.w3.org/community/physical-ledger/",
-      "id": "physical-ledger",
-      "messages": 1,
-      "cluster": null
-    },
-    "xpath-next": {
-      "name": "XPath Next",
-      "participants": 9,
-      "home": "http://www.w3.org/community/xpath-next/",
-      "id": "xpath-next",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "pdf-open-data": {
-      "name": "PDF and Open Data",
-      "participants": 18,
-      "home": "http://www.w3.org/community/pdf-open-data/",
-      "id": "pdf-open-data",
-      "messages": 0,
-      "cluster": "open data"
-    },
-    "digital-asset": {
-      "name": "Blockchain Digital Assets",
-      "participants": 41,
-      "home": "http://www.w3.org/community/digital-asset/",
-      "id": "digital-asset",
-      "messages": 0,
-      "cluster": null
-    },
-    "rdf-tests": {
-      "name": "RDF Test Suite Curation",
-      "participants": 20,
-      "home": "http://www.w3.org/community/rdf-tests/",
-      "id": "rdf-tests",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "accesslearn": {
-      "name": "Accessible Online Learning",
-      "participants": 132,
-      "home": "http://www.w3.org/community/accesslearn/",
-      "id": "accesslearn",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "humanservices": {
-      "name": "Human Services",
-      "participants": 31,
-      "home": "http://www.w3.org/community/humanservices/",
-      "id": "humanservices",
-      "messages": 4,
-      "cluster": null
-    },
-    "etlml": {
-      "name": "ETL Markup Language",
-      "participants": 11,
-      "home": "http://www.w3.org/community/etlml/",
-      "id": "etlml",
-      "messages": 0,
-      "cluster": null
-    },
-    "bpmlod": {
-      "name": "Best Practices for Multilingual Linked Open Data",
-      "participants": 73,
-      "home": "http://www.w3.org/community/bpmlod/",
-      "id": "bpmlod",
-      "messages": 1,
-      "cluster": "semantic Web"
-    },
-    "audio-dev": {
-      "name": "Web Audio Developers",
-      "participants": 60,
-      "home": "http://www.w3.org/community/audio-dev/",
-      "id": "audio-dev",
-      "messages": 1,
-      "cluster": "media"
-    },
-    "informationarchitecture": {
-      "name": "Information Architecture",
-      "participants": 53,
-      "home": "http://www.w3.org/community/informationarchitecture/",
-      "id": "informationarchitecture",
-      "messages": 3,
-      "cluster": null
-    },
-    "geosemweb": {
-      "name": "Geospatial Semantic Web",
-      "participants": 65,
-      "home": "http://www.w3.org/community/geosemweb/",
-      "id": "geosemweb",
-      "messages": 2,
-      "cluster": "semantic Web"
-    },
-    "schemabibex": {
-      "name": "Schema Bib Extend",
-      "participants": 75,
-      "home": "http://www.w3.org/community/schemabibex/",
-      "id": "schemabibex",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "argumentation": {
-      "name": "Argumentation",
-      "participants": 20,
-      "home": "http://www.w3.org/community/argumentation/",
-      "id": "argumentation",
-      "messages": 1,
-      "cluster": null
-    },
-    "bigdata": {
-      "name": "Big Data",
-      "participants": 126,
-      "home": "http://www.w3.org/community/bigdata/",
-      "id": "bigdata",
-      "messages": 1,
-      "cluster": null
-    },
-    "speech-api": {
-      "name": "Speech API",
-      "participants": 64,
-      "home": "http://www.w3.org/community/speech-api/",
-      "id": "speech-api",
-      "messages": 0,
-      "cluster": null
-    },
-    "w3id": {
-      "name": "User Identity on the Web",
-      "participants": 26,
-      "home": "http://www.w3.org/community/w3id/",
-      "id": "w3id",
-      "messages": 0,
-      "cluster": null
-    },
-    "html5spec": {
-      "name": "HTML5 Specifications",
-      "participants": 77,
-      "home": "http://www.w3.org/community/html5spec/",
-      "id": "html5spec",
-      "messages": 0,
-      "cluster": "HTML"
-    },
-    "webid": {
-      "name": "WebID",
-      "participants": 67,
-      "home": "http://www.w3.org/community/webid/",
-      "id": "webid",
-      "messages": 1,
-      "cluster": null
-    },
-    "infographics": {
-      "name": "Accessible Infographics",
-      "participants": 45,
-      "home": "http://www.w3.org/community/infographics/",
-      "id": "infographics",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "webcryptoapi": {
-      "name": "Web Crypto API",
-      "participants": 28,
-      "home": "http://www.w3.org/community/webcryptoapi/",
-      "id": "webcryptoapi",
-      "messages": 0,
-      "cluster": null
-    },
-    "webskillprofiles": {
-      "name": "Web Skill Profiles",
-      "participants": 9,
-      "home": "http://www.w3.org/community/webskillprofiles/",
-      "id": "webskillprofiles",
-      "messages": 0,
-      "cluster": null
-    },
-    "tdmrep": {
-      "name": "Text and Data Mining Reservation Protocol",
-      "participants": 34,
-      "home": "http://www.w3.org/community/tdmrep/",
-      "id": "tdmrep",
-      "messages": 9,
-      "cluster": null
-    },
-    "hns": {
-      "name": "Handshake Protocol",
-      "participants": 10,
-      "home": "http://www.w3.org/community/hns/",
-      "id": "hns",
-      "messages": 0,
-      "cluster": null
-    },
-    "pair-cg": {
-      "name": "Performing Arts Information Representation",
-      "participants": 26,
-      "home": "http://www.w3.org/community/pair-cg/",
-      "id": "pair-cg",
-      "messages": 0,
-      "cluster": null
-    },
-    "xslt-40": {
-      "name": "XSLT Extensions",
-      "participants": 34,
-      "home": "http://www.w3.org/community/xslt-40/",
-      "id": "xslt-40",
-      "messages": 0,
-      "cluster": null
-    },
-    "bibframe2schema": {
-      "name": "Bibframe2Schema.org",
-      "participants": 19,
-      "home": "http://www.w3.org/community/bibframe2schema/",
-      "id": "bibframe2schema",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "appsdesignlab": {
-      "name": "AppsDesignLab",
-      "participants": 13,
-      "home": "http://www.w3.org/community/appsdesignlab/",
-      "id": "appsdesignlab",
-      "messages": 1,
-      "cluster": null
-    },
-    "dapps": {
-      "name": "Blockchain and Decentralized Apps",
-      "participants": 18,
-      "home": "http://www.w3.org/community/dapps/",
-      "id": "dapps",
-      "messages": 0,
-      "cluster": null
-    },
-    "art": {
-      "name": "Art & Culture (Museums) On The Web",
-      "participants": 76,
-      "home": "http://www.w3.org/community/art/",
-      "id": "art",
-      "messages": 0,
-      "cluster": null
-    },
-    "w3cdevhr": {
-      "name": "Croatian Web Developers",
-      "participants": 3,
-      "home": "http://www.w3.org/community/w3cdevhr/",
-      "id": "w3cdevhr",
-      "messages": 0,
-      "cluster": null
-    },
-    "declarative-apps": {
-      "name": "Declarative Linked Data Apps",
-      "participants": 65,
-      "home": "http://www.w3.org/community/declarative-apps/",
-      "id": "declarative-apps",
-      "messages": 1,
-      "cluster": "semantic Web"
-    },
-    "ld4lt": {
-      "name": "Linked Data for Language Technology",
-      "participants": 104,
-      "home": "http://www.w3.org/community/ld4lt/",
-      "id": "ld4lt",
-      "messages": 4,
-      "cluster": "semantic Web"
-    },
-    "webhistory": {
-      "name": "Web History",
-      "participants": 51,
-      "home": "http://www.w3.org/community/webhistory/",
-      "id": "webhistory",
-      "messages": 2,
-      "cluster": null
-    },
-    "openannotation": {
-      "name": "Open Annotation",
-      "participants": 132,
-      "home": "http://www.w3.org/community/openannotation/",
-      "id": "openannotation",
-      "messages": 0,
-      "cluster": null
-    },
-    "cssacc": {
-      "name": "CSS Accessibility",
-      "participants": 48,
-      "home": "http://www.w3.org/community/cssacc/",
-      "id": "cssacc",
-      "messages": 0,
-      "cluster": "a11y"
-    },
-    "games": {
-      "name": "Games",
-      "participants": 88,
-      "home": "http://www.w3.org/community/games/",
-      "id": "games",
-      "messages": 3,
-      "cluster": null
-    },
-    "web-native": {
-      "name": "Web-Native",
-      "participants": 9,
-      "home": "http://www.w3.org/community/web-native/",
-      "id": "web-native",
-      "messages": 0,
-      "cluster": null
-    },
-    "dic": {
-      "name": "Digital Identity",
-      "participants": 35,
-      "home": "http://www.w3.org/community/dic/",
-      "id": "dic",
-      "messages": 0,
-      "cluster": null
-    },
-    "distributed-compute": {
-      "name": "Distributed Compute Protocol",
-      "participants": 11,
-      "home": "http://www.w3.org/community/distributed-compute/",
-      "id": "distributed-compute",
-      "messages": 0,
-      "cluster": null
-    },
-    "blockchain": {
-      "name": "Blockchain",
-      "participants": 229,
-      "home": "http://www.w3.org/community/blockchain/",
-      "id": "blockchain",
-      "messages": 3,
-      "cluster": null
-    },
-    "wot": {
-      "name": "Web of Things",
-      "participants": 240,
-      "home": "http://www.w3.org/community/wot/",
-      "id": "wot",
-      "messages": 0,
-      "cluster": null
-    },
-    "blockchainplatform": {
-      "name": "Blockchain Wallet & Exchange Platform",
-      "participants": 7,
-      "home": "http://www.w3.org/community/blockchainplatform/",
-      "id": "blockchainplatform",
-      "messages": 0,
-      "cluster": null
-    },
-    "immersive-captions": {
-      "name": "Immersive Captions",
-      "participants": 43,
-      "home": "http://www.w3.org/community/immersive-captions/",
-      "id": "immersive-captions",
-      "messages": 2,
-      "cluster": null
-    },
-    "sparql-12": {
-      "name": "SPARQL 1.2",
-      "participants": 109,
-      "home": "http://www.w3.org/community/sparql-12/",
-      "id": "sparql-12",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "touchevents": {
-      "name": "Touch Events",
-      "participants": 10,
-      "home": "http://www.w3.org/community/touchevents/",
-      "id": "touchevents",
-      "messages": 5,
-      "cluster": null
-    },
-    "hydra": {
-      "name": "Hydra",
-      "participants": 226,
-      "home": "http://www.w3.org/community/hydra/",
-      "id": "hydra",
-      "messages": 3,
-      "cluster": "semantic Web"
-    },
-    "devrel": {
-      "name": "W3C Developer Relations",
-      "participants": 37,
-      "home": "http://www.w3.org/community/devrel/",
-      "id": "devrel",
-      "messages": 0,
-      "cluster": "W3C"
-    },
-    "merchant": {
-      "name": "Merchant",
-      "participants": 39,
-      "home": "http://www.w3.org/community/merchant/",
-      "id": "merchant",
-      "messages": 5,
-      "cluster": null
-    },
-    "open-ui": {
-      "name": "Open UI",
-      "participants": 74,
-      "home": "http://www.w3.org/community/open-ui/",
-      "id": "open-ui",
-      "messages": 1,
-      "cluster": null
-    },
-    "sustyweb": {
-      "name": "Sustainable Web Design",
-      "participants": 49,
-      "home": "http://www.w3.org/community/sustyweb/",
-      "id": "sustyweb",
-      "messages": 2,
-      "cluster": null
-    },
-    "council": {
-      "name": "Community Council",
-      "participants": 26,
-      "home": "http://www.w3.org/community/council/",
-      "id": "council",
-      "messages": 7,
-      "cluster": null
-    },
-    "wot-jp": {
-      "name": "Web of Things Japanese",
-      "participants": 45,
-      "home": "http://www.w3.org/community/wot-jp/",
-      "id": "wot-jp",
-      "messages": 4,
-      "cluster": null
-    },
-    "chem-web-pub": {
-      "name": "Chemistry for the Web and Publishing",
-      "participants": 28,
-      "home": "http://www.w3.org/community/chem-web-pub/",
-      "id": "chem-web-pub",
-      "messages": 14,
-      "cluster": null
-    },
-    "audio-comgp": {
-      "name": "Audio",
-      "participants": 57,
-      "home": "http://www.w3.org/community/audio-comgp/",
-      "id": "audio-comgp",
-      "messages": 7,
-      "cluster": "media"
-    },
-    "sync-media-pub": {
-      "name": "Synchronized Multimedia for Publications",
-      "participants": 24,
-      "home": "http://www.w3.org/community/sync-media-pub/",
-      "id": "sync-media-pub",
-      "messages": 4,
-      "cluster": "media"
-    },
-    "owled": {
-      "name": "OWL: Experiences and Directions",
-      "participants": 37,
-      "home": "http://www.w3.org/community/owled/",
-      "id": "owled",
-      "messages": 9,
-      "cluster": "semantic Web"
-    },
-    "multicast": {
-      "name": "Multicast",
-      "participants": 21,
-      "home": "http://www.w3.org/community/multicast/",
-      "id": "multicast",
-      "messages": 11,
-      "cluster": null
-    },
-    "design-tokens": {
-      "name": "Design Tokens",
-      "participants": 223,
-      "home": "http://www.w3.org/community/design-tokens/",
-      "id": "design-tokens",
-      "messages": 0,
-      "cluster": null
-    },
-    "webextensions": {
-      "name": "WebExtensions",
-      "participants": 98,
-      "home": "http://www.w3.org/community/webextensions/",
-      "id": "webextensions",
-      "messages": 5,
-      "cluster": null
-    },
-    "credibility": {
-      "name": "Credible Web",
-      "participants": 100,
-      "home": "http://www.w3.org/community/credibility/",
-      "id": "credibility",
-      "messages": 12,
-      "cluster": null
-    },
-    "voiceinteraction": {
-      "name": "Voice Interaction",
-      "participants": 39,
-      "home": "http://www.w3.org/community/voiceinteraction/",
-      "id": "voiceinteraction",
-      "messages": 33,
-      "cluster": null
-    },
-    "shacl": {
-      "name": "SHACL",
-      "participants": 49,
-      "home": "http://www.w3.org/community/shacl/",
-      "id": "shacl",
-      "messages": 10,
-      "cluster": null
-    },
-    "odrl": {
-      "name": "ODRL",
-      "participants": 60,
-      "home": "http://www.w3.org/community/odrl/",
-      "id": "odrl",
-      "messages": 11,
-      "cluster": null
-    },
-    "consent": {
-      "name": "Consent",
-      "participants": 53,
-      "home": "http://www.w3.org/community/consent/",
-      "id": "consent",
-      "messages": 5,
-      "cluster": null
-    },
-    "bioschemas": {
-      "name": "Bioschemas for lifesciences",
-      "participants": 75,
-      "home": "http://www.w3.org/community/bioschemas/",
-      "id": "bioschemas",
-      "messages": 18,
-      "cluster": "semantic Web"
-    },
-    "federated-learning": {
-      "name": "Federated Learning",
-      "participants": 14,
-      "home": "http://www.w3.org/community/federated-learning/",
-      "id": "federated-learning",
-      "messages": 0,
-      "cluster": null
-    },
-    "aikr": {
-      "name": "AI KR (Artificial Intelligence Knowledge Representation)",
-      "participants": 70,
-      "home": "http://www.w3.org/community/aikr/",
-      "id": "aikr",
-      "messages": 21,
-      "cluster": "semantic Web"
-    },
-    "cogai": {
-      "name": "Cognitive AI",
-      "participants": 33,
-      "home": "http://www.w3.org/community/cogai/",
-      "id": "cogai",
-      "messages": 15,
-      "cluster": null
-    },
-    "miniapps": {
-      "name": "MiniApps Ecosystem",
-      "participants": 104,
-      "home": "http://www.w3.org/community/miniapps/",
-      "id": "miniapps",
-      "messages": 5,
-      "cluster": null
-    },
-    "reconciliation": {
-      "name": "Entity Reconciliation",
-      "participants": 42,
-      "home": "http://www.w3.org/community/reconciliation/",
-      "id": "reconciliation",
-      "messages": 11,
-      "cluster": null
-    },
-    "colorweb": {
-      "name": "Color on the Web",
-      "participants": 67,
-      "home": "http://www.w3.org/community/colorweb/",
-      "id": "colorweb",
-      "messages": 31,
-      "cluster": null
-    },
-    "a11y-discov-vocab": {
-      "name": "Accessibility Discoverability Vocabulary for Schema.org",
-      "participants": 8,
-      "home": "http://www.w3.org/community/a11y-discov-vocab/",
-      "id": "a11y-discov-vocab",
-      "messages": 6,
-      "cluster": "semantic Web"
-    },
-    "md-odrl-profile": {
-      "name": "Rights Automation for Market Data",
-      "participants": 40,
-      "home": "http://www.w3.org/community/md-odrl-profile/",
-      "id": "md-odrl-profile",
-      "messages": 19,
-      "cluster": null
-    },
-    "dpvcg": {
-      "name": "Data Privacy Vocabularies and Controls",
-      "participants": 76,
-      "home": "http://www.w3.org/community/dpvcg/",
-      "id": "dpvcg",
-      "messages": 29,
-      "cluster": null
-    },
-    "act-r": {
-      "name": "ACT Rules",
-      "participants": 90,
-      "home": "http://www.w3.org/community/act-r/",
-      "id": "act-r",
-      "messages": 23,
-      "cluster": null
-    },
-    "xformsusers": {
-      "name": "XForms Users",
-      "participants": 26,
-      "home": "http://www.w3.org/community/xformsusers/",
-      "id": "xformsusers",
-      "messages": 26,
-      "cluster": "XML"
-    },
-    "ontolex": {
-      "name": "Ontology-Lexica",
-      "participants": 132,
-      "home": "http://www.w3.org/community/ontolex/",
-      "id": "ontolex",
-      "messages": 24,
-      "cluster": "semantic Web"
-    },
-    "opentrack": {
-      "name": "OpenTrack",
-      "participants": 38,
-      "home": "http://www.w3.org/community/opentrack/",
-      "id": "opentrack",
-      "messages": 21,
-      "cluster": null
-    },
-    "publishingcg": {
-      "name": "Publishing",
-      "participants": 86,
-      "home": "http://www.w3.org/community/publishingcg/",
-      "id": "publishingcg",
-      "messages": 38,
-      "cluster": null
-    },
-    "pwe": {
-      "name": "Positive Work Environment",
-      "participants": 50,
-      "home": "http://www.w3.org/community/pwe/",
-      "id": "pwe",
-      "messages": 28,
-      "cluster": null
-    },
-    "accessibility4children": {
-      "name": "Accessibility for Children",
-      "participants": 25,
-      "home": "http://www.w3.org/community/accessibility4children/",
-      "id": "accessibility4children",
-      "messages": 15,
-      "cluster": "a11y"
-    },
-    "fed-id": {
-      "name": "Federated Identity",
-      "participants": 139,
-      "home": "http://www.w3.org/community/fed-id/",
-      "id": "fed-id",
-      "messages": 24,
-      "cluster": null
-    },
-    "privacycg": {
-      "name": "Privacy",
-      "participants": 424,
-      "home": "http://www.w3.org/community/privacycg/",
-      "id": "privacycg",
-      "messages": 9,
-      "cluster": null
-    },
-    "coga-community": {
-      "name": "Cognitive Accessibility",
-      "participants": 60,
-      "home": "http://www.w3.org/community/coga-community/",
-      "id": "coga-community",
-      "messages": 45,
-      "cluster": "a11y"
-    },
-    "antifraud": {
-      "name": "Anti-Fraud",
-      "participants": 80,
-      "home": "http://www.w3.org/community/antifraud/",
-      "id": "antifraud",
-      "messages": 5,
-      "cluster": null
-    },
-    "n3-dev": {
-      "name": "Notation 3 (N3)",
-      "participants": 33,
-      "home": "http://www.w3.org/community/n3-dev/",
-      "id": "n3-dev",
-      "messages": 55,
-      "cluster": null
-    },
-    "speced-cg": {
-      "name": "Spec Editors",
-      "participants": 59,
-      "home": "http://www.w3.org/community/speced-cg/",
-      "id": "speced-cg",
-      "messages": 0,
-      "cluster": null
-    },
-    "web-nfc": {
-      "name": "Web NFC",
-      "participants": 43,
-      "home": "http://www.w3.org/community/web-nfc/",
-      "id": "web-nfc",
-      "messages": 68,
-      "cluster": null
-    },
-    "metaverse-interop": {
-      "name": "Metaverse Interoperability",
-      "participants": 69,
-      "home": "http://www.w3.org/community/metaverse-interop/",
-      "id": "metaverse-interop",
-      "messages": 3,
-      "cluster": null
-    },
     "webassembly": {
       "name": "WebAssembly",
-      "participants": 1363,
-      "home": "http://www.w3.org/community/webassembly/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webassembly/",
       "id": "webassembly",
-      "messages": 0,
-      "cluster": null
+      "messages": 16,
+      "cluster": "web platform"
     },
-    "silver": {
-      "name": "Silver",
-      "participants": 218,
-      "home": "http://www.w3.org/community/silver/",
-      "id": "silver",
-      "messages": 187,
-      "cluster": null
+    "webgamingcreators": {
+      "name": "Open Web Gaming and Creator Communities",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webgamingcreators/",
+      "id": "webgamingcreators",
+      "messages": 4,
+      "cluster": "XR & games"
     },
-    "rdf-dev": {
-      "name": "RDF-DEV",
-      "participants": 76,
-      "home": "http://www.w3.org/community/rdf-dev/",
-      "id": "rdf-dev",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "ixml": {
-      "name": "Invisible Markup",
-      "participants": 19,
-      "home": "http://www.w3.org/community/ixml/",
-      "id": "ixml",
-      "messages": 238,
-      "cluster": null
-    },
-    "webscreens": {
-      "name": "Second Screen",
-      "participants": 66,
-      "home": "http://www.w3.org/community/webscreens/",
-      "id": "webscreens",
-      "messages": 6,
-      "cluster": null
-    },
-    "quickfix": {
-      "name": "Quick-fix support for XML",
-      "participants": 24,
-      "home": "http://www.w3.org/community/quickfix/",
-      "id": "quickfix",
-      "messages": 0,
-      "cluster": "XML"
-    },
-    "rdfjs": {
-      "name": "RDF JavaScript Libraries",
-      "participants": 76,
-      "home": "http://www.w3.org/community/rdfjs/",
-      "id": "rdfjs",
-      "messages": 8,
-      "cluster": "semantic Web"
-    },
-    "rsp": {
-      "name": "RDF Stream Processing",
-      "participants": 102,
-      "home": "http://www.w3.org/community/rsp/",
-      "id": "rsp",
-      "messages": 0,
-      "cluster": "semantic Web"
-    },
-    "sdshare": {
-      "name": "SDshare",
-      "participants": 12,
-      "home": "http://www.w3.org/community/sdshare/",
-      "id": "sdshare",
-      "messages": 0,
-      "cluster": null
-    },
-    "rosc": {
-      "name": "Research Object for Scholarly Communication",
-      "participants": 70,
-      "home": "http://www.w3.org/community/rosc/",
-      "id": "rosc",
-      "messages": 0,
-      "cluster": null
+    "wicg": {
+      "name": "Web Platform Incubator",
+      "participants": 0,
+      "home": "https://www.w3.org/community/wicg/",
+      "id": "wicg",
+      "messages": 1,
+      "cluster": "web platform"
     },
     "perma-id": {
       "name": "Permanent Identifier",
-      "participants": 39,
-      "home": "http://www.w3.org/community/perma-id/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/perma-id/",
       "id": "perma-id",
-      "messages": 0,
-      "cluster": null
-    },
-    "webdevdata": {
-      "name": "Web Dev Data",
-      "participants": 10,
-      "home": "http://www.w3.org/community/webdevdata/",
-      "id": "webdevdata",
-      "messages": 0,
-      "cluster": null
-    },
-    "maps4html": {
-      "name": "Maps For HTML",
-      "participants": 52,
-      "home": "http://www.w3.org/community/maps4html/",
-      "id": "maps4html",
-      "messages": 4,
-      "cluster": "HTML"
-    },
-    "patcg": {
-      "name": "Private Advertising Technology",
-      "participants": 155,
-      "home": "http://www.w3.org/community/patcg/",
-      "id": "patcg",
-      "messages": 21,
-      "cluster": null
-    },
-    "ppl": {
-      "name": "Print and Page Layout",
-      "participants": 46,
-      "home": "http://www.w3.org/community/ppl/",
-      "id": "ppl",
-      "messages": 0,
-      "cluster": null
-    },
-    "respimg": {
-      "name": "Responsive Issues",
-      "participants": 302,
-      "home": "http://www.w3.org/community/respimg/",
-      "id": "respimg",
-      "messages": 0,
-      "cluster": null
-    },
-    "interop-remedies": {
-      "name": "Interoperability Remedies",
-      "participants": 26,
-      "home": "http://www.w3.org/community/interop-remedies/",
-      "id": "interop-remedies",
-      "messages": 52,
-      "cluster": null
-    },
-    "w3process": {
-      "name": "W3C Process",
-      "participants": 46,
-      "home": "http://www.w3.org/community/w3process/",
-      "id": "w3process",
-      "messages": 8,
-      "cluster": "W3C"
-    },
-    "texttracks": {
-      "name": "Web Media Text Tracks",
-      "participants": 49,
-      "home": "http://www.w3.org/community/texttracks/",
-      "id": "texttracks",
-      "messages": 5,
-      "cluster": "media"
-    },
-    "json-ld": {
-      "name": "JSON for Linking Data",
-      "participants": 110,
-      "home": "http://www.w3.org/community/json-ld/",
-      "id": "json-ld",
-      "messages": 2,
-      "cluster": null
-    },
-    "ortc": {
-      "name": "ORTC (Object Real-time Communications)",
-      "participants": 105,
-      "home": "http://www.w3.org/community/ortc/",
-      "id": "ortc",
-      "messages": 0,
-      "cluster": null
-    },
-    "webtiming": {
-      "name": "Multi-device Timing",
-      "participants": 26,
-      "home": "http://www.w3.org/community/webtiming/",
-      "id": "webtiming",
-      "messages": 0,
-      "cluster": null
-    },
-    "lbd": {
-      "name": "Linked Building Data",
-      "participants": 176,
-      "home": "http://www.w3.org/community/lbd/",
-      "id": "lbd",
-      "messages": 3,
-      "cluster": "semantic Web"
-    },
-    "web-api-discovery": {
-      "name": "WebAPI Discovery",
-      "participants": 28,
-      "home": "http://www.w3.org/community/web-api-discovery/",
-      "id": "web-api-discovery",
-      "messages": 0,
-      "cluster": null
-    },
-    "svgcg": {
-      "name": "SVG",
-      "participants": 40,
-      "home": "http://www.w3.org/community/svgcg/",
-      "id": "svgcg",
-      "messages": 0,
-      "cluster": "SVG"
-    },
-    "mathml4": {
-      "name": "MathML Refresh",
-      "participants": 47,
-      "home": "http://www.w3.org/community/mathml4/",
-      "id": "mathml4",
-      "messages": 0,
-      "cluster": null
-    },
-    "kg-construct": {
-      "name": "Knowledge Graph Construction",
-      "participants": 133,
-      "home": "http://www.w3.org/community/kg-construct/",
-      "id": "kg-construct",
-      "messages": 2,
-      "cluster": "semantic Web"
-    },
-    "aria-at": {
-      "name": "ARIA and Assistive Technologies",
-      "participants": 78,
-      "home": "http://www.w3.org/community/aria-at/",
-      "id": "aria-at",
-      "messages": 37,
+      "messages": 1,
       "cluster": null
     },
     "webmachinelearning": {
       "name": "Web Machine Learning",
-      "participants": 120,
-      "home": "http://www.w3.org/community/webmachinelearning/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webmachinelearning/",
       "id": "webmachinelearning",
-      "messages": 1,
-      "cluster": null
+      "messages": 30,
+      "cluster": "AI"
     },
-    "solid": {
-      "name": "Solid",
-      "participants": 222,
-      "home": "http://www.w3.org/community/solid/",
-      "id": "solid",
-      "messages": 3,
-      "cluster": null
+    "webdx": {
+      "name": "WebDX",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webdx/",
+      "id": "webdx",
+      "messages": 6,
+      "cluster": "web platform"
     },
-    "xproc-next": {
-      "name": "XProc Next",
-      "participants": 22,
-      "home": "http://www.w3.org/community/xproc-next/",
-      "id": "xproc-next",
-      "messages": 0,
-      "cluster": null
+    "xslt-40": {
+      "name": "XQuery and XSLT Extensions",
+      "participants": 0,
+      "home": "https://www.w3.org/community/xslt-40/",
+      "id": "xslt-40",
+      "messages": 45,
+      "cluster": "XML"
     },
     "gpu": {
       "name": "GPU for the Web",
-      "participants": 249,
-      "home": "http://www.w3.org/community/gpu/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/gpu/",
       "id": "gpu",
-      "messages": 28,
-      "cluster": null
+      "messages": 1,
+      "cluster": "web platform"
     },
-    "epub3": {
-      "name": "EPUB 3",
-      "participants": 267,
-      "home": "http://www.w3.org/community/epub3/",
-      "id": "epub3",
-      "messages": 36,
-      "cluster": null
+    "agent-conformance": {
+      "name": "Agent Conformance and Benchmarking",
+      "participants": 0,
+      "home": "https://www.w3.org/community/agent-conformance/",
+      "id": "agent-conformance",
+      "messages": 459,
+      "cluster": "AI"
     },
-    "webauthn-adoption": {
-      "name": "WebAuthn Adoption",
-      "participants": 49,
-      "home": "http://www.w3.org/community/webauthn-adoption/",
-      "id": "webauthn-adoption",
-      "messages": 11,
-      "cluster": null
-    },
-    "shex": {
-      "name": "Shape Expressions",
-      "participants": 46,
-      "home": "http://www.w3.org/community/shex/",
-      "id": "shex",
+    "rdfjs": {
+      "name": "RDF JavaScript Libraries",
+      "participants": 0,
+      "home": "https://www.w3.org/community/rdfjs/",
+      "id": "rdfjs",
       "messages": 0,
-      "cluster": null
+      "cluster": "semantic Web"
     },
-    "web-bluetooth": {
-      "name": "Web Bluetooth",
-      "participants": 102,
-      "home": "http://www.w3.org/community/web-bluetooth/",
-      "id": "web-bluetooth",
+    "speced-cg": {
+      "name": "Spec Editors",
+      "participants": 0,
+      "home": "https://www.w3.org/community/speced-cg/",
+      "id": "speced-cg",
       "messages": 0,
-      "cluster": null
+      "cluster": "process"
     },
     "socialcg": {
       "name": "Social Web Incubator",
-      "participants": 113,
-      "home": "http://www.w3.org/community/socialcg/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/socialcg/",
       "id": "socialcg",
-      "messages": null,
-      "cluster": null
+      "messages": 51,
+      "cluster": "decentralised web"
     },
-    "hclscg": {
-      "name": "Semantic Web in Health Care and Life Sciences",
-      "participants": 50,
-      "home": "http://www.w3.org/community/hclscg/",
-      "id": "hclscg",
+    "credentials": {
+      "name": "Credentials",
+      "participants": 0,
+      "home": "https://www.w3.org/community/credentials/",
+      "id": "credentials",
+      "messages": 159,
+      "cluster": "identity"
+    },
+    "immersive-web": {
+      "name": "Immersive Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/immersive-web/",
+      "id": "immersive-web",
+      "messages": 20,
+      "cluster": "XR & games"
+    },
+    "agentprotocol": {
+      "name": "AI Agent Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/agentprotocol/",
+      "id": "agentprotocol",
+      "messages": 270,
+      "cluster": "AI"
+    },
+    "aikr": {
+      "name": "AI KR (Artificial Intelligence Knowledge Representation)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/aikr/",
+      "id": "aikr",
+      "messages": 169,
+      "cluster": "semantic Web"
+    },
+    "agent-identity": {
+      "name": "Agent Identity Registry Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/agent-identity/",
+      "id": "agent-identity",
+      "messages": 179,
+      "cluster": "AI"
+    },
+    "act-r": {
+      "name": "ACT Rules",
+      "participants": 0,
+      "home": "https://www.w3.org/community/act-r/",
+      "id": "act-r",
+      "messages": 20,
+      "cluster": "a11y"
+    },
+    "webextensions": {
+      "name": "WebExtensions",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webextensions/",
+      "id": "webextensions",
+      "messages": 2,
+      "cluster": "web platform"
+    },
+    "schemaorg": {
+      "name": "Schema.org",
+      "participants": 0,
+      "home": "https://www.w3.org/community/schemaorg/",
+      "id": "schemaorg",
+      "messages": 3,
+      "cluster": "semantic Web"
+    },
+    "music-notation": {
+      "name": "Music Notation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/music-notation/",
+      "id": "music-notation",
+      "messages": 13,
+      "cluster": "media"
+    },
+    "cogai": {
+      "name": "Cognitive AI",
+      "participants": 0,
+      "home": "https://www.w3.org/community/cogai/",
+      "id": "cogai",
+      "messages": 41,
+      "cluster": "AI"
+    },
+    "ai-agent-memory-interop": {
+      "name": "AI Agent Memory Interoperability",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ai-agent-memory-interop/",
+      "id": "ai-agent-memory-interop",
+      "messages": 111,
+      "cluster": "AI"
+    },
+    "ucm": {
+      "name": "Unified Care Model",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ucm/",
+      "id": "ucm",
+      "messages": 40,
+      "cluster": "society"
+    },
+    "nordic-accessibility": {
+      "name": "Nordic Accessibility",
+      "participants": 0,
+      "home": "https://www.w3.org/community/nordic-accessibility/",
+      "id": "nordic-accessibility",
+      "messages": 28,
+      "cluster": "a11y"
+    },
+    "ontolex": {
+      "name": "Ontology-Lexica",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ontolex/",
+      "id": "ontolex",
+      "messages": 40,
+      "cluster": "semantic Web"
+    },
+    "solid": {
+      "name": "Solid",
+      "participants": 0,
+      "home": "https://www.w3.org/community/solid/",
+      "id": "solid",
+      "messages": 69,
+      "cluster": "decentralised web"
+    },
+    "ixml": {
+      "name": "Invisible Markup",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ixml/",
+      "id": "ixml",
+      "messages": 107,
+      "cluster": "XML"
+    },
+    "rdf-tests": {
+      "name": "RDF Test Suite Curation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/rdf-tests/",
+      "id": "rdf-tests",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "accessible-syncmedia-pub": {
+      "name": "Accessible Synchronized Multimedia for Publishing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/accessible-syncmedia-pub/",
+      "id": "accessible-syncmedia-pub",
+      "messages": 30,
+      "cluster": "a11y"
+    },
+    "publishingcg": {
+      "name": "Publishing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/publishingcg/",
+      "id": "publishingcg",
+      "messages": 73,
+      "cluster": "publishing"
+    },
+    "shex": {
+      "name": "Shape Expressions",
+      "participants": 0,
+      "home": "https://www.w3.org/community/shex/",
+      "id": "shex",
       "messages": 0,
       "cluster": "semantic Web"
     },
     "openactive": {
       "name": "OpenActive",
-      "participants": 106,
-      "home": "http://www.w3.org/community/openactive/",
+      "participants": 0,
+      "home": "https://www.w3.org/community/openactive/",
       "id": "openactive",
-      "messages": 33,
-      "cluster": null
-    },
-    "immersive-web": {
-      "name": "Immersive Web",
-      "participants": 293,
-      "home": "http://www.w3.org/community/immersive-web/",
-      "id": "immersive-web",
-      "messages": 18,
-      "cluster": null
-    },
-    "universalimages": {
-      "name": "Universal Images",
-      "participants": 11,
-      "home": "http://www.w3.org/community/universalimages/",
-      "id": "universalimages",
       "messages": 0,
-      "cluster": null
+      "cluster": "open data"
     },
-    "ml-schema": {
-      "name": "Machine Learning Schema",
-      "participants": 59,
-      "home": "http://www.w3.org/community/ml-schema/",
-      "id": "ml-schema",
-      "messages": 0,
+    "typed-context-protocol": {
+      "name": "Typed Context Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/typed-context-protocol/",
+      "id": "typed-context-protocol",
+      "messages": 2,
+      "cluster": "AI"
+    },
+    "kg-construct": {
+      "name": "Knowledge Graph Construction",
+      "participants": 0,
+      "home": "https://www.w3.org/community/kg-construct/",
+      "id": "kg-construct",
+      "messages": 1,
       "cluster": "semantic Web"
     },
-    "music-notation": {
-      "name": "Music Notation",
-      "participants": 324,
-      "home": "http://www.w3.org/community/music-notation/",
-      "id": "music-notation",
-      "messages": 15,
+    "atag": {
+      "name": "Authoring Tool Accessibility Guidelines",
+      "participants": 0,
+      "home": "https://www.w3.org/community/atag/",
+      "id": "atag",
+      "messages": 43,
+      "cluster": "a11y"
+    },
+    "pm-kr": {
+      "name": "Procedural Memory Knowledge Representation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/pm-kr/",
+      "id": "pm-kr",
+      "messages": 64,
+      "cluster": "semantic Web"
+    },
+    "open-ui": {
+      "name": "Open UI",
+      "participants": 0,
+      "home": "https://www.w3.org/community/open-ui/",
+      "id": "open-ui",
+      "messages": 3,
+      "cluster": "web platform"
+    },
+    "boost-01": {
+      "name": "Biomass Open Origin Specification for Tracking (BOOST)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/boost-01/",
+      "id": "boost-01",
+      "messages": 8,
+      "cluster": "society"
+    },
+    "aria-at": {
+      "name": "ARIA and Assistive Technologies",
+      "participants": 0,
+      "home": "https://www.w3.org/community/aria-at/",
+      "id": "aria-at",
+      "messages": 17,
+      "cluster": "a11y"
+    },
+    "global-inclusion": {
+      "name": "Accessibility Internationalization",
+      "participants": 0,
+      "home": "https://www.w3.org/community/global-inclusion/",
+      "id": "global-inclusion",
+      "messages": 34,
+      "cluster": "a11y"
+    },
+    "dpvcg": {
+      "name": "Data Privacy Vocabularies and Controls",
+      "participants": 0,
+      "home": "https://www.w3.org/community/dpvcg/",
+      "id": "dpvcg",
+      "messages": 25,
+      "cluster": "semantic Web"
+    },
+    "ai-content-disclosure": {
+      "name": "AI Content Disclosure",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ai-content-disclosure/",
+      "id": "ai-content-disclosure",
+      "messages": 21,
+      "cluster": "AI"
+    },
+    "odrl": {
+      "name": "ODRL",
+      "participants": 0,
+      "home": "https://www.w3.org/community/odrl/",
+      "id": "odrl",
+      "messages": 25,
+      "cluster": "semantic Web"
+    },
+    "reconciliation": {
+      "name": "Entity Reconciliation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/reconciliation/",
+      "id": "reconciliation",
+      "messages": 14,
+      "cluster": "semantic Web"
+    },
+    "holon": {
+      "name": "Holon Graph",
+      "participants": 0,
+      "home": "https://www.w3.org/community/holon/",
+      "id": "holon",
+      "messages": 17,
+      "cluster": "semantic Web"
+    },
+    "ujg": {
+      "name": "User Journey Graph (UJG)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ujg/",
+      "id": "ujg",
+      "messages": 3,
       "cluster": null
     },
-    "wicg": {
-      "name": "Web Platform Incubator",
-      "participants": 805,
-      "home": "http://www.w3.org/community/wicg/",
-      "id": "wicg",
-      "messages": 0,
-      "cluster": null
+    "bioschemas": {
+      "name": "Bioschemas for lifesciences",
+      "participants": 0,
+      "home": "https://www.w3.org/community/bioschemas/",
+      "id": "bioschemas",
+      "messages": 3,
+      "cluster": "semantic Web"
     },
-    "schemaorg": {
-      "name": "Schema.org",
-      "participants": 451,
-      "home": "http://www.w3.org/community/schemaorg/",
-      "id": "schemaorg",
+    "atp": {
+      "name": "Agent Trust Protocol (ATP)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/atp/",
+      "id": "atp",
+      "messages": 21,
+      "cluster": "AI"
+    },
+    "rdf-dev": {
+      "name": "RDF-DEV",
+      "participants": 0,
+      "home": "https://www.w3.org/community/rdf-dev/",
+      "id": "rdf-dev",
+      "messages": 5,
+      "cluster": "semantic Web"
+    },
+    "webagents": {
+      "name": "Autonomous Agents on the Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webagents/",
+      "id": "webagents",
+      "messages": 22,
+      "cluster": "AI"
+    },
+    "s-agent-comm": {
+      "name": "Semantic Agent Communication",
+      "participants": 0,
+      "home": "https://www.w3.org/community/s-agent-comm/",
+      "id": "s-agent-comm",
       "messages": 32,
       "cluster": "semantic Web"
     },
-    "credentials": {
-      "name": "Credentials",
-      "participants": 450,
-      "home": "http://www.w3.org/community/credentials/",
-      "id": "credentials",
-      "messages": 401,
+    "w3process": {
+      "name": "W3C Process",
+      "participants": 0,
+      "home": "https://www.w3.org/community/w3process/",
+      "id": "w3process",
+      "messages": 15,
+      "cluster": "W3C"
+    },
+    "rsp": {
+      "name": "RDF Stream Processing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/rsp/",
+      "id": "rsp",
+      "messages": 23,
+      "cluster": "semantic Web"
+    },
+    "vc-haip": {
+      "name": "High Assurance Profile for W3C VCDM 2.0",
+      "participants": 0,
+      "home": "https://www.w3.org/community/vc-haip/",
+      "id": "vc-haip",
+      "messages": 3,
+      "cluster": "W3C"
+    },
+    "xformsusers": {
+      "name": "XForms Users",
+      "participants": 0,
+      "home": "https://www.w3.org/community/xformsusers/",
+      "id": "xformsusers",
+      "messages": 48,
+      "cluster": "XML"
+    },
+    "hclscg": {
+      "name": "Semantic Web in Health Care and Life Sciences",
+      "participants": 0,
+      "home": "https://www.w3.org/community/hclscg/",
+      "id": "hclscg",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "audio-comgp": {
+      "name": "Audio",
+      "participants": 0,
+      "home": "https://www.w3.org/community/audio-comgp/",
+      "id": "audio-comgp",
+      "messages": 1,
+      "cluster": "media"
+    },
+    "design-tokens": {
+      "name": "Design Tokens",
+      "participants": 0,
+      "home": "https://www.w3.org/community/design-tokens/",
+      "id": "design-tokens",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "privacycg": {
+      "name": "Privacy",
+      "participants": 0,
+      "home": "https://www.w3.org/community/privacycg/",
+      "id": "privacycg",
+      "messages": 6,
+      "cluster": "security & privacy"
+    },
+    "w3c-open-source-program": {
+      "name": "W3C Open Source Program",
+      "participants": 0,
+      "home": "https://www.w3.org/community/w3c-open-source-program/",
+      "id": "w3c-open-source-program",
+      "messages": 3,
+      "cluster": "W3C"
+    },
+    "dds": {
+      "name": "DDS: Decentralized Deliberation Stack",
+      "participants": 0,
+      "home": "https://www.w3.org/community/dds/",
+      "id": "dds",
+      "messages": 15,
+      "cluster": "decentralised web"
+    },
+    "aiwss": {
+      "name": "AI-Driven Web Standards Specification",
+      "participants": 0,
+      "home": "https://www.w3.org/community/aiwss/",
+      "id": "aiwss",
+      "messages": 28,
+      "cluster": "AI"
+    },
+    "ai-computed-provenance": {
+      "name": "AI Computed Provenance",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ai-computed-provenance/",
+      "id": "ai-computed-provenance",
+      "messages": 23,
+      "cluster": "AI"
+    },
+    "unhosted": {
+      "name": "Unhosted Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/unhosted/",
+      "id": "unhosted",
+      "messages": 1,
+      "cluster": "decentralised web"
+    },
+    "pwe": {
+      "name": "Positive Work Environment",
+      "participants": 0,
+      "home": "https://www.w3.org/community/pwe/",
+      "id": "pwe",
+      "messages": 7,
+      "cluster": "society"
+    },
+    "patcg": {
+      "name": "Private Advertising Technology",
+      "participants": 0,
+      "home": "https://www.w3.org/community/patcg/",
+      "id": "patcg",
+      "messages": 19,
+      "cluster": "advertising"
+    },
+    "online-safety": {
+      "name": "Online Safety",
+      "participants": 0,
+      "home": "https://www.w3.org/community/online-safety/",
+      "id": "online-safety",
+      "messages": 4,
+      "cluster": "security & privacy"
+    },
+    "a11yedge": {
+      "name": "Accessibility at the Edge",
+      "participants": 0,
+      "home": "https://www.w3.org/community/a11yedge/",
+      "id": "a11yedge",
+      "messages": 7,
+      "cluster": "a11y"
+    },
+    "jim-graphics": {
+      "name": "JIM Structured Graphics",
+      "participants": 0,
+      "home": "https://www.w3.org/community/jim-graphics/",
+      "id": "jim-graphics",
+      "messages": 1,
       "cluster": null
     },
-    "interledger": {
-      "name": "Interledger Payments",
-      "participants": 400,
-      "home": "http://www.w3.org/community/interledger/",
-      "id": "interledger",
+    "coa-cg": {
+      "name": "Content and Originator Authenticity",
+      "participants": 0,
+      "home": "https://www.w3.org/community/coa-cg/",
+      "id": "coa-cg",
+      "messages": 4,
+      "cluster": "identity"
+    },
+    "wot": {
+      "name": "Web of Things",
+      "participants": 0,
+      "home": "https://www.w3.org/community/wot/",
+      "id": "wot",
       "messages": 0,
+      "cluster": "IoT & devices"
+    },
+    "equity": {
+      "name": "Equity",
+      "participants": 0,
+      "home": "https://www.w3.org/community/equity/",
+      "id": "equity",
+      "messages": 17,
+      "cluster": "society"
+    },
+    "designsystemdocs": {
+      "name": "Design System Documentation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/designsystemdocs/",
+      "id": "designsystemdocs",
+      "messages": 1,
+      "cluster": "web platform"
+    },
+    "coga-community": {
+      "name": "Cognitive Accessibility",
+      "participants": 0,
+      "home": "https://www.w3.org/community/coga-community/",
+      "id": "coga-community",
+      "messages": 7,
+      "cluster": "a11y"
+    },
+    "maps4html": {
+      "name": "Maps For HTML",
+      "participants": 0,
+      "home": "https://www.w3.org/community/maps4html/",
+      "id": "maps4html",
+      "messages": 1,
+      "cluster": "HTML"
+    },
+    "fed-id": {
+      "name": "Federated Identity",
+      "participants": 0,
+      "home": "https://www.w3.org/community/fed-id/",
+      "id": "fed-id",
+      "messages": 12,
+      "cluster": "identity"
+    },
+    "threats-and-harms": {
+      "name": "Threats and Harms",
+      "participants": 0,
+      "home": "https://www.w3.org/community/threats-and-harms/",
+      "id": "threats-and-harms",
+      "messages": 8,
+      "cluster": "security & privacy"
+    },
+    "fdp": {
+      "name": "FAIR Data Point",
+      "participants": 0,
+      "home": "https://www.w3.org/community/fdp/",
+      "id": "fdp",
+      "messages": 1,
+      "cluster": "open data"
+    },
+    "web-nfc": {
+      "name": "Web NFC",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-nfc/",
+      "id": "web-nfc",
+      "messages": 1,
+      "cluster": "IoT & devices"
+    },
+    "mqmcg": {
+      "name": "Multidimensional Quality Metrics (MQM)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/mqmcg/",
+      "id": "mqmcg",
+      "messages": 16,
+      "cluster": null
+    },
+    "r2c2": {
+      "name": "RDF Rust Common Crates",
+      "participants": 0,
+      "home": "https://www.w3.org/community/r2c2/",
+      "id": "r2c2",
+      "messages": 15,
+      "cluster": "semantic Web"
+    },
+    "texttracks": {
+      "name": "Web Media Text Tracks",
+      "participants": 0,
+      "home": "https://www.w3.org/community/texttracks/",
+      "id": "texttracks",
+      "messages": 8,
+      "cluster": "media"
+    },
+    "chem-web-pub": {
+      "name": "Chemistry for the Web and Publishing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/chem-web-pub/",
+      "id": "chem-web-pub",
+      "messages": 16,
+      "cluster": "publishing"
+    },
+    "ai-web-visibility": {
+      "name": "AI Visibility Lifecycle Framework",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ai-web-visibility/",
+      "id": "ai-web-visibility",
+      "messages": 14,
+      "cluster": "AI"
+    },
+    "council": {
+      "name": "Community Group Program",
+      "participants": 0,
+      "home": "https://www.w3.org/community/council/",
+      "id": "council",
+      "messages": 12,
+      "cluster": "process"
+    },
+    "tdmrep": {
+      "name": "Text and Data Mining Reservation Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/tdmrep/",
+      "id": "tdmrep",
+      "messages": 6,
+      "cluster": "open data"
+    },
+    "rumcg": {
+      "name": "RUM",
+      "participants": 0,
+      "home": "https://www.w3.org/community/rumcg/",
+      "id": "rumcg",
+      "messages": 8,
+      "cluster": "web platform"
+    },
+    "recordweb": {
+      "name": "RecordWeb",
+      "participants": 0,
+      "home": "https://www.w3.org/community/recordweb/",
+      "id": "recordweb",
+      "messages": 12,
+      "cluster": null
+    },
+    "json-ld": {
+      "name": "JSON for Linked Data",
+      "participants": 0,
+      "home": "https://www.w3.org/community/json-ld/",
+      "id": "json-ld",
+      "messages": 4,
+      "cluster": "semantic Web"
+    },
+    "webview": {
+      "name": "WebView",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webview/",
+      "id": "webview",
+      "messages": 9,
+      "cluster": "web platform"
+    },
+    "threat-modeling": {
+      "name": "Threat Modeling",
+      "participants": 0,
+      "home": "https://www.w3.org/community/threat-modeling/",
+      "id": "threat-modeling",
+      "messages": 8,
+      "cluster": "security & privacy"
+    },
+    "gen-ui": {
+      "name": "Generative UI",
+      "participants": 0,
+      "home": "https://www.w3.org/community/gen-ui/",
+      "id": "gen-ui",
+      "messages": 5,
+      "cluster": "AI"
+    },
+    "voiceinteraction": {
+      "name": "Voice Interaction",
+      "participants": 0,
+      "home": "https://www.w3.org/community/voiceinteraction/",
+      "id": "voiceinteraction",
+      "messages": 13,
+      "cluster": "media"
+    },
+    "opentrack": {
+      "name": "OpenTrack",
+      "participants": 0,
+      "home": "https://www.w3.org/community/opentrack/",
+      "id": "opentrack",
+      "messages": 1,
+      "cluster": null
+    },
+    "nostr": {
+      "name": "nostr",
+      "participants": 0,
+      "home": "https://www.w3.org/community/nostr/",
+      "id": "nostr",
+      "messages": 0,
+      "cluster": "decentralised web"
+    },
+    "facade-x": {
+      "name": "Data Façades",
+      "participants": 0,
+      "home": "https://www.w3.org/community/facade-x/",
+      "id": "facade-x",
+      "messages": 15,
+      "cluster": "semantic Web"
+    },
+    "adaptation": {
+      "name": "Adaptation and Personalization",
+      "participants": 0,
+      "home": "https://www.w3.org/community/adaptation/",
+      "id": "adaptation",
+      "messages": 11,
+      "cluster": "a11y"
+    },
+    "sstim": {
+      "name": "Sensory Stimulation Vocabulary",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sstim/",
+      "id": "sstim",
+      "messages": 4,
+      "cluster": "semantic Web"
+    },
+    "webmediaapi": {
+      "name": "Web Media API",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webmediaapi/",
+      "id": "webmediaapi",
+      "messages": 2,
+      "cluster": "media"
+    },
+    "bdns": {
+      "name": "Building Device Naming Standards",
+      "participants": 0,
+      "home": "https://www.w3.org/community/bdns/",
+      "id": "bdns",
+      "messages": 0,
+      "cluster": "IoT & devices"
+    },
+    "webcomponents": {
+      "name": "Web Components",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webcomponents/",
+      "id": "webcomponents",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "metaverse-interop": {
+      "name": "Metaverse Interoperability",
+      "participants": 0,
+      "home": "https://www.w3.org/community/metaverse-interop/",
+      "id": "metaverse-interop",
+      "messages": 7,
+      "cluster": "XR & games"
+    },
+    "antifraud": {
+      "name": "Anti-Fraud",
+      "participants": 0,
+      "home": "https://www.w3.org/community/antifraud/",
+      "id": "antifraud",
+      "messages": 5,
+      "cluster": "security & privacy"
+    },
+    "arrm": {
+      "name": "Accessibility Roles and Responsibilities Mapping (ARRM)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/arrm/",
+      "id": "arrm",
+      "messages": 0,
+      "cluster": "a11y"
+    },
+    "dia": {
+      "name": "Data Interoperating Architecture",
+      "participants": 0,
+      "home": "https://www.w3.org/community/dia/",
+      "id": "dia",
+      "messages": 4,
+      "cluster": "open data"
+    },
+    "autofill": {
+      "name": "Autofill",
+      "participants": 0,
+      "home": "https://www.w3.org/community/autofill/",
+      "id": "autofill",
+      "messages": 8,
+      "cluster": "web platform"
+    },
+    "wica": {
+      "name": "Web Identity & Credentials Adoption",
+      "participants": 0,
+      "home": "https://www.w3.org/community/wica/",
+      "id": "wica",
+      "messages": 2,
+      "cluster": "identity"
+    },
+    "aivs": {
+      "name": "Agentic Integrity Verification Specification",
+      "participants": 0,
+      "home": "https://www.w3.org/community/aivs/",
+      "id": "aivs",
+      "messages": 3,
+      "cluster": "AI"
+    },
+    "portableweb": {
+      "name": "Portable Web Content Format (PortableWeb)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/portableweb/",
+      "id": "portableweb",
+      "messages": 3,
+      "cluster": "publishing"
+    },
+    "agent-ready-video": {
+      "name": "Agent-Ready Video",
+      "participants": 0,
+      "home": "https://www.w3.org/community/agent-ready-video/",
+      "id": "agent-ready-video",
+      "messages": 1,
+      "cluster": "media"
+    },
+    "games": {
+      "name": "Games",
+      "participants": 0,
+      "home": "https://www.w3.org/community/games/",
+      "id": "games",
+      "messages": 8,
+      "cluster": "XR & games"
+    },
+    "a2wf": {
+      "name": "Agent-to-Web Framework (A2WF)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/a2wf/",
+      "id": "a2wf",
+      "messages": 1,
+      "cluster": "AI"
+    },
+    "adacg": {
+      "name": "Agent Declaration and Assurance",
+      "participants": 0,
+      "home": "https://www.w3.org/community/adacg/",
+      "id": "adacg",
+      "messages": 2,
+      "cluster": "AI"
+    },
+    "passkey-signing": {
+      "name": "Passkey Document Signing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/passkey-signing/",
+      "id": "passkey-signing",
+      "messages": 2,
+      "cluster": "identity"
+    },
+    "web-bluetooth": {
+      "name": "Web Bluetooth",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-bluetooth/",
+      "id": "web-bluetooth",
+      "messages": 0,
+      "cluster": "IoT & devices"
+    },
+    "miniapps": {
+      "name": "MiniApps Ecosystem",
+      "participants": 0,
+      "home": "https://www.w3.org/community/miniapps/",
+      "id": "miniapps",
+      "messages": 6,
+      "cluster": "web platform"
+    },
+    "docs-cg": {
+      "name": "Documentation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/docs-cg/",
+      "id": "docs-cg",
+      "messages": 3,
+      "cluster": "process"
+    },
+    "meta-layer": {
+      "name": "Meta-Layer Infrastructure",
+      "participants": 0,
+      "home": "https://www.w3.org/community/meta-layer/",
+      "id": "meta-layer",
+      "messages": 1,
+      "cluster": "web platform"
+    },
+    "ethicalpresence": {
+      "name": "Ethical Presence Anchoring",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ethicalpresence/",
+      "id": "ethicalpresence",
+      "messages": 1,
+      "cluster": "society"
+    },
+    "browdatport": {
+      "name": "Browser Data Portability",
+      "participants": 0,
+      "home": "https://www.w3.org/community/browdatport/",
+      "id": "browdatport",
+      "messages": 1,
+      "cluster": "browser"
+    },
+    "sccg": {
+      "name": "Screen Capture",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sccg/",
+      "id": "sccg",
+      "messages": 3,
+      "cluster": "web platform"
+    },
+    "civics": {
+      "name": "Civic Technology",
+      "participants": 0,
+      "home": "https://www.w3.org/community/civics/",
+      "id": "civics",
+      "messages": 4,
+      "cluster": "society"
+    },
+    "dataspaces": {
+      "name": "Dataspaces",
+      "participants": 0,
+      "home": "https://www.w3.org/community/dataspaces/",
+      "id": "dataspaces",
+      "messages": 4,
+      "cluster": "open data"
+    },
+    "idaan": {
+      "name": "India Digital Accessibility Advocacy Network (IDAAN)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/idaan/",
+      "id": "idaan",
+      "messages": 3,
+      "cluster": "a11y"
+    },
+    "wfcg": {
+      "name": "Web Frameworks",
+      "participants": 0,
+      "home": "https://www.w3.org/community/wfcg/",
+      "id": "wfcg",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "semantic-3d-a11y": {
+      "name": "Semantic 3D Content Accessibility",
+      "participants": 0,
+      "home": "https://www.w3.org/community/semantic-3d-a11y/",
+      "id": "semantic-3d-a11y",
+      "messages": 6,
+      "cluster": "semantic Web"
+    },
+    "nobuild": {
+      "name": "No Build",
+      "participants": 0,
+      "home": "https://www.w3.org/community/nobuild/",
+      "id": "nobuild",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "xproc-next": {
+      "name": "XProc Next",
+      "participants": 0,
+      "home": "https://www.w3.org/community/xproc-next/",
+      "id": "xproc-next",
+      "messages": 5,
+      "cluster": "XML"
+    },
+    "web-adv": {
+      "name": "Improving Web Advertising",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-adv/",
+      "id": "web-adv",
+      "messages": 4,
+      "cluster": "advertising"
+    },
+    "swag": {
+      "name": "Security Web Application Guidelines",
+      "participants": 0,
+      "home": "https://www.w3.org/community/swag/",
+      "id": "swag",
+      "messages": 5,
+      "cluster": "security & privacy"
+    },
+    "oasis": {
+      "name": "Ontology for Agents, Systems, and Integration of Services",
+      "participants": 0,
+      "home": "https://www.w3.org/community/oasis/",
+      "id": "oasis",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "webforensics": {
+      "name": "Web Forensics",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webforensics/",
+      "id": "webforensics",
+      "messages": 5,
+      "cluster": "security & privacy"
+    },
+    "cacg": {
+      "name": "Cybernetic Avatar",
+      "participants": 0,
+      "home": "https://www.w3.org/community/cacg/",
+      "id": "cacg",
+      "messages": 4,
+      "cluster": "XR & games"
+    },
+    "adorai": {
+      "name": "Advancing Democracy with Ontologies, Reasoning, and Artificial Intelligence (ADORAI)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/adorai/",
+      "id": "adorai",
+      "messages": 2,
+      "cluster": "AI"
+    },
+    "eudi-4-payments": {
+      "name": "Payment Support for the EU Digital Identity Wallet",
+      "participants": 0,
+      "home": "https://www.w3.org/community/eudi-4-payments/",
+      "id": "eudi-4-payments",
+      "messages": 1,
       "cluster": "payments"
+    },
+    "credibility": {
+      "name": "Credible Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/credibility/",
+      "id": "credibility",
+      "messages": 2,
+      "cluster": "identity"
+    },
+    "a11y-discov-vocab": {
+      "name": "Accessibility Discoverability Vocabulary for Schema.org",
+      "participants": 0,
+      "home": "https://www.w3.org/community/a11y-discov-vocab/",
+      "id": "a11y-discov-vocab",
+      "messages": 1,
+      "cluster": "semantic Web"
+    },
+    "vsc": {
+      "name": "Verifiable Supply Chain",
+      "participants": 0,
+      "home": "https://www.w3.org/community/vsc/",
+      "id": "vsc",
+      "messages": 0,
+      "cluster": "identity"
+    },
+    "uw2i": {
+      "name": "UTXO Web Wallet Interoperability",
+      "participants": 0,
+      "home": "https://www.w3.org/community/uw2i/",
+      "id": "uw2i",
+      "messages": 0,
+      "cluster": "identity"
+    },
+    "expath": {
+      "name": "EXPath",
+      "participants": 0,
+      "home": "https://www.w3.org/community/expath/",
+      "id": "expath",
+      "messages": 3,
+      "cluster": "XML"
+    },
+    "webhistory": {
+      "name": "Web History",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webhistory/",
+      "id": "webhistory",
+      "messages": 3,
+      "cluster": null
+    },
+    "colorweb": {
+      "name": "Color on the Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/colorweb/",
+      "id": "colorweb",
+      "messages": 2,
+      "cluster": null
+    },
+    "smartcity-nordic": {
+      "name": "Nordic Chapter Smart City / Web of Things",
+      "participants": 0,
+      "home": "https://www.w3.org/community/smartcity-nordic/",
+      "id": "smartcity-nordic",
+      "messages": 2,
+      "cluster": "IoT & devices"
+    },
+    "sustainability": {
+      "name": "Sustainability",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sustainability/",
+      "id": "sustainability",
+      "messages": 1,
+      "cluster": "society"
+    },
+    "treecg": {
+      "name": "TREE hypermedia",
+      "participants": 0,
+      "home": "https://www.w3.org/community/treecg/",
+      "id": "treecg",
+      "messages": 2,
+      "cluster": "media"
+    },
+    "ce-dpp": {
+      "name": "Circular Economy and Digital Product Passports",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ce-dpp/",
+      "id": "ce-dpp",
+      "messages": 1,
+      "cluster": "society"
+    },
+    "agentic-arbitration": {
+      "name": "Agentic Arbitration Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/agentic-arbitration/",
+      "id": "agentic-arbitration",
+      "messages": 1,
+      "cluster": "AI"
+    },
+    "aije": {
+      "name": "AI Judgement Event",
+      "participants": 0,
+      "home": "https://www.w3.org/community/aije/",
+      "id": "aije",
+      "messages": 0,
+      "cluster": "AI"
+    },
+    "webscreens": {
+      "name": "Second Screen",
+      "participants": 0,
+      "home": "https://www.w3.org/community/webscreens/",
+      "id": "webscreens",
+      "messages": 3,
+      "cluster": "web platform"
+    },
+    "immersive-captions": {
+      "name": "Immersive Captions",
+      "participants": 0,
+      "home": "https://www.w3.org/community/immersive-captions/",
+      "id": "immersive-captions",
+      "messages": 8,
+      "cluster": "a11y"
+    },
+    "css4": {
+      "name": "CSS4",
+      "participants": 0,
+      "home": "https://www.w3.org/community/css4/",
+      "id": "css4",
+      "messages": 2,
+      "cluster": "web platform"
+    },
+    "oki": {
+      "name": "Ontologies and Knowledge Graphs in Industry",
+      "participants": 0,
+      "home": "https://www.w3.org/community/oki/",
+      "id": "oki",
+      "messages": 2,
+      "cluster": "semantic Web"
+    },
+    "datadoc": {
+      "name": "Data Documentation",
+      "participants": 0,
+      "home": "https://www.w3.org/community/datadoc/",
+      "id": "datadoc",
+      "messages": 1,
+      "cluster": "open data"
+    },
+    "uhds": {
+      "name": "Universal Health Data Schemas for Privacy-Preserving AI",
+      "participants": 0,
+      "home": "https://www.w3.org/community/uhds/",
+      "id": "uhds",
+      "messages": 1,
+      "cluster": "semantic Web"
+    },
+    "web-content-browser-ai": {
+      "name": "Web Content Browser for AI Agents",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-content-browser-ai/",
+      "id": "web-content-browser-ai",
+      "messages": 0,
+      "cluster": "browser"
+    },
+    "intro-layer": {
+      "name": "Introduction Layer",
+      "participants": 0,
+      "home": "https://www.w3.org/community/intro-layer/",
+      "id": "intro-layer",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "informationarchitecture": {
+      "name": "Information Architecture",
+      "participants": 0,
+      "home": "https://www.w3.org/community/informationarchitecture/",
+      "id": "informationarchitecture",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "bpmlod": {
+      "name": "Best Practices for Multilingual Linked Open Data",
+      "participants": 0,
+      "home": "https://www.w3.org/community/bpmlod/",
+      "id": "bpmlod",
+      "messages": 1,
+      "cluster": "semantic Web"
+    },
+    "lbd": {
+      "name": "Linked Building Data",
+      "participants": 0,
+      "home": "https://www.w3.org/community/lbd/",
+      "id": "lbd",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "audio-description": {
+      "name": "Audio Description",
+      "participants": 0,
+      "home": "https://www.w3.org/community/audio-description/",
+      "id": "audio-description",
+      "messages": 1,
+      "cluster": "media"
+    },
+    "n3-dev": {
+      "name": "Notation 3 (N3)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/n3-dev/",
+      "id": "n3-dev",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "sparql-dev": {
+      "name": "SPARQL-dev",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sparql-dev/",
+      "id": "sparql-dev",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "web-thing-protocol": {
+      "name": "Web Thing Protocol",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-thing-protocol/",
+      "id": "web-thing-protocol",
+      "messages": 0,
+      "cluster": "IoT & devices"
+    },
+    "cndid": {
+      "name": "Chinese DID & VC",
+      "participants": 0,
+      "home": "https://www.w3.org/community/cndid/",
+      "id": "cndid",
+      "messages": 1,
+      "cluster": "identity"
+    },
+    "adva11yresources": {
+      "name": "Advancing Accessibility Resources",
+      "participants": 0,
+      "home": "https://www.w3.org/community/adva11yresources/",
+      "id": "adva11yresources",
+      "messages": 1,
+      "cluster": "a11y"
+    },
+    "sync-on-the-web": {
+      "name": "Sync on the Web",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sync-on-the-web/",
+      "id": "sync-on-the-web",
+      "messages": 1,
+      "cluster": "web platform"
+    },
+    "loading-control-games": {
+      "name": "Loading & Control API for Web Games",
+      "participants": 0,
+      "home": "https://www.w3.org/community/loading-control-games/",
+      "id": "loading-control-games",
+      "messages": 1,
+      "cluster": "XR & games"
+    },
+    "infinite-canvas": {
+      "name": "Infinite Canvas",
+      "participants": 0,
+      "home": "https://www.w3.org/community/infinite-canvas/",
+      "id": "infinite-canvas",
+      "messages": 1,
+      "cluster": "web platform"
+    },
+    "ethtrust": {
+      "name": "EthTrust",
+      "participants": 0,
+      "home": "https://www.w3.org/community/ethtrust/",
+      "id": "ethtrust",
+      "messages": 1,
+      "cluster": "security & privacy"
+    },
+    "mysignals": {
+      "name": "MySignals",
+      "participants": 0,
+      "home": "https://www.w3.org/community/mysignals/",
+      "id": "mysignals",
+      "messages": 0,
+      "cluster": null
+    },
+    "fibo": {
+      "name": "Financial Industry Business Ontology",
+      "participants": 0,
+      "home": "https://www.w3.org/community/fibo/",
+      "id": "fibo",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "eocred-schema": {
+      "name": "Educational and Occupational Credentials in schema.org",
+      "participants": 0,
+      "home": "https://www.w3.org/community/eocred-schema/",
+      "id": "eocred-schema",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "bibframe2schema": {
+      "name": "Bibframe2Schema.org",
+      "participants": 0,
+      "home": "https://www.w3.org/community/bibframe2schema/",
+      "id": "bibframe2schema",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "iotschema": {
+      "name": "Schema Extensions for IoT",
+      "participants": 0,
+      "home": "https://www.w3.org/community/iotschema/",
+      "id": "iotschema",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "talent-signal": {
+      "name": "Talent Marketplace Signaling",
+      "participants": 0,
+      "home": "https://www.w3.org/community/talent-signal/",
+      "id": "talent-signal",
+      "messages": 0,
+      "cluster": null
+    },
+    "md-odrl-profile": {
+      "name": "Rights Automation for Market Data",
+      "participants": 0,
+      "home": "https://www.w3.org/community/md-odrl-profile/",
+      "id": "md-odrl-profile",
+      "messages": 0,
+      "cluster": "open data"
+    },
+    "wot-jp": {
+      "name": "Web of Things Japanese",
+      "participants": 0,
+      "home": "https://www.w3.org/community/wot-jp/",
+      "id": "wot-jp",
+      "messages": 0,
+      "cluster": "IoT & devices"
+    },
+    "htmlvoc": {
+      "name": "Semantic HTML-vocabulary",
+      "participants": 0,
+      "home": "https://www.w3.org/community/htmlvoc/",
+      "id": "htmlvoc",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "mcm-jp": {
+      "name": "Media Content Metadata Japanese",
+      "participants": 0,
+      "home": "https://www.w3.org/community/mcm-jp/",
+      "id": "mcm-jp",
+      "messages": 0,
+      "cluster": "media"
+    },
+    "high-perf-baseline": {
+      "name": "High-Performance Baseline for Web Apps",
+      "participants": 0,
+      "home": "https://www.w3.org/community/high-perf-baseline/",
+      "id": "high-perf-baseline",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "icn": {
+      "name": "Information Centric Networking",
+      "participants": 0,
+      "home": "https://www.w3.org/community/icn/",
+      "id": "icn",
+      "messages": 0,
+      "cluster": null
+    },
+    "did-native-addr": {
+      "name": "Universal DID-Native Addressing (UDNA)",
+      "participants": 0,
+      "home": "https://www.w3.org/community/did-native-addr/",
+      "id": "did-native-addr",
+      "messages": 0,
+      "cluster": "identity"
+    },
+    "nlweb": {
+      "name": "NLWeb",
+      "participants": 0,
+      "home": "https://www.w3.org/community/nlweb/",
+      "id": "nlweb",
+      "messages": 0,
+      "cluster": "AI"
+    },
+    "html-workbook": {
+      "name": "AI-Editable HTML Workbook",
+      "participants": 0,
+      "home": "https://www.w3.org/community/html-workbook/",
+      "id": "html-workbook",
+      "messages": 0,
+      "cluster": "HTML"
+    },
+    "web-editing-cg": {
+      "name": "Web Editing",
+      "participants": 0,
+      "home": "https://www.w3.org/community/web-editing-cg/",
+      "id": "web-editing-cg",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "embedded-web-engines": {
+      "name": "Embedded Web Engines & Native Web Runtimes",
+      "participants": 0,
+      "home": "https://www.w3.org/community/embedded-web-engines/",
+      "id": "embedded-web-engines",
+      "messages": 0,
+      "cluster": "web platform"
+    },
+    "neuroschema": {
+      "name": "NeuroSchema",
+      "participants": 0,
+      "home": "https://www.w3.org/community/neuroschema/",
+      "id": "neuroschema",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "schemabibex": {
+      "name": "Schema Bib Extend",
+      "participants": 0,
+      "home": "https://www.w3.org/community/schemabibex/",
+      "id": "schemabibex",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "gao": {
+      "name": "Automotive Ontology",
+      "participants": 0,
+      "home": "https://www.w3.org/community/gao/",
+      "id": "gao",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "schemed": {
+      "name": "Healthcare Schema Vocabulary",
+      "participants": 0,
+      "home": "https://www.w3.org/community/schemed/",
+      "id": "schemed",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "sport-schema": {
+      "name": "Sport Schema",
+      "participants": 0,
+      "home": "https://www.w3.org/community/sport-schema/",
+      "id": "sport-schema",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "architypes": {
+      "name": "Schema Architypes",
+      "participants": 0,
+      "home": "https://www.w3.org/community/architypes/",
+      "id": "architypes",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "tourismdata": {
+      "name": "The Tourism Structured Web Data",
+      "participants": 0,
+      "home": "https://www.w3.org/community/tourismdata/",
+      "id": "tourismdata",
+      "messages": 0,
+      "cluster": "open data"
+    },
+    "schema-course-extend": {
+      "name": "Schema Course extension",
+      "participants": 0,
+      "home": "https://www.w3.org/community/schema-course-extend/",
+      "id": "schema-course-extend",
+      "messages": 0,
+      "cluster": "semantic Web"
+    },
+    "schemaorg4datasets": {
+      "name": "Schema.org for datasets",
+      "participants": 0,
+      "home": "https://www.w3.org/community/schemaorg4datasets/",
+      "id": "schemaorg4datasets",
+      "messages": 0,
+      "cluster": "semantic Web"
     }
   }
 }

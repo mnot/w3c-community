@@ -23,7 +23,7 @@ var maxBarWidth = 620; // width of the bar with the max value
  
 // accessor functions 
 var barLabel = function(d) { return d.name; };
-var barValue = function(d) { return d.messages; };
+var barValue = function(d) { return d.messages || 0; };
 
 d3.json("data.json", function(root, error) {
   d3.select('#date_gathered').html(root.date_gathered);
