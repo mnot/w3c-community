@@ -37,8 +37,9 @@ def main(lookback)
   groups_page.css('.maincolumn .cg').each do |group_div|
     group = {}
     group['name'] = group_div.css(".group-title")[0].text.strip
-    participants_str = group_div.css(".group-meta .participants")[0]['data-participants']
-    group['participants'] = participants_str.to_i
+    # The count is only text now: "(1757 participants)"
+    participants_str = group_div.css(".group-meta .participants")[0].text[/[\d,]+/]
+    group['participants'] = participants_str.to_s.delete(',').to_i
     group['home'] = index + group_div.css(".group-title a")[0]['href']
     group['id'] = group_div.css(".group-title a")[0]['id'].sub(/^#/, '')
     group['messages'] = fetch_list_messages(group['id'], lookback)
