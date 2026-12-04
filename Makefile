@@ -21,7 +21,7 @@ update:
 	$(RUBY) -Eutf-8 -rjson -e 'r = JSON.parse(File.read("data.json.tmp"))["results"].values; \
 	  abort "no groups found" if r.empty?; \
 	  abort "no participant counts; the page markup has probably changed" if r.none? { |g| g["participants"] > 0 }; \
-	  bad = r.count { |g| g["messages"].nil? }; \
+	  bad = r.count { |g| g["messages"].nil? || g["list_authors"].nil? }; \
 	  abort "#{bad} of #{r.size} mailing lists failed; keeping old data.json" if bad > r.size / 20'
 	mv data.json.tmp data.json
 

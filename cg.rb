@@ -5,6 +5,7 @@ require 'open-uri'
 require 'nokogiri'
 require 'date'
 require 'json'
+require 'set'
 require 'uri'
 require 'net/http'
 
@@ -42,12 +43,14 @@ def main(lookback)
     group['participants'] = participants_str.to_s.delete(',').to_i
     group['home'] = index + group_div.css(".group-title a")[0]['href']
     group['id'] = group_div.css(".group-title a")[0]['id'].sub(/^#/, '')
-    group['messages'] = fetch_list_messages(group['id'], lookback)
+    list = fetch_list_messages(group['id'], lookback)
+    group['messages'] = list[:messages]
+    group['list_authors'] = list[:authors]
 
     group['cluster'] = cluster_for(group['name'])
     results[group['id']] = group
   end
-  add_github(results)
+  add_github(results, lookback)
 
   data = {
     'date_gathered' => Date.today,
@@ -120,21 +123,43 @@ end
 # CGs whose mailing list name differs from their id
 LIST_NAMES = { 'socialcg' => 'socialweb' }
 
+# Messages in the whole months after +start+, and how many distinct people
+# posted them (nil if the list can't be read). People are counted from the
+# archive's by-author pages, which group by display name, so someone posting
+# under two names counts twice.
 def fetch_list_messages(id, start)
   list = "https://lists.w3.org/Archives/Public/public-#{LIST_NAMES.fetch(id, id)}/"
   messages = 0
+  months = []
   begin
     list_doc = get_html(list)
     list_doc.search('tbody tr').each do |tr|
       next if tr.at('td').text == 'n/a'
       date=Date.parse(tr.at('td').text)
-      messages += tr.search('td').last.text.to_i if date > start
+      next unless date > start
+      count = tr.search('td').last.text.to_i
+      messages += count
+      months << tr.at('td a')['href'] if count > 0
     end
   rescue
     warn "Problem checking mailing list for #{id}"
-    messages = nil
+    return { messages: nil, authors: nil }
   end
-  return messages
+
+  authors = Set.new
+  begin
+    months.each do |month|
+      names = get_html(URI.join(list, month, 'author.html')).css('main h2.heading')
+      # The archive's own pages can disagree (a month counted in the index
+      # but empty by author); that's unknown, not zero.
+      raise "no authors listed for #{month}" if names.empty?
+      names.each { |h| authors << h.text.strip.downcase.gsub(/\s+/, ' ') }
+    end
+  rescue => e
+    warn "Problem reading authors on the mailing list for #{id}: #{e.message}"
+    return { messages: messages, authors: nil }
+  end
+  { messages: messages, authors: authors.size }
 end
 
 # The repository a group declares on its home page (the "GitHub repositories"
@@ -190,17 +215,15 @@ def repo_stats(repo)
   }
 end
 
-# Stats for a repository link, or summed over an organisation's (non-fork)
-# repositories; 'repo_name' is the most recently pushed one.
-def fetch_github_stats(github_link)
+# The repositories behind a link: the one repository, or an organisation's
+# (or user's) non-fork repositories. Returns [repos, is_org].
+def github_repos(github_link)
   owner, name = URI.parse(github_link).path.split('/').reject(&:empty?)
-  return nil unless owner
+  return [nil, false] unless owner
 
   if name
     repo = github_api("repos/#{owner}/#{name}")
-    return nil unless repo.is_a?(Hash)
-    return repo_stats(repo).merge('repo_name' => repo['full_name'],
-                                  'subscribers' => repo['subscribers_count'].to_i)
+    return [repo.is_a?(Hash) ? [repo] : nil, false]
   end
 
   repos = []
@@ -212,8 +235,17 @@ def fetch_github_stats(github_link)
     break if page.size < 100
   end
   repos.reject! { |r| r['fork'] }
-  return nil if repos.empty?
+  [repos.empty? ? nil : repos, true]
+end
 
+# Stars, forks and so on for a repository, or summed over an organisation's
+# repositories; 'repo_name' is the most recently pushed one.
+def github_stats(repos, is_org)
+  unless is_org
+    repo = repos.first
+    return repo_stats(repo).merge('repo_name' => repo['full_name'],
+                                  'subscribers' => repo['subscribers_count'].to_i)
+  end
   latest = repos.max_by { |r| r['pushed_at'].to_s }
   {
     'repo_name' => latest['full_name'],
@@ -225,15 +257,66 @@ def fetch_github_stats(github_link)
   }
 end
 
-# Adds github_link (and github_stats, given a token) to each group
-def add_github(results)
+GITHUB_LISTING_PAGES = 10 # of 100 items each
+
+# All items of a paginated list: [items, truncated]
+def github_listing(path)
+  items = []
+  GITHUB_LISTING_PAGES.times do |i|
+    page = github_api("#{path}#{path.include?('?') ? '&' : '?'}per_page=100&page=#{i + 1}")
+    return [items, false] unless page.is_a?(Array)
+    items.concat(page)
+    return [items, false] if page.size < 100
+  end
+  [items, true]
+end
+
+# Posts by people since a date, the GitHub counterpart of list messages:
+# issues and pull requests opened, and comments on them (including review
+# comments). Bots are left out. Counts are exact to the day, unlike the
+# list's whole months. In an organisation, archived repositories and ones
+# with no issues, no push in the window and nothing open are skipped.
+def github_activity(repos, is_org, since)
+  stamp = "#{since}T00:00:00Z"
+  repos = repos.select do |r|
+    !r['archived'] && r['has_issues'] != false &&
+      (r['pushed_at'].to_s >= stamp || r['open_issues_count'].to_i > 0)
+  end if is_org
+  human = ->(x) { x['user'] && x['user']['type'] != 'Bot' && x['created_at'].to_s >= stamp }
+  activity = { 'since' => since.to_s, 'opened' => 0, 'comments' => 0, 'truncated' => false }
+  openers = Set.new
+  commenters = Set.new
+  repos.each do |r|
+    base = "repos/#{r['full_name']}"
+    issues, t1 = github_listing("#{base}/issues?state=all&since=#{stamp}")
+    comments, t2 = github_listing("#{base}/issues/comments?since=#{stamp}")
+    reviews, t3 = github_listing("#{base}/pulls/comments?since=#{stamp}")
+    opened = issues.select(&human)
+    commented = comments.select(&human) + reviews.select(&human)
+    activity['opened'] += opened.size
+    activity['comments'] += commented.size
+    openers.merge(opened.map { |x| x['user']['login'].downcase })
+    commenters.merge(commented.map { |x| x['user']['login'].downcase })
+    activity['truncated'] ||= (t1 || t2 || t3)
+  end
+  activity['openers'] = openers.size
+  activity['commenters'] = commenters.size
+  activity
+end
+
+# Adds github_link (and, given a token, github_stats and github_activity)
+# to each group
+def add_github(results, since = Date.today - 105)
   warn 'GITHUB_TOKEN is not set; gathering repository links but no stats' unless ENV['GITHUB_TOKEN']
   results.each_value do |group|
     group['github_link'] = fetch_github_link(group['home'])
     group.delete('github_stats')
+    group.delete('github_activity')
     next unless group['github_link'] && ENV['GITHUB_TOKEN']
-    stats = fetch_github_stats(group['github_link'])
-    group['github_stats'] = stats if stats
+    repos, is_org = github_repos(group['github_link'])
+    next unless repos
+    group['github_stats'] = github_stats(repos, is_org)
+    group['github_activity'] = github_activity(repos, is_org, since)
   end
 end
 
