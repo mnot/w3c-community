@@ -301,6 +301,7 @@ def github_activity(repos, is_org, since)
   end
   activity['openers'] = openers.size
   activity['commenters'] = commenters.size
+  activity['people'] = (openers | commenters).size # someone can do both
   activity
 end
 
