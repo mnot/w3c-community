@@ -2,7 +2,7 @@
 
 Two charts of how busy the [W3C Community Groups](https://www.w3.org/community/groups/) are. A *message* is a post on the group's public mailing list, or on GitHub an issue or pull request opened or a comment (by a person, not a bot), over the last 105 days, alongside the group's participant count.
 
-* `index.html` has two bar charts. The first is messages per group, busiest first, with a colour for each kind: mailing list, GitHub issues and PRs opened, and GitHub comments. The second is participants: each bar is the number of people signed up to the group, coloured by where those who posted did so (the list, opening a GitHub issue or PR, or only commenting), and the grey remainder is the inactive participants.
+* `index.html` has two bar charts. The first is messages per group, busiest first, with a colour for each kind: mailing list, GitHub issues and PRs opened, and GitHub comments. The second is participants: each bar is the number of people signed up to the group, coloured by where those who posted did so (the list, opening a GitHub issue or PR, or only commenting), and the grey remainder is the inactive participants. It can be sorted by total participants or by active ones.
 * `treemap.html` is a treemap of groups clustered by topic, sized by messages, participants or *active participants* (there's a toggle); hover for the breakdown.
 
 In both, a group's name links to its page on w3.org. Hovering shows each kind's count and how many different people posted it.
