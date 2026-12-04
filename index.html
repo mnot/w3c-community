@@ -31,6 +31,10 @@ a:hover { text-decoration: underline; }
       signed up (GitHub contributors, say) can make the coloured part longer than the participant
       count. The number at the end is active people out of participants.</em></p>
     <p class="legend" id="legend-people"></p>
+    <form id="sort-people">Sort by:
+      <label><input type="radio" name="sort" value="total" checked> participants</label>
+      <label><input type="radio" name="sort" value="active"> active participants</label>
+    </form>
     <div id="chart-people"></div>
 
     <script src="//d3js.org/d3.v2.min.js"></script>
@@ -103,23 +107,28 @@ function drawChart(selector, legendSelector, groups, kinds, valueLabel, tooltip)
   d3.select(legendSelector).selectAll('span').data(kinds).enter().append('span')
     .html(function(k) { return '<i style="background:' + k.colour + '"></i>' + k.label; });
 
-  // sort
-  var sortedData = groups.slice().sort(function(a, b) {
-    return d3.descending(barValue(a), barValue(b));
-  });
+  // sort: rank[id] is a group's row, from the top. Ties fall back to the total.
+  var rank = {};
+  var order = function(key) {
+    groups.slice().sort(function(a, b) {
+      return d3.descending(key(a), key(b)) || d3.descending(barValue(a), barValue(b));
+    }).forEach(function(d, i) { rank[d.id] = i; });
+  };
+  order(barValue);
+  var sortedData = groups.slice().sort(function(a, b) { return rank[a.id] - rank[b.id]; });
   var segments = [];
-  sortedData.forEach(function(d, i) {
+  sortedData.forEach(function(d) {
     var start = 0;
     kinds.forEach(function(k) {
       var v = k.value(d);
-      segments.push({ d: d, i: i, kind: k, start: start, value: v });
+      segments.push({ d: d, kind: k, start: start, value: v });
       start += v;
     });
   });
   // scales
   var yScale = d3.scale.ordinal().domain(d3.range(0, sortedData.length)).rangeBands([0, sortedData.length * barHeight]);
-  var y = function(d, i) { return yScale(i); };
-  var yText = function(d, i) { return y(d, i) + yScale.rangeBand() / 2; };
+  var y = function(d) { return yScale(rank[d.id]); };
+  var yText = function(d) { return y(d) + yScale.rangeBand() / 2; };
   var x = d3.scale.linear().domain([0, d3.max(sortedData, barValue)]).range([0, maxBarWidth]);
   // svg container element
   var chart = d3.select(selector).append("svg")
@@ -143,7 +152,7 @@ function drawChart(selector, legendSelector, groups, kinds, valueLabel, tooltip)
   // bar labels, linking to each group's page
   var labelsContainer = chart.append('g')
     .attr('transform', 'translate(' + (barLabelWidth - barLabelPadding) + ',' + (gridLabelHeight + gridChartOffset) + ')');
-  labelsContainer.selectAll('a').data(sortedData).enter().append('a')
+  var nameLabels = labelsContainer.selectAll('a').data(sortedData).enter().append('a')
     .attr('xlink:href', function(d) { return d.home; })
     .append('text')
     .attr('y', yText)
@@ -155,16 +164,16 @@ function drawChart(selector, legendSelector, groups, kinds, valueLabel, tooltip)
   // bars
   var barsContainer = chart.append('g')
     .attr('transform', 'translate(' + barLabelWidth + ',' + (gridLabelHeight + gridChartOffset) + ')');
-  barsContainer.selectAll("rect").data(segments).enter().append("rect")
+  var barRects = barsContainer.selectAll("rect").data(segments).enter().append("rect")
     .attr('x', function(s) { return x(s.start); })
-    .attr('y', function(s) { return y(s.d, s.i); })
+    .attr('y', function(s) { return y(s.d); })
     .attr('height', yScale.rangeBand())
     .attr('width', function(s) { return x(s.value); })
     .attr('stroke', 'white')
-    .attr('fill', function(s) { return s.kind.colour; })
-    .append('title').text(function(s) { return tooltip(s.d); });
+    .attr('fill', function(s) { return s.kind.colour; });
+  barRects.append('title').text(function(s) { return tooltip(s.d); });
   // value labels at the end of each bar
-  barsContainer.selectAll("text").data(sortedData).enter().append("text")
+  var valueTexts = barsContainer.selectAll("text").data(sortedData).enter().append("text")
     .attr("x", function(d) { return x(barValue(d)); })
     .attr("y", yText)
     .attr("dx", 3) // padding-left
@@ -172,13 +181,26 @@ function drawChart(selector, legendSelector, groups, kinds, valueLabel, tooltip)
     .attr("text-anchor", "start") // text-align: right
     .attr("fill", "black")
     .attr("stroke", "none")
-    .text(valueLabel)
-    .append('title').text(tooltip);
+    .text(valueLabel);
+  valueTexts.append('title').text(tooltip);
   // start line
   barsContainer.append("line")
     .attr("y1", -gridChartOffset)
     .attr("y2", yScale.rangeExtent()[1] + gridChartOffset)
     .style("stroke", "#000");
+
+  return {
+    // Re-sort the rows, largest first, by key(group) (the total if none is given)
+    sortBy: function(key) {
+      order(key || barValue);
+      var move = function(selection, position) {
+        selection.transition().duration(750).attr('y', position);
+      };
+      move(nameLabels, yText);
+      move(valueTexts, yText);
+      move(barRects, function(s) { return y(s.d); });
+    }
+  };
 }
 
 d3.json("data.json", function(root) {
@@ -191,13 +213,16 @@ d3.json("data.json", function(root) {
     },
     function(d) { return breakdown(d, messageKinds); });
 
-  drawChart('#chart-people', '#legend-people', groups, peopleKinds,
+  var peopleChart = drawChart('#chart-people', '#legend-people', groups, peopleKinds,
     function(d) { return activePeople(d) + ' of ' + (d.participants || 0); },
     function(d) {
       var over = activePeople(d) > (d.participants || 0);
       return breakdown(d, peopleKinds) + '\nParticipants: ' + (d.participants || 0) +
         (over ? '\n(more people posted than are signed up)' : '');
     });
+  d3.selectAll('#sort-people input').on('change', function() {
+    peopleChart.sortBy(this.value === 'active' ? activePeople : null);
+  });
 });
 </script>
   </body>
